@@ -1,0 +1,83 @@
+name: E2E Quality Loop
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: "Override deployment URL (defaults to PLAYWRIGHT_BASE_URL secret)"
+        default: ""
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: e2e-loop
+  cancel-in-progress: false
+
+jobs:
+  e2e-agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PLAYWRIGHT_BASE_URL: ${{ inputs.base_url || secrets.PLAYWRIGHT_BASE_URL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TRIAGE_MODEL: ${{ vars.TRIAGE_MODEL }}
+      ATLASSIAN_SITE: ${{ secrets.ATLASSIAN_SITE }}
+      ATLASSIAN_EMAIL: ${{ secrets.ATLASSIAN_EMAIL }}
+      ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
+      ATLASSIAN_PROJECT: ${{ vars.ATLASSIAN_PROJECT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npx playwright install --with-deps chromium
+
+      - name: Preflight
+        if: ${{ env.PLAYWRIGHT_BASE_URL == '' }}
+        run: |
+          echo "::warning::PLAYWRIGHT_BASE_URL is not set — set it to the Vercel deployment URL to enable the E2E loop."
+
+      - name: Run E2E agent
+        id: e2e
+        if: ${{ env.PLAYWRIGHT_BASE_URL != '' }}
+        run: node scripts/agent/e2e-agent.mjs
+        env:
+          CI: "true"
+
+      - name: Upload Playwright artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14
+
+      - name: Open triage PR
+        if: ${{ steps.e2e.outputs.branch != '' && steps.e2e.outputs.failures != '0' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "e2e-agent[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "${{ steps.e2e.outputs.branch }}"
+          git add ops/
+          git commit -m "e2e: triage report ${{ steps.e2e.outputs.date }}"
+          git push origin "${{ steps.e2e.outputs.branch }}"
+          gh pr create \
+            --title "E2E failures ${{ steps.e2e.outputs.date }} — ${{ steps.e2e.outputs.failures }} failing test(s)" \
+            --body-file "ops/${{ steps.e2e.outputs.date }}/triage.md" \
+            --head "${{ steps.e2e.outputs.branch }}" \
+            --base main \
+            --label autonomous

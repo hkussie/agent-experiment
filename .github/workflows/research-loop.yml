@@ -1,0 +1,69 @@
+name: Research & Ideation Loop
+
+on:
+  schedule:
+    - cron: "0 9 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      focus:
+        description: "Optional research focus (e.g. a competitor, market segment, regulation)"
+        default: ""
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: research-loop
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+      ATLASSIAN_SITE: ${{ secrets.ATLASSIAN_SITE }}
+      ATLASSIAN_EMAIL: ${{ secrets.ATLASSIAN_EMAIL }}
+      ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
+      ATLASSIAN_PROJECT: ${{ vars.ATLASSIAN_PROJECT }}
+      ATLASSIAN_ISSUE_TYPE: ${{ vars.ATLASSIAN_ISSUE_TYPE }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Preflight
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::ANTHROPIC_API_KEY is not set — research loop skipped."
+          elif [ -z "$ATLASSIAN_SITE" ]; then
+            echo "::warning::ATLASSIAN_SITE is not set — research will run but no Jira tickets will be filed."
+          fi
+
+      - name: Run research agent
+        id: research
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        run: node scripts/agent/research-loop.mjs "${{ inputs.focus }}"
+
+      - name: Open research PR
+        if: ${{ steps.research.outputs.branch != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "research-agent[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "${{ steps.research.outputs.branch }}"
+          git add research/
+          git commit -m "research: market scan ${{ steps.research.outputs.date }}"
+          git push origin "${{ steps.research.outputs.branch }}"
+          gh pr create \
+            --title "Research scan ${{ steps.research.outputs.date }}" \
+            --body-file "research/${{ steps.research.outputs.date }}/report.md" \
+            --head "${{ steps.research.outputs.branch }}" \
+            --base main \
+            --label autonomous

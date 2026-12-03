@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+build/
+.env
+.env.*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+.playwright/
+playwright-report/
+test-results/
+research/
+!research/index.md
+.DS_Store
