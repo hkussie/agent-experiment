@@ -3,8 +3,9 @@ import { writeFileSync, mkdirSync, appendFileSync, existsSync } from "node:fs";
 const log = (...a) => console.log("[research]", ...a);
 
 const env = process.env;
-const ANTHROPIC_API_KEY = env.ANTHROPIC_API_KEY;
-const MODEL = env.RESEARCH_MODEL || "claude-sonnet-4-5";
+const LLM_BASE_URL = (env.LLM_BASE_URL || "https://ollama.com").replace(/\/+$/, "");
+const LLM_API_KEY = env.LLM_API_KEY || "";
+const MODEL = env.LLM_MODEL || "gpt-oss:120b";
 const SITE = env.ATLASSIAN_SITE;
 const EMAIL = env.ATLASSIAN_EMAIL;
 const TOKEN = env.ATLASSIAN_API_TOKEN;
@@ -63,6 +64,27 @@ async function gatherSources(focus) {
   return sources;
 }
 
+async function chat(system, user, maxTokens) {
+  const headers = { "content-type": "application/json" };
+  if (LLM_API_KEY) headers.Authorization = `Bearer ${LLM_API_KEY}`;
+  const res = await fetch(`${LLM_BASE_URL}/v1/chat/completions`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({
+      model: MODEL,
+      temperature: 0.3,
+      max_tokens: maxTokens,
+      messages: [
+        { role: "system", content: system },
+        { role: "user", content: user },
+      ],
+    }),
+  });
+  if (!res.ok) throw new Error(`LLM ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  const data = await res.json();
+  return data.choices?.[0]?.message?.content ?? "";
+}
+
 async function callLlm(sources, focus) {
   const context = sources
     .map((s) => {
@@ -91,18 +113,7 @@ Produce a JSON array of up to 3 product ideas. Each item:
   "confidence": "low|medium|high"
 }`;
 
-  const res = await fetch("https://api.anthropic.com/v1/messages", {
-    method: "POST",
-    headers: {
-      "x-api-key": ANTHROPIC_API_KEY,
-      "anthropic-version": "2023-06-01",
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({ model: MODEL, max_tokens: 2000, system, messages: [{ role: "user", content: user }] }),
-  });
-  if (!res.ok) throw new Error(`LLM ${res.status}: ${(await res.text()).slice(0, 300)}`);
-  const data = await res.json();
-  return data.content.map((b) => b.text ?? "").join("");
+  return chat(system, user, 2000);
 }
 
 function parseIdeas(raw) {
@@ -191,8 +202,12 @@ function writeOutput(k, v) {
 }
 
 async function main() {
-  if (!ANTHROPIC_API_KEY) {
-    log("no ANTHROPIC_API_KEY — exiting");
+  if (!LLM_API_KEY && LLM_BASE_URL.includes("ollama.com")) {
+    log("no LLM_API_KEY for Ollama cloud — exiting");
+    return;
+  }
+  if (LLM_BASE_URL.includes("api.anthropic.com") || LLM_BASE_URL.includes("openai.com")) {
+    log("this loop is wired for the OpenAI-compatible chat API (e.g. Ollama). Set LLM_BASE_URL accordingly.");
     return;
   }
   const focus = process.argv[2] || "";

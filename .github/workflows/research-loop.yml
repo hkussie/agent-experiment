@@ -23,8 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
       ATLASSIAN_SITE: ${{ secrets.ATLASSIAN_SITE }}
       ATLASSIAN_EMAIL: ${{ secrets.ATLASSIAN_EMAIL }}
       ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
@@ -39,15 +40,15 @@ jobs:
 
       - name: Preflight
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
-            echo "::warning::ANTHROPIC_API_KEY is not set — research loop skipped."
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "::warning::LLM_API_KEY is not set — research loop skipped."
           elif [ -z "$ATLASSIAN_SITE" ]; then
             echo "::warning::ATLASSIAN_SITE is not set — research will run but no Jira tickets will be filed."
           fi
 
       - name: Run research agent
         id: research
-        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        if: ${{ env.LLM_API_KEY != '' }}
         run: node scripts/agent/research-loop.mjs "${{ inputs.focus }}"
 
       - name: Open research PR

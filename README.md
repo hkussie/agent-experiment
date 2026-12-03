@@ -28,14 +28,15 @@ GitHub repo → Settings → Secrets and variables → Actions:
 
 | Key | Type | Purpose |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | secret | LLM calls for research + failure triage |
+| `LLM_API_KEY` | secret | Ollama API key (ollama.com → Settings → API keys) |
+| `LLM_BASE_URL` | variable | optional; default `https://ollama.com` (OpenAI-compatible) |
+| `LLM_MODEL` | variable | optional; default `gpt-oss:120b` |
 | `ATLASSIAN_SITE` | secret | e.g. `myteam.atlassian.net` |
 | `ATLASSIAN_EMAIL` | secret | Atlassian account email |
 | `ATLASSIAN_API_TOKEN` | secret | id.atlassian.com → API tokens |
 | `PLAYWRIGHT_BASE_URL` | secret | deployed app URL (e.g. Vercel) |
 | `ATLASSIAN_PROJECT` | variable | Jira project KEY, e.g. `CP` |
 | `ATLASSIAN_ISSUE_TYPE` | variable | default `Story` (research) |
-| `RESEARCH_MODEL` / `TRIAGE_MODEL` | variable | optional; default `claude-sonnet-4-5` |
 
 Until secrets are set, workflows log a warning and no-op instead of failing (cron stays enabled).
 

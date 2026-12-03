@@ -24,12 +24,14 @@ jobs:
     timeout-minutes: 30
     env:
       PLAYWRIGHT_BASE_URL: ${{ inputs.base_url || secrets.PLAYWRIGHT_BASE_URL }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      TRIAGE_MODEL: ${{ vars.TRIAGE_MODEL }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
       ATLASSIAN_SITE: ${{ secrets.ATLASSIAN_SITE }}
       ATLASSIAN_EMAIL: ${{ secrets.ATLASSIAN_EMAIL }}
       ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
       ATLASSIAN_PROJECT: ${{ vars.ATLASSIAN_PROJECT }}
+      ATLASSIAN_ISSUE_TYPE_BUG: ${{ vars.ATLASSIAN_ISSUE_TYPE_BUG }}
     steps:
       - uses: actions/checkout@v4
 

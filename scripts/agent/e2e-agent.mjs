@@ -7,12 +7,14 @@ const env = process.env;
 const today = new Date().toISOString().slice(0, 10);
 const outDir = `ops/${today}`;
 const BASE_URL = env.PLAYWRIGHT_BASE_URL || "";
-const ANTHROPIC_API_KEY = env.ANTHROPIC_API_KEY;
-const TRIAGE_MODEL = env.TRIAGE_MODEL || "claude-sonnet-4-5";
+const LLM_BASE_URL = (env.LLM_BASE_URL || "https://ollama.com").replace(/\/+$/, "");
+const LLM_API_KEY = env.LLM_API_KEY || "";
+const TRIAGE_MODEL = env.LLM_MODEL || "gpt-oss:120b";
 const SITE = env.ATLASSIAN_SITE;
 const EMAIL = env.ATLASSIAN_EMAIL;
 const TOKEN = env.ATLASSIAN_API_TOKEN;
 const PROJECT = env.ATLASSIAN_PROJECT;
+const BUG_TYPE = env.ATLASSIAN_ISSUE_TYPE_BUG || "Bug";
 
 function writeOutput(k, v) {
   if (process.env.GITHUB_OUTPUT && existsSync(process.env.GITHUB_OUTPUT)) {
@@ -56,33 +58,36 @@ function runTests() {
   return { exitCode: run.status, failures };
 }
 
+async function chat(system, user, maxTokens) {
+  const headers = { "content-type": "application/json" };
+  if (LLM_API_KEY) headers.Authorization = `Bearer ${LLM_API_KEY}`;
+  const res = await fetch(`${LLM_BASE_URL}/v1/chat/completions`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({
+      model: TRIAGE_MODEL,
+      temperature: 0.2,
+      max_tokens: maxTokens,
+      messages: [
+        { role: "system", content: system },
+        { role: "user", content: user },
+      ],
+    }),
+  });
+  if (!res.ok) throw new Error(`LLM ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  const data = await res.json();
+  return data.choices?.[0]?.message?.content ?? "";
+}
+
 async function triage(failure) {
-  if (!ANTHROPIC_API_KEY) return null;
+  if (!LLM_API_KEY && LLM_BASE_URL.includes("ollama.com")) return null;
   const messages = await Promise.all(
     failure.errors.slice(0, 2).map(async (err) => {
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST",
-        headers: {
-          "x-api-key": ANTHROPIC_API_KEY,
-          "anthropic-version": "2023-06-01",
-          "content-type": "application/json",
-        },
-        body: JSON.stringify({
-          model: TRIAGE_MODEL,
-          max_tokens: 600,
-          system:
-            "You triage E2E test failures on a Next.js app (CasePilot: case list, case detail with a copilot draft-generator, templates page). Respond with ONLY JSON: {\"root_cause_hypothesis\": string, \"severity\": \"blocker|major|minor\", \"suggested_fix\": string}. Be terse and concrete.",
-          messages: [
-            {
-              role: "user",
-              content: `Test: ${failure.suite} › ${failure.title}\nFile: ${failure.file}\nDeployment: ${BASE_URL}\n\nError:\n${err.slice(0, 3000)}`,
-            },
-          ],
-        }),
-      });
-      if (!res.ok) throw new Error(`LLM ${res.status}`);
-      const data = await res.json();
-      const raw = data.content.map((b) => b.text ?? "").join("");
+      const raw = await chat(
+        "You triage E2E test failures on a Next.js app (CasePilot: case list, case detail with a copilot draft-generator, templates page). Respond with ONLY JSON: {\"root_cause_hypothesis\": string, \"severity\": \"blocker|major|minor\", \"suggested_fix\": string}. Be terse and concrete.",
+        `Test: ${failure.suite} › ${failure.title}\nFile: ${failure.file}\nDeployment: ${BASE_URL}\n\nError:\n${err.slice(0, 3000)}`,
+        600,
+      );
       try {
         return JSON.parse(raw.replace(/```json|```/g, "").trim());
       } catch {
@@ -104,7 +109,7 @@ async function jiraCall(path, opts) {
 }
 
 async function searchBugs(title) {
-  const jql = `project = "${PROJECT}" AND issuetype = Bug AND statusCategory != Done AND summary ~ "${title.replace(/"/g, '\\"').slice(0, 40)}"`;
+  const jql = `project = "${PROJECT}" AND issuetype = "${BUG_TYPE}" AND statusCategory != Done AND summary ~ "${title.replace(/"/g, '\\"').slice(0, 40)}"`;
   const body = JSON.stringify({ jql, fields: ["key", "summary"], maxResults: 5 });
   try {
     return (await jiraCall("/search/jql", { method: "POST", body })).issues ?? [];
@@ -150,7 +155,7 @@ async function fileBug(failure, triageResult, runUrl) {
   const fields = {
     project: { key: PROJECT },
     summary,
-    issuetype: { name: env.ATLASSIAN_ISSUE_TYPE_BUG || "Bug" },
+    issuetype: { name: BUG_TYPE },
     labels: ["e2e", "autonomous", ...(triageResult ? [triageResult.severity] : [])],
     description: adfDoc(detail),
   };
