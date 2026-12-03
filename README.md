@@ -40,6 +40,9 @@ GitHub repo → Settings → Secrets and variables → Actions:
 
 Until secrets are set, workflows log a warning and no-op instead of failing (cron stays enabled).
 
+Repo settings the loops require (Settings → Actions → General):
+- **Workflow permissions**: `read and write` + **"Allow GitHub Actions to create and approve pull requests"** — otherwise agent PRs are rejected by the API.
+
 ## Local development
 
 ```sh
