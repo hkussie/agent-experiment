@@ -9,6 +9,7 @@ next-env.d.ts
 *.tsbuildinfo
 .playwright/
 playwright-report/
+playwright-results.json
 test-results/
 research/
 !research/index.md
