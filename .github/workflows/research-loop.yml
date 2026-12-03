@@ -64,7 +64,7 @@ jobs:
           git push origin "${{ steps.research.outputs.branch }}"
           gh pr create \
             --title "Research scan ${{ steps.research.outputs.date }}" \
-            --body-file "research/${{ steps.research.outputs.date }}/report.md" \
+            --body-file "${{ steps.research.outputs.report }}" \
             --head "${{ steps.research.outputs.branch }}" \
             --base main \
             --label autonomous

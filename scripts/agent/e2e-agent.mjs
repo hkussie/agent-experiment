@@ -5,7 +5,8 @@ const log = (...a) => console.log("[e2e-agent]", ...a);
 
 const env = process.env;
 const today = new Date().toISOString().slice(0, 10);
-const outDir = `ops/${today}`;
+const runId = env.GITHUB_RUN_ID || "local";
+const outDir = `ops/${today}-${runId}`;
 const BASE_URL = env.PLAYWRIGHT_BASE_URL || "";
 const LLM_BASE_URL = (env.LLM_BASE_URL || "https://ollama.com").replace(/\/+$/, "");
 const LLM_API_KEY = env.LLM_API_KEY || "";
@@ -233,7 +234,8 @@ ${r.triage ? `- **Agent triage:** ${r.triage.root_cause_hypothesis}\n- **Suggest
   writeFileSync(`${outDir}/triage.md`, report);
   writeOutput("date", today);
   writeOutput("failures", String(failures.length));
-  writeOutput("branch", `agent/e2e-${today}`);
+  writeOutput("branch", `agent/e2e-${today}-${runId}`);
+  writeOutput("report", `${outDir}/triage.md`);
   log(`done — triage at ${outDir}/triage.md`);
 }
 

@@ -79,7 +79,7 @@ jobs:
           git push origin "${{ steps.e2e.outputs.branch }}"
           gh pr create \
             --title "E2E failures ${{ steps.e2e.outputs.date }} — ${{ steps.e2e.outputs.failures }} failing test(s)" \
-            --body-file "ops/${{ steps.e2e.outputs.date }}/triage.md" \
+            --body-file "${{ steps.e2e.outputs.report }}" \
             --head "${{ steps.e2e.outputs.branch }}" \
             --base main \
             --label autonomous
