@@ -21,7 +21,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -31,40 +31,76 @@ jobs:
       ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
       ATLASSIAN_PROJECT: ${{ vars.ATLASSIAN_PROJECT }}
       ATLASSIAN_ISSUE_TYPE: ${{ vars.ATLASSIAN_ISSUE_TYPE }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
       - name: Preflight
         run: |
           if [ -z "$LLM_API_KEY" ]; then
             echo "::warning::LLM_API_KEY is not set — research loop skipped."
-          elif [ -z "$ATLASSIAN_SITE" ]; then
-            echo "::warning::ATLASSIAN_SITE is not set — research will run but no Jira tickets will be filed."
+          elif [ -z "$VERCEL_TOKEN" ]; then
+            echo "::warning::VERCEL_TOKEN is not set — suggestion PRs will not get ephemeral previews."
           fi
 
-      - name: Run research agent
+      - run: npm ci
+
+      - run: npx playwright install --with-deps chromium
+
+      - name: Run research + codegen agent
         id: research
         if: ${{ env.LLM_API_KEY != '' }}
         run: node scripts/agent/research-loop.mjs "${{ inputs.focus }}"
 
-      - name: Open research PR
+      - name: Commit suggestion branch
         if: ${{ steps.research.outputs.branch != '' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "research-agent[bot]"
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "${{ steps.research.outputs.branch }}"
+          git add -A
           git add -f research/
-          git commit -m "research: market scan ${{ steps.research.outputs.date }}"
+          git commit -m "research: market scan + feature codegen ${{ steps.research.outputs.date }}"
           git push origin "${{ steps.research.outputs.branch }}"
+
+      - name: Deploy ephemeral preview
+        id: deploy
+        if: ${{ steps.research.outputs.branch != '' && env.VERCEL_TOKEN != '' }}
+        run: |
+          DEPLOY_URL=$(npx vercel@latest deploy --yes --token "$VERCEL_TOKEN" | tail -1)
+          echo "url=$DEPLOY_URL" >> "$GITHUB_OUTPUT"
+
+      - name: Add preview URL to PR body
+        if: ${{ steps.deploy.outputs.url != '' }}
+        run: |
+          printf '\n## Ephemeral preview deployment\n\nDeployed from this suggestion branch (ephemeral):\n\n%s\n' "${{ steps.deploy.outputs.url }}" >> "${{ steps.research.outputs.prbody }}"
+
+      - name: Create suggestion PR
+        if: ${{ steps.research.outputs.branch != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           gh pr create \
-            --title "Research scan ${{ steps.research.outputs.date }}" \
-            --body-file "${{ steps.research.outputs.report }}" \
+            --title "Product suggestions ${{ steps.research.outputs.date }} — ideas, code, tests" \
+            --body-file "${{ steps.research.outputs.prbody }}" \
             --head "${{ steps.research.outputs.branch }}" \
             --base main \
             --label autonomous
+
+      - name: Upload feature artifacts (screenshots + video)
+        if: ${{ always() && steps.research.outputs.branch != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: feature-e2e-artifacts-${{ steps.research.outputs.date }}-${{ github.run_id }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14
+          if-no-files-found: ignore
