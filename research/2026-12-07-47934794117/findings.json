@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-07",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. This appears to"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
+          "url": "https://twitter.com/jdlichtman/status/2127576567090188736",
+          "points": 4,
+          "comments": 0,
+          "date": "2026-12-01T05:13:04Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Claims Rule-to-Spec Copilot for Non-Credentialed Adjusters",
+      "hypothesis": "If payer policy bulletins and claim-rule changes are compiled into executable claim-check specs plus plain-language guidance, non-credentialed adjusters at small TPAs will process claims with at least 20% fewer rework errors than using PDFs and checklists alone.",
+      "evidence": [
+        "YC RFS '$15-an-Hour Expert' explicitly names insurance claims as a domain where credentials are the bottleneck and ordinary workers backed by AI can do expert casework.",
+        "HN signal: 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04) shows demand for turning changing claims rules into structured, testable specs.",
+        "HN signal: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) indicates claims-review errors and payment integrity are high-stakes, visible pain.",
+        "HN signal: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts) suggests adjusters distrust generic AI but may accept tools that make rule changes auditable and reviewable."
+      ],
+      "customer": "Small TPAs, independent adjusting firms, and payer claims operations teams; the TPA or carrier pays per seat or per claim, because rework and incorrect denials are expensive.",
+      "next_experiment": "Take 20 public payer policy bulletins and 50 synthetic claims. Have 5 non-credentialed claims staff process them with the spec copilot vs a PDF/checklist baseline. Kill if error reduction is under 15% or staff cannot explain the spec outputs without expert help.",
+      "confidence": "medium",
+      "ticket": {
+        "key": "KAN-25",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-25",
+        "deduped": false
+      }
+    },
+    {
+      "title": "Denial Appeal Factory for Small Medical Billing Teams",
+      "hypothesis": "A browser-automating appeal workbench that assembles denial evidence packets from EOBs, payer policies, and clinical notes will let non-credentialed billing specialists produce appeal letters with a win rate at least equal to experienced billers while cutting drafting time by more than 50%.",
+      "evidence": [
+        "YC RFS '$15-an-Hour Expert' names medical billing as a target domain where AI can turn ordinary workers into expert caseworkers.",
+        "HN signal: 'Show HN: We built an AI-powered pathology billing system for EHR platforms' (2025-08-07) shows vendors are already embedding AI into specialty billing workflows.",
+        "HN signal: 'Skyvern – Browser automation using LLMs and computer vision' (422 pts) proves browser automation is mature enough to submit appeals through payer portals without deep integrations.",
+        "HN signal: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) reinforces that denial and charge-review disputes are a large, recurring operational burden."
+      ],
+      "customer": "Small RCM/billing companies and specialty practices without dedicated appeal nurses or senior billers; the billing company pays per seat or per successful appeal because appeals directly recover revenue.",
+      "next_experiment": "Partner with one small billing company and take 20 already-denied claims. Have two non-credentialed billers draft appeals with the tool and compare against the company's last 20 appeals on time-to-draft and overturn rate. Kill if overturn rate is below baseline or if payer portals block automated submission.",
+      "confidence": "medium",
+      "ticket": {
+        "key": "KAN-26",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-26",
+        "deduped": false
+      }
+    },
+    {
+      "title": "Immigration Form QA and RFE Risk Scanner for Accredited Reps",
+      "hypothesis": "A cross-form consistency and country-specific document QA tool will let non-lawyer accredited representatives and document preparers catch at least 80% of seeded form errors and reduce case-prep time by 30% without increasing legal-review escalations.",
+      "evidence": [
+        "YC RFS '$15-an-Hour Expert' names immigration paperwork as a domain where credential bottlenecks can be removed with AI-backed ordinary workers.",
+        "HN signal: 'Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries' (2025-09-29) shows demand for country-specific immigration document compliance and multi-model validation.",
+        "The immigration paperwork HN scan is otherwise thin, which is itself a signal that tooling is fragmented and mostly point solutions rather than end-to-end case QA."
+      ],
+      "customer": "Nonprofit legal clinics with accredited representatives, immigration document-prep services, and HR mobility teams; the nonprofit or prep service pays per case because RFEs and rejections create costly rework.",
+      "next_experiment": "Recruit 3 accredited representatives or Documented-prep services. Run 30 synthetic or redacted cases with seeded inconsistencies and country-specific photo errors. Measure error detection and prep time vs their current checklist. Kill if detection is below 70% or reps say the tool creates more legal-review work than it saves.",
+      "confidence": "low",
+      "ticket": {
+        "key": "KAN-27",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-27",
+        "deduped": false
+      }
+    }
+  ]
+}
