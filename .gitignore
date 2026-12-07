@@ -11,7 +11,9 @@ next-env.d.ts
 playwright-report/
 playwright-results.json
 test-results/
-research/
+research/*
 !research/index.md
+outreach/*
+!outreach/index.md
 .DS_Store
 .vercel

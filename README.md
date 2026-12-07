@@ -16,9 +16,12 @@ Copilot drafts are template-driven placeholders today; swapping in LLM-backed ge
 
 | Loop | Trigger | What it does | Output |
 |---|---|---|---|
-| [Research & Ideation](.github/workflows/research-loop.yml) | cron `0 9 * * 1-5` (Mon–Fri) + manual | Gathers YC RFS + HN signals, generates scored product ideas, files Jira tickets | Branch `agent/research-<date>` PR + Jira tickets |
-| [E2E Quality](.github/workflows/e2e-agent.yml) | cron `0 6 * * *` (daily) + manual | Runs Playwright against the deployed app, triages failures, dedupes and files Jira bugs | Branch `agent/e2e-<date>` PR + Jira bug tickets |
+| [Research & Ideation](.github/workflows/research-loop.yml) | cron `0 9 * * 1-5` + manual | Gathers YC RFS + HN signals → scored ideas → Jira tickets → **generates working feature code + E2E specs (build-fix loop, max 3 attempts)** → runs Playwright with screenshots + video | Branch PR with code, tests, artifacts + ephemeral Vercel preview + Jira tickets |
+| [E2E Quality](.github/workflows/e2e-agent.yml) | cron `0 6 * * *` + manual | Runs Playwright against the deployed app, triages failures, dedupes and files Jira bugs | Branch `agent/e2e-<date>` PR + Jira bug tickets |
+| [Outreach Pipeline](.github/workflows/outreach-loop.yml) | cron `0 10 * * 1` (Mondays) + manual | Builds agency trial-prospect pipelines with draft outreach (archetypes + public channels only — no fabricated contacts, nothing auto-sent) | Branch PR + `outreach/` data + Jira summary ticket |
 | [CI](.github/workflows/ci.yml) | PRs/pushes to main | Build + Playwright E2E against a local production server | Green/red check |
+
+All agents inline [`ARCHITECTURE.md`](ARCHITECTURE.md) into their system prompts — every idea and every generated file must state its backend/architectural impact (data model, API boundaries, migration path). Generated code is path-whitelisted to `src/` and `e2e/` with no new dependencies.
 
 Every autonomous artifact (tickets, PRs) is marked for **human triage** — the loops propose; people dispose.
 
@@ -35,6 +38,8 @@ GitHub repo → Settings → Secrets and variables → Actions:
 | `ATLASSIAN_EMAIL` | secret | Atlassian account email |
 | `ATLASSIAN_API_TOKEN` | secret | id.atlassian.com → API tokens |
 | `PLAYWRIGHT_BASE_URL` | secret | deployed app URL (e.g. Vercel) |
+| `VERCEL_TOKEN` | secret | scoped Vercel token for ephemeral preview deploys of suggestion branches (create in Vercel → Settings → Tokens) |
+| `VERCEL_ORG_ID` / `VERCEL_PROJECT_ID` | variable | CLI deploy targets for preview deployments |
 | `ATLASSIAN_PROJECT` | variable | Jira project KEY, e.g. `CP` |
 | `ATLASSIAN_ISSUE_TYPE` | variable | default `Story` (research) |
 
@@ -56,7 +61,10 @@ Deployed URL is injected into E2E runs via `PLAYWRIGHT_BASE_URL`.
 
 ## Roadmap for the agent experiment
 
-- [ ] Deploy to Vercel, wire `PLAYWRIGHT_BASE_URL`
+- [x] Deploy to Vercel, wire `PLAYWRIGHT_BASE_URL`
+- [x] Research PRs carry generated code + tests (build-verified) with screenshots/video artifacts
+- [x] Architectural awareness via ARCHITECTURE.md inlined into agent prompts
+- [x] Outreach pipeline agent with separate storage
+- [ ] Vercel GitHub integration for auto-previews on every PR (dashboard step)
 - [ ] LLM-backed copilot drafts with citation grounding
-- [ ] Auto-fix PRs from E2E failures (agent proposes patches)
-- [ ] Idea-to-spec pipeline: research agent drafts full PRDs from accepted tickets
+- [ ] Auto-fix PRs from E2E failures (agent proposes patches for production bugs)
