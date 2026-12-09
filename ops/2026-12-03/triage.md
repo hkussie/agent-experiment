@@ -2,24 +2,23 @@
 
 Deployment: https://agent-experiment-hkussie-6162s-projects.vercel.app
 
-Workflow run: https://github.com/hkussie/agent-experiment/actions/runs/47060316363
 
 6 failing test(s):
 
 | Test | Severity | Ticket |
 |---|---|---|
-| app.spec.ts › dashboard loads with brand and stats | blocker | [KAN-4](https://expert-on-demand.atlassian.net/browse/KAN-4) |
-| app.spec.ts › navigation reaches cases and templates | blocker | [KAN-5](https://expert-on-demand.atlassian.net/browse/KAN-5) |
-| app.spec.ts › case grid lists seeded cases and opens a detail page | major | [KAN-6](https://expert-on-demand.atlassian.net/browse/KAN-6) |
-| app.spec.ts › copilot generates a draft with confidence tag | blocker | [KAN-7](https://expert-on-demand.atlassian.net/browse/KAN-7) |
-| app.spec.ts › template library renders all seeded templates | major | [KAN-8](https://expert-on-demand.atlassian.net/browse/KAN-8) |
-| app.spec.ts › unknown case id returns not found | major | [KAN-9](https://expert-on-demand.atlassian.net/browse/KAN-9) |
+| app.spec.ts › dashboard loads with brand and stats | blocker | no-jira-creds |
+| app.spec.ts › navigation reaches cases and templates | blocker | no-jira-creds |
+| app.spec.ts › case grid lists seeded cases and opens a detail page | blocker | no-jira-creds |
+| app.spec.ts › copilot generates a draft with confidence tag | major | no-jira-creds |
+| app.spec.ts › template library renders all seeded templates | major | no-jira-creds |
+| app.spec.ts › unknown case id returns not found | major | no-jira-creds |
 
 ## Details
 
 ### 1. app.spec.ts › dashboard loads with brand and stats
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-4
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m failed
@@ -41,24 +40,24 @@ Call log:
   6 |   await expect(page.getByTestId("dashboard")).toBeVisible();
   7 |   await expect(page.getByTestId("stat-active-cases")).toBeVisible();
   8 |   await expect(page.getByTestId("stat-outstanding")).toBeVisible();
-    at /home/runner/work/agent-experiment/agent-experiment/e2e/app.spec.ts:5:43
+    at /Users/hkussie/Desktop/yc_agent_experiment/e2e/app.spec.ts:5:43
 ```
-- **Agent triage:** `getByTestId('brand')` never appears on `/` — the page either redirected (auth/middleware or root redirect to /cases/login) or the deployed build renders an error/blank shell, so no element with data-testid="brand" exists in the DOM.
-- **Suggested fix:** Run the test with `--trace on` / capture `page.url()` and `page.content()` right after `goto('/')` to see the actual landing page. If redirected, bypass auth for previews (seed a test session cookie or exclude / from middleware) and point the spec at the real dashboard route. If it renders but testid is missing, add `data-testid="brand"` to the dashboard header component. Confirm the deployment URL serves the expected build (curl the page).
+- **Agent triage:** Root URL is not rendering the dashboard or the brand element lacks data-testid='brand' (common causes: Vercel deployment protection/login redirect, root redirect to /cases, or test ID not added in deployed build).
+- **Suggested fix:** Open the deployment root and check final URL/HTML. Disable Vercel deployment protection for test, ensure / renders the dashboard (or update test to goto the correct dashboard path), and add data-testid="brand" to the CasePilot brand element in that page.
 
 ### 2. app.spec.ts › navigation reaches cases and templates
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-5
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 [31mTest timeout of 30000ms exceeded.[39m
 ```
-- **Agent triage:** Navigation hangs because the Vercel preview URL is behind deployment protection (SSO/password gate) or the case-list page blocks on a slow/unresolved server-side data fetch, so the new route never reaches a stable load state within 30s.
-- **Suggested fix:** First check: curl -I the deployment URL for a 401/302 to vercel.com/sso — if so, disable Vercel Authentication for preview or pass a bypass token/cookie in Playwright (extraHTTPHeaders x-vercel-protection-bypass). Otherwise add a generous waitForURL/page.waitForLoadState('networkidle') with a longer expect timeout, mock/stub the case API in tests, and increase test timeout to 60s to distinguish infra latency from a hang.
+- **Agent triage:** The Vercel preview deployment is protected (Vercel Authentication/SSO) or middleware redirects unauthenticated requests, so Playwright never reaches the cases/templates UI and times out waiting for navigation/selectors.
+- **Suggested fix:** Disable deployment protection for the test URL or pass Vercel Protection Bypass for Automation headers/cookies in Playwright config; also replace broad load/networkidle waits with explicit waitForURL(/cases/) and waitForSelector assertions.
 
 ### 3. app.spec.ts › case grid lists seeded cases and opens a detail page
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-6
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
@@ -80,24 +79,24 @@ Call log:
   22 |   await page.getByTestId("case-card-case-1042").click();
   23 |   await expect(page.getByTestId("case-detail")).toBeVisible();
   24 |   await expect(page.getByTestId("case-checklist")).toBeVisible();
-    at /home/runner/work/agent-experiment/agent-experiment/e2e/app.spec.ts:21:57
+    at /Users/hkussie/Desktop/yc_agent_experiment/e2e/app.spec.ts:21:57
 ```
-- **Agent triage:** {"root_cause_hypothesis":"The deployed /cases page is not rendering seeded case case-1042, most likely because the preview/Vercel database was not seeded with that fixture (or /cases is auth-redirected/stuck loading), so the test id never appears.","severity":"major","suggested_fix":"Run an idempotent seed against the deployed target env before E2E (upsert case id 'case-1042'), verify /cases is accessible without auth or add stored
-- **Suggested fix:** 
+- **Agent triage:** The /cases page isn't rendering any case cards at all (not just 1042): the preview deployment has no seeded data — its DB/env vars (DATABASE_URL or seed step) aren't provisioned, so the list fetch returns empty/error and the page shows empty or loading state. Secondary possibility: the testid changed format (e.g. case-card-1042 without the 'case-' prefix) after a refactor, but an empty grid from missing seed data is more likely given a fresh Vercel deployment.
+- **Suggested fix:** 1) Verify the deployed page: open /cases on the preview URL and check for empty-state/error; check build logs for the seed script. 2) Provision the preview env DB and run the seed (add `prisma db seed`/seed API to the build or a post-deploy step; ensure DATABASE_URL is set for Preview scope). 3) Make the test resilient: wait for the grid container, assert card count > 0, and fail with the page's error text if the list is empty. 4) If the DOM shows a different testid, align the component's data-testid to `case-card-${id}`.
 
 ### 4. app.spec.ts › copilot generates a draft with confidence tag
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-7
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 [31mTest timeout of 30000ms exceeded.[39m
 ```
-- **Agent triage:** The test is waiting up to 30s for the copilot draft response/confidence tag, but the deployed copilot API call never resolves—likely missing/misconfigured LLM API env vars on the Vercel preview, an unhandled route error, or no test stub for the slow external call.
-- **Suggested fix:** In app.spec.ts, intercept the copilot draft POST route and return a deterministic mocked draft with a confidence tag; assert the tag appears. Separately verify the preview deployment has the required LLM API key/env vars and that /api/copilot returns a fast error instead of hanging.
+- **Agent triage:** Copilot draft generation request is hanging or exceeding Playwright's default 30s timeout (LLM latency/cold start, missing env/config, or API route not resolving), so the confidence tag never appears before timeout.
+- **Suggested fix:** Reproduce with network/console logs; wait explicitly for the copilot API response, then assert the confidence tag. Increase test/expect timeout to 60–90s, verify deployment env vars and route maxDuration, and mock/stub the LLM in E2E to remove external latency.
 
 ### 5. app.spec.ts › template library renders all seeded templates
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-8
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
@@ -119,14 +118,14 @@ Call log:
   40 |   await expect(page.getByTestId("template-card-tpl-insurance-appeal")).toBeVisible();
   41 |   await expect(page.getByTestId("template-card-tpl-billing-resubmission")).toBeVisible();
   42 |   await expect(page.getByTestId("template-card-tpl-immigration-evidence")).toBeVisible();
-    at /home/runner/work/agent-experiment/agent-experiment/e2e/app.spec.ts:39:80
+    at /Users/hkussie/Desktop/yc_agent_experiment/e2e/app.spec.ts:39:80
 ```
-- **Agent triage:** The /templates page renders no template cards in the preview deployment: either the client-side fetch to the templates API fails/hangs (env vars or DB not seeded on the Vercel preview) so an empty/loading state persists past 5s, or the rendered testid does not match 'template-card-tpl-benefits-redetermination' (naming/prefix mismatch). Since the very first assertion fails after full 5s auto-wait, it is a data/render issue rather than a timing race.
-- **Suggested fix:** Open https://agent-experiment-hkussie-6162s-projects.vercel.app/templates and inspect network/DOM. 1) Confirm the templates API returns the 4 seeded rows in preview (seed the preview DB in the deploy/CI step; set required env vars in Vercel preview). 2) Verify the card testid is `template-card-${template.id}` and that the seed ids match tpl-benefits-redetermination etc. 3) Render cards server-side or await the list container (`await expect(page.getByTestId('template-list')).toBeVisible()`) before asserting cards, and add explicit empty/error-state UI so failures are diagnosable.
+- **Agent triage:** The /templates page renders its list from runtime data (DB/API/seed fixture) that isn't populated on the Vercel preview deployment, so it renders the empty/loading state and no template-card-* testids exist. Secondary possibility: testid uses a different id source than the seeded slug 'tpl-benefits-redetermination' (e.g. generated uuid, or testid pattern template-card-${id} vs ${slug}).
+- **Suggested fix:** Reproduce against the preview URL: curl the templates data source (/api/templates) and check the page HTML for the empty state. If data is missing, run the seed script against the preview DATABASE_URL (or import the static seeded fixtures as a fallback in the templates page) and redeploy. If data is present, compare the rendered testid to 'template-card-tpl-benefits-redetermination' and align the card's data-testid to the seeded slug. Also add a console/network assertion and await the list container before asserting cards, so failures show whether it's empty-state vs wrong testid.
 
 ### 6. app.spec.ts › unknown case id returns not found
 - **File:** `app.spec.ts`
-- **Ticket:** https://expert-on-demand.atlassian.net/browse/KAN-9
+- **Ticket:** no-jira-creds
 - **Error:**
 ```
 Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
@@ -140,10 +139,10 @@ Received: [31m200[39m
      |                              ^
   48 | });
   49 |
-    at /home/runner/work/agent-experiment/agent-experiment/e2e/app.spec.ts:47:30
+    at /Users/hkussie/Desktop/yc_agent_experiment/e2e/app.spec.ts:47:30
 ```
-- **Agent triage:** {"root_cause_hypothesis":"The /cases/[id] route renders an empty/'not found' UI without throwing notFound() from a server component, or notFound() is thrown after the RSC shell has already flushed (loading.tsx/Suspense streaming), so Next.js has committed a 200 status before the 404 can be set. Also possible: the route is statically optimized/ISR-cached and serves a 200 for unknown params.","severity":"major","suggested_fix":"In the server component at app/cases/[id]/page.tsx, look up the case b
-- **Suggested fix:** 
+- **Agent triage:** /cases/[id] renders a client-side shell and never calls notFound() for a missing case, so Next.js streams/returns HTTP 200 (the 'not found' UI, if any, is client-rendered). The test asserts the response status, which only works if the server component resolves the case and calls notFound() before the response is committed.
+- **Suggested fix:** In app/cases/[id]/page.tsx (server component), look up the case before rendering and call notFound() when it's absent; make the route dynamic (export const dynamic = 'force-dynamic') so it isn't prerendered to a 200 shell. Move any data fetch out of the client component into the server component, and verify locally with curl -o /dev/null -s -w '%{http_code}' against /cases/case-does-not-exist.
 
 ---
 *Filed autonomously by the E2E agent. Fix ownership goes to a human reviewer — nothing is merged without review.*

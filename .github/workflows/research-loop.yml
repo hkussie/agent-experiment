@@ -59,12 +59,12 @@ jobs:
           git config user.name "research-agent[bot]"
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "${{ steps.research.outputs.branch }}"
-          git add research/
+          git add -f research/
           git commit -m "research: market scan ${{ steps.research.outputs.date }}"
           git push origin "${{ steps.research.outputs.branch }}"
           gh pr create \
             --title "Research scan ${{ steps.research.outputs.date }}" \
-            --body-file "research/${{ steps.research.outputs.date }}/report.md" \
+            --body-file "${{ steps.research.outputs.report }}" \
             --head "${{ steps.research.outputs.branch }}" \
             --base main \
             --label autonomous

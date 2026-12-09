@@ -20,7 +20,8 @@ const SEEDS = [
 ];
 
 const today = new Date().toISOString().slice(0, 10);
-const outDir = `research/${today}`;
+const runId = env.GITHUB_RUN_ID || "local";
+const outDir = `research/${today}-${runId}`;
 
 async function fetchJson(url) {
   const res = await fetch(url, { headers: { "User-Agent": "casepilot-research-agent/0.1" } });
@@ -113,15 +114,20 @@ Produce a JSON array of up to 3 product ideas. Each item:
   "confidence": "low|medium|high"
 }`;
 
-  return chat(system, user, 2000);
+  return chat(system, user, 8000);
 }
 
 function parseIdeas(raw) {
   const cleaned = raw.replace(/```json/gi, "```").split("```").filter((s) => s.trim().startsWith("["));
-  const candidate = cleaned[0]?.replace(/```/g, "").trim() ?? raw;
-  const parsed = JSON.parse(candidate);
-  if (!Array.isArray(parsed) || parsed.length === 0) throw new Error("no ideas parsed");
-  return parsed;
+  const candidate = cleaned[0]?.replace(/```/g, "").trim() ?? raw.trim();
+  try {
+    const parsed = JSON.parse(candidate);
+    if (!Array.isArray(parsed) || parsed.length === 0) throw new Error("no ideas parsed");
+    return parsed;
+  } catch (e) {
+    console.error("[research] raw LLM output (first 500 chars):", candidate.slice(0, 500));
+    throw e;
+  }
 }
 
 function jiraAuth() {
@@ -265,7 +271,8 @@ ${filed
   writeFileSync(`${outDir}/report.md`, report);
   writeFileSync(`${outDir}/findings.json`, JSON.stringify({ date: today, sources, ideas: filed }, null, 2));
   writeOutput("date", today);
-  writeOutput("branch", `agent/research-${today}`);
+  writeOutput("branch", `agent/research-${today}-${runId}`);
+  writeOutput("report", `${outDir}/report.md`);
   log(`done: ${filed.length} idea(s), report at ${outDir}/report.md`);
 }
 
