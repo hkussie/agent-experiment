@@ -1,0 +1,68 @@
+name: Outreach Pipeline Loop
+
+on:
+  schedule:
+    - cron: "0 10 * * 1"
+  workflow_dispatch:
+    inputs:
+      focus:
+        description: "Optional outreach focus (e.g. a region or agency type)"
+        default: ""
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: outreach-loop
+  cancel-in-progress: false
+
+jobs:
+  outreach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      ATLASSIAN_SITE: ${{ secrets.ATLASSIAN_SITE }}
+      ATLASSIAN_EMAIL: ${{ secrets.ATLASSIAN_EMAIL }}
+      ATLASSIAN_API_TOKEN: ${{ secrets.ATLASSIAN_API_TOKEN }}
+      ATLASSIAN_PROJECT: ${{ vars.ATLASSIAN_PROJECT }}
+      ATLASSIAN_ISSUE_TYPE: ${{ vars.ATLASSIAN_ISSUE_TYPE }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Preflight
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "::warning::LLM_API_KEY is not set — outreach loop skipped."
+          fi
+
+      - name: Run outreach agent
+        id: outreach
+        if: ${{ env.LLM_API_KEY != '' }}
+        run: node scripts/agent/outreach-agent.mjs "${{ inputs.focus }}"
+
+      - name: Open outreach PR
+        if: ${{ steps.outreach.outputs.branch != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "outreach-agent[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "${{ steps.outreach.outputs.branch }}"
+          git add -f outreach/
+          git commit -m "outreach: pipeline scan ${{ steps.outreach.outputs.date }}"
+          git push origin "${{ steps.outreach.outputs.branch }}"
+          gh pr create \
+            --title "Outreach pipeline ${{ steps.outreach.outputs.date }}" \
+            --body-file "${{ steps.outreach.outputs.report }}" \
+            --head "${{ steps.outreach.outputs.branch }}" \
+            --base main \
+            --label autonomous

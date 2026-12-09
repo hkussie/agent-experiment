@@ -11,6 +11,8 @@ export default defineConfig({
   use: {
     baseURL,
     trace: "retain-on-failure",
+    screenshot: "on",
+    video: "on",
   },
   projects: [
     {
