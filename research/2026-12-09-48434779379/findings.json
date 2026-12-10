@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. This appears to"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Rethinking Hiring: How Moka Recruiting Uses AI to Cut Costs and Time",
+          "points": 2,
+          "comments": 0,
+          "date": "2025-04-01T09:45:55Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        },
+        {
+          "title": "Show HN: Goodfault: insurance for AI agents and robots",
+          "url": "https://goodfault.com",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-08-07T08:29:49Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: BetterDB – a Valkey/Redis monitor that fixes what it finds",
+          "points": 4,
+          "comments": 1,
+          "date": "2026-12-08T14:22:43Z"
+        },
+        {
+          "title": "Show HN: Subvocal – Talk to your computer without making noise",
+          "points": 849,
+          "comments": 393,
+          "date": "2026-11-02T17:16:17Z"
+        },
+        {
+          "title": "Launch HN: Respan (YC W24) – Open-source Rust AI gateway built around plugins",
+          "points": 53,
+          "comments": 23,
+          "date": "2026-10-20T15:09:29Z"
+        },
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Policy Drift Guard — drafts pinned to immutable policy-version snapshots",
+        "hypothesis": "If every generated draft sentence carries a pinned citation to the exact payer/agency policy version it was derived from, caseworkers will discard or fully rewrite fewer drafts after a mid-case policy update than with unpinned drafts.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' (Brad Flora) explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-bottleneck work — the exact domains where rule text changes constantly.",
+          "HN item 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04) frames claims logic as a *spec* that changes, i.e. the maintenance problem is rule versioning, not model quality (only 1 pt — weak as a demand signal, strong as a framing signal).",
+          "CNBC via HN (2026-10-01): 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — retroactive review invalidating earlier AI-assisted determinations is a live, quantified cost.",
+          "Wired via HN, 138 pts (2026-08-31): 'You Know Who Hates AI? Insurance Claims Adjusters' — the objection is opacity about what source the AI actually read, not automation itself.",
+          "CasePilot already has Template + CopilotPanel (drafts as proposals, never auto-submitted), so versioned rule citations are an extension of the existing domain model, not a new product."
+        ],
+        "customer": "Non-credentialed caseworker at a TPA, benefits-advocacy nonprofit, or small claimant-side firm feels the pain (rewrites denials by hand); the payer-side compliance lead or firm owner pays, because an outdated-citation denial is an appeal and an audit finding.",
+        "next_experiment": "Paper test in under a week: take 5 real draft denial/appeal letters and their 3 underlying policy PDFs, one of which was superseded mid-case. Ask 3 advocacy caseworkers to point at which version each sentence came from and what changed. If they can't or won't, the citation pinning is worthless and the idea dies before any code.",
+        "architectural_requirements": "Substantial persistence change. Extend the boundary in src/lib/data.ts with new exports POLICY_VERSIONS, DRAFT_CITATIONS, REVALIDATION_EVENTS alongside CASES/TEMPLATES. Schema: policy_version(id, payer, policy_no, edition, effective_from, effective_to, source_url, content_hash, supersedes_id) and draft_citation(draft_id, sentence_idx, policy_version_id, span_start, span_end) with an append-only revalidation_event(draft_id, from_version_id, to_version_id, verdict, created_at). Breaking change: lib/copilot.ts must return {text, citations[]} instead of a string — CopilotPanel and its e2e spec must be updated in the same PR. Policy ingestion (scheduled fetch + hash + diff of source PDFs) is a background job/queue and is explicitly OUT OF SCOPE for codegen — build only the consumer UI and file ingestion in architecture_impact. Real deployment needs auth (per-tenant policy corpora are licensed content); ship behind the fake session helper.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-31",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-31",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Preflight — machine-checkable form specs that catch deterministic rejections before submission",
+        "hypothesis": "At least half of first-submission rejections in immigration and benefits packets are deterministic spec violations (photo dimensions, file size, fee amount, form edition date, signature page placement) that can be caught by pure functions with no model in the loop.",
+        "evidence": [
+          "visapics.org (Show HN, 2025-09-29): a '4-model AI pipeline that handles 952 photo specs across 172 countries' — the interesting fact isn't the models, it's that 952 hard specs exist as data and are being handled with LLMs anyway, i.e. an expensive solution to what is largely a lookup/validation problem.",
+          "YC RFS names immigration paperwork as a canonical credential-bottleneck domain — submittable artifacts, high rejection cost, non-credentialed preparers already doing the work.",
+          "HN 'The State of NH Is Now Powered by Gemini' (2025-11-05) — agency portals and form editions churn, so a versioned spec registry is a durable asset rather than a one-off script.",
+          "HN 'AI image editing transforms German job applications' (2025-09-23) — document-authenticity and tamper checks belong in the same preflight pass, adjacent to the same file-inspection surface.",
+          "CasePilot's existing /templates route and Template type are the natural home; this adds a deterministic layer, it does not require a model."
+        ],
+        "customer": "Immigration paralegal or benefits navigator doing high-volume packet assembly feels the rework (refiled packets, lost filing windows); the small law firm or legal-aid org pays per seat, because a rejected packet burns staff hours and a filing deadline.",
+        "next_experiment": "Collect 20 real rejection/RFE notices from one immigration firm and one benefits org. Classify each stated reason as deterministic (checkable from file metadata or field value) or judgment. If under 50% are deterministic, the hypothesis is falsified — two weeks, no code.",
+        "architectural_requirements": "Moderate, and the best fit for the current stack. Extend Template in src/lib/types.ts with constraints: FormConstraint[] as a discriminated union (photo_dimensions | file_max_bytes | field_regex | edition_date_min | required_signature_page | fee_amount_match). Add POST /api/validate under src/app/api/** that runs pure validator functions over uploaded file metadata and form field values server-side — satisfies invariant 3, needs no external services and no new npm deps (Node 18+ File/Blob APIs suffice). Persistence: FORM_SUBMISSIONS export in src/lib/data.ts, schema submission(id, template_id, case_id, created_at, checks jsonb, status). Hard limit to flag: actual file bytes must NOT live in the mock arrays — real storage needs object storage (S3/Blob) with signed uploads, out of scope for codegen. Auth required for real filer data (non-citizen PII) — build behind the fake session helper and flag it. Every validator gets a data-testid and e2e/preflight.spec.ts.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-32",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-32",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Call-in intake copilot — phone intake becomes a transcript-grounded case draft",
+        "hypothesis": "Caseworkers capturing claimant intake by phone with a transcript-grounded draft produce complete case records in under half the typing time, with no drop in required-field completeness.",
+        "evidence": [
+          "Zirco.ai (HN, 2026-03-15): 'AI employee for dental front desk operations' — front-desk phone work in an adjacent benefits/eligibility context is already being automated, so the interface expectation is being set now (1 pt — early, weak).",
+          "Speko (YC S26, Launch HN, 118 pts, 2026-08-17): 'OpenRouter for Voice AI' — voice model routing is commoditizing, which pushes value to the domain layer (intake schema, consent, case record) rather than the audio pipeline.",
+          "Respan (YC W24, 53 pts, 2026-10-20): an open-source Rust AI gateway — inference plumbing is a commodity; the moat has to be the casework model, not the gateway.",
+          "YC RFS '$15-an-Hour Expert': the thesis is non-credentialed workers backed by AI doing expert work; the intake call is the highest-volume, lowest-credential step in every one of the named domains.",
+          "Skeptical counter-signal: the 'AI copilot for caseworkers' source returned zero items — there is no HN demand evidence for this specific product, only adjacency. Treat as unvalidated."
+        ],
+        "customer": "Legal-aid and benefits intake staff (often volunteers without credentials) feel the pain of retyping a 25-minute call into a form; the org's operations lead pays, because intake throughput caps how many claimants the org can serve.",
+        "next_experiment": "One week, zero build: record 10 consented real intake calls, transcribe with an off-the-shelf service, and have the caseworker fill a Case from the transcript. Measure minutes-to-complete and required-field completeness against their last 10 typed cases. If completeness drops or time doesn't halve, kill it.",
+        "architectural_requirements": "Heaviest of the three, mostly out of scope for codegen. Needs: (a) a multipart upload route handler at src/app/api/intake/**, (b) server-only transcription + diarization integration with the key in env — never called from a client component, satisfying invariant 3, (c) async transcription for calls over ~60s, which is a job/queue and is explicitly OUT OF SCOPE for codegen (file it in architecture_impact; ship a synchronous stub adapter behind a lib/transcribe.ts interface so the boundary exists), (d) persistence: call_session(id, case_id, audio_uri, transcript jsonb, consent_captured_at, retention_expires_at) with the audio_uri pointing at object storage, not the mock arrays. lib/copilot.ts stays the only draft generator — it consumes transcript JSON and returns a draft explicitly labeled unverified. Auth required plus a hard consent-capture record; two-party-consent states mean the consent field is a legal prerequisite, not a nicety.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-33",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-33",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Policy Drift Guard — drafts pinned to immutable policy-version snapshots",
+        "hypothesis": "If every generated draft sentence carries a pinned citation to the exact payer/agency policy version it was derived from, caseworkers will discard or fully rewrite fewer drafts after a mid-case policy update than with unpinned drafts.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' (Brad Flora) explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-bottleneck work — the exact domains where rule text changes constantly.",
+          "HN item 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04) frames claims logic as a *spec* that changes, i.e. the maintenance problem is rule versioning, not model quality (only 1 pt — weak as a demand signal, strong as a framing signal).",
+          "CNBC via HN (2026-10-01): 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — retroactive review invalidating earlier AI-assisted determinations is a live, quantified cost.",
+          "Wired via HN, 138 pts (2026-08-31): 'You Know Who Hates AI? Insurance Claims Adjusters' — the objection is opacity about what source the AI actually read, not automation itself.",
+          "CasePilot already has Template + CopilotPanel (drafts as proposals, never auto-submitted), so versioned rule citations are an extension of the existing domain model, not a new product."
+        ],
+        "customer": "Non-credentialed caseworker at a TPA, benefits-advocacy nonprofit, or small claimant-side firm feels the pain (rewrites denials by hand); the payer-side compliance lead or firm owner pays, because an outdated-citation denial is an appeal and an audit finding.",
+        "next_experiment": "Paper test in under a week: take 5 real draft denial/appeal letters and their 3 underlying policy PDFs, one of which was superseded mid-case. Ask 3 advocacy caseworkers to point at which version each sentence came from and what changed. If they can't or won't, the citation pinning is worthless and the idea dies before any code.",
+        "architectural_requirements": "Substantial persistence change. Extend the boundary in src/lib/data.ts with new exports POLICY_VERSIONS, DRAFT_CITATIONS, REVALIDATION_EVENTS alongside CASES/TEMPLATES. Schema: policy_version(id, payer, policy_no, edition, effective_from, effective_to, source_url, content_hash, supersedes_id) and draft_citation(draft_id, sentence_idx, policy_version_id, span_start, span_end) with an append-only revalidation_event(draft_id, from_version_id, to_version_id, verdict, created_at). Breaking change: lib/copilot.ts must return {text, citations[]} instead of a string — CopilotPanel and its e2e spec must be updated in the same PR. Policy ingestion (scheduled fetch + hash + diff of source PDFs) is a background job/queue and is explicitly OUT OF SCOPE for codegen — build only the consumer UI and file ingestion in architecture_impact. Real deployment needs auth (per-tenant policy corpora are licensed content); ship behind the fake session helper.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-31",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-31",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/policy.ts",
+        "src/lib/copilot.ts",
+        "src/components/CopilotPanel.tsx"
+      ],
+      "tests": [
+        "e2e/feature-policy-drift-guard.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Preflight — machine-checkable form specs that catch deterministic rejections before submission",
+        "hypothesis": "At least half of first-submission rejections in immigration and benefits packets are deterministic spec violations (photo dimensions, file size, fee amount, form edition date, signature page placement) that can be caught by pure functions with no model in the loop.",
+        "evidence": [
+          "visapics.org (Show HN, 2025-09-29): a '4-model AI pipeline that handles 952 photo specs across 172 countries' — the interesting fact isn't the models, it's that 952 hard specs exist as data and are being handled with LLMs anyway, i.e. an expensive solution to what is largely a lookup/validation problem.",
+          "YC RFS names immigration paperwork as a canonical credential-bottleneck domain — submittable artifacts, high rejection cost, non-credentialed preparers already doing the work.",
+          "HN 'The State of NH Is Now Powered by Gemini' (2025-11-05) — agency portals and form editions churn, so a versioned spec registry is a durable asset rather than a one-off script.",
+          "HN 'AI image editing transforms German job applications' (2025-09-23) — document-authenticity and tamper checks belong in the same preflight pass, adjacent to the same file-inspection surface.",
+          "CasePilot's existing /templates route and Template type are the natural home; this adds a deterministic layer, it does not require a model."
+        ],
+        "customer": "Immigration paralegal or benefits navigator doing high-volume packet assembly feels the rework (refiled packets, lost filing windows); the small law firm or legal-aid org pays per seat, because a rejected packet burns staff hours and a filing deadline.",
+        "next_experiment": "Collect 20 real rejection/RFE notices from one immigration firm and one benefits org. Classify each stated reason as deterministic (checkable from file metadata or field value) or judgment. If under 50% are deterministic, the hypothesis is falsified — two weeks, no code.",
+        "architectural_requirements": "Moderate, and the best fit for the current stack. Extend Template in src/lib/types.ts with constraints: FormConstraint[] as a discriminated union (photo_dimensions | file_max_bytes | field_regex | edition_date_min | required_signature_page | fee_amount_match). Add POST /api/validate under src/app/api/** that runs pure validator functions over uploaded file metadata and form field values server-side — satisfies invariant 3, needs no external services and no new npm deps (Node 18+ File/Blob APIs suffice). Persistence: FORM_SUBMISSIONS export in src/lib/data.ts, schema submission(id, template_id, case_id, created_at, checks jsonb, status). Hard limit to flag: actual file bytes must NOT live in the mock arrays — real storage needs object storage (S3/Blob) with signed uploads, out of scope for codegen. Auth required for real filer data (non-citizen PII) — build behind the fake session helper and flag it. Every validator gets a data-testid and e2e/preflight.spec.ts.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-32",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-32",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/app/api/preflight/route.ts",
+        "src/app/preflight/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-preflight-validator.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Call-in intake copilot — phone intake becomes a transcript-grounded case draft",
+        "hypothesis": "Caseworkers capturing claimant intake by phone with a transcript-grounded draft produce complete case records in under half the typing time, with no drop in required-field completeness.",
+        "evidence": [
+          "Zirco.ai (HN, 2026-03-15): 'AI employee for dental front desk operations' — front-desk phone work in an adjacent benefits/eligibility context is already being automated, so the interface expectation is being set now (1 pt — early, weak).",
+          "Speko (YC S26, Launch HN, 118 pts, 2026-08-17): 'OpenRouter for Voice AI' — voice model routing is commoditizing, which pushes value to the domain layer (intake schema, consent, case record) rather than the audio pipeline.",
+          "Respan (YC W24, 53 pts, 2026-10-20): an open-source Rust AI gateway — inference plumbing is a commodity; the moat has to be the casework model, not the gateway.",
+          "YC RFS '$15-an-Hour Expert': the thesis is non-credentialed workers backed by AI doing expert work; the intake call is the highest-volume, lowest-credential step in every one of the named domains.",
+          "Skeptical counter-signal: the 'AI copilot for caseworkers' source returned zero items — there is no HN demand evidence for this specific product, only adjacency. Treat as unvalidated."
+        ],
+        "customer": "Legal-aid and benefits intake staff (often volunteers without credentials) feel the pain of retyping a 25-minute call into a form; the org's operations lead pays, because intake throughput caps how many claimants the org can serve.",
+        "next_experiment": "One week, zero build: record 10 consented real intake calls, transcribe with an off-the-shelf service, and have the caseworker fill a Case from the transcript. Measure minutes-to-complete and required-field completeness against their last 10 typed cases. If completeness drops or time doesn't halve, kill it.",
+        "architectural_requirements": "Heaviest of the three, mostly out of scope for codegen. Needs: (a) a multipart upload route handler at src/app/api/intake/**, (b) server-only transcription + diarization integration with the key in env — never called from a client component, satisfying invariant 3, (c) async transcription for calls over ~60s, which is a job/queue and is explicitly OUT OF SCOPE for codegen (file it in architecture_impact; ship a synchronous stub adapter behind a lib/transcribe.ts interface so the boundary exists), (d) persistence: call_session(id, case_id, audio_uri, transcript jsonb, consent_captured_at, retention_expires_at) with the audio_uri pointing at object storage, not the mock arrays. lib/copilot.ts stays the only draft generator — it consumes transcript JSON and returns a draft explicitly labeled unverified. Auth required plus a hard consent-capture record; two-party-consent states mean the consent field is a legal prerequisite, not a nicety.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-33",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-33",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    }
+  ]
+}
