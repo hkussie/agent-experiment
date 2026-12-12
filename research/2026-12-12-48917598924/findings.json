@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. This appears to"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        },
+        {
+          "title": "Show HN: Goodfault: insurance for AI agents and robots",
+          "url": "https://goodfault.com",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-08-07T08:29:49Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+          "url": "https://producertube.org/",
+          "points": 10,
+          "comments": 4,
+          "date": "2026-12-10T20:19:53Z"
+        },
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Denial Appeal Workbench for non-credentialed billing specialists",
+        "hypothesis": "If a billing specialist without a coding certification is shown a denial decoded by CARC/RARC code with payer-policy-grounded appeal language pre-drafted, they will file at least 3x more appeals per day and achieve an overturn rate a certified coder blind-rates as no worse than the current template-library baseline.",
+        "evidence": [
+          "CNBC 2026-10-01 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — payer/provider claim disputes are now high-volume and adversarial; volume, not expertise, is the binding constraint.",
+          "Wired 2026-08-31 (138 pts) 'You Know Who Hates AI? Insurance Claims Adjusters' — the humans absorbing AI-driven volume are the ones who need leverage; tooling that augments frontline staff rather than replacing them is the credible wedge.",
+          "Launch HN: WorkDone (YC X25) 'AI Audit of Medical Charts' (79 pts, 2025-05-22) — buyers already pay for AI-assisted chart/claim review, so budget exists in the RCM stack.",
+          "YC RFS '$15-an-Hour Expert' explicitly names insurance claims and medical billing as credential-bottlenecked work that AI can unlock for ordinary workers.",
+          "HN 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — payer rules change constantly, so appeal logic must be spec/version-driven rather than hardcoded strings."
+        ],
+        "customer": "Pain felt by the 2-20 person RCM/billing shop and in-house billing teams at specialty practices; the payer is the practice owner or RCM firm owner (per-appeal or per-seat). The worker is an uncertified billing specialist earning $15-25/hr.",
+        "next_experiment": "Recruit 2 billing shops, take 30 de-identified or synthetic denials, and have 2 uncertified staff draft appeals with the tool versus 2 with the existing payer template library. Blind-rate both sets with one certified coder and measure minutes per appeal plus acceptable-rate. Pure static-corpus eval, no DB, under two weeks.",
+        "architectural_requirements": "Substantial. Requires a real database (Postgres) — new schema behind lib/data.ts as additional exports with the same adapter interface: Denial(id, case_id, payer_id, carc_code, rarc_code, billed_cents, denied_cents, received_at), DenialLine(denial_id, cpt, units, reason), PayerPolicy(id, payer_id, version, effective_from, source_url, body_text), AppealDraft(id, denial_id, revision, status, model, prompt_version), AppealClaim(id, draft_id, sentence_span, claim_text), ReviewAction(draft_id, actor_id, action, at). New route handlers: POST /api/denials (ingest), POST /api/appeals/draft (server-side Ollama call — never from CopilotPanel), GET /api/payer-policies?code=. EOB/ERA ingestion needs PDF/835 parsing — external integration, out of codegen scope; generate only a paste-text path. Policy retrieval needs embeddings plus a vector index and a background ingestion queue — out of scaffold; stub with keyword scoring over seeded policy rows and file the queue work as a required change. PHI forces 'auth required' (no providers in scaffold: fake session helper in lib/session.ts), encrypted storage, BAA-covered infra, and an append-only audit log on every draft view/export. Ship e2e/feature-denial-appeal.spec.ts with data-testid on the code badge, draft pane, evidence-attach control, and approve button.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-19",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-19",
+        "deduped": true
+      }
+    },
+    {
+      "idea": {
+        "title": "Rule-Diff Impact Mapper: which open cases broke when the policy changed",
+        "hypothesis": "When a payer or agency publishes a rule change, a caseworker using an automated rule-diff-to-open-case impact map will triage affected cases in under 15 minutes instead of over 2 hours, and will miss fewer affected cases than a manual read of the bulletin.",
+        "evidence": [
+          "HN 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — encoding rule changes as executable specs is already being discussed as its own product surface, meaning the re-encoding pain is recognized.",
+          "CNBC 2026-10-01 BCBS story — policy and review-criteria shifts reprice or deny claims retroactively, so impact on already-open cases is immediate and financial.",
+          "WorkDone (YC X25) chart-audit traction shows buyers accept machine review of a case corpus at scale; the same corpus exists here already.",
+          "YC RFS '$15-an-Hour Expert' — benefits, immigration, and claims work is rule-bound; the expensive credential is largely knowing which rule version applies to which file.",
+          "CasePilot already models Case and Template in src/lib/types.ts — an impact map over open cases is an extension of existing entities, not a new domain."
+        ],
+        "customer": "Ops/compliance lead at an RCM firm, benefits TPA, or immigration services nonprofit; pays per seat because the output is defensibility ('show me every case the rule change touched and why we acted or didn't'). The user is the caseworker doing the re-triage.",
+        "next_experiment": "Take one real published payer bulletin or agency form update, hand-encode it as 5-8 structured predicates, run it against 20 seeded cases in the existing mock corpus, and ask one ops lead whether the resulting impact list is more complete than their own manual pass on the same bulletin. Two weeks, no infrastructure.",
+        "architectural_requirements": "Substantial. Needs a versioned rule store plus corpus re-evaluation, all persisted behind lib/data.ts (new exports RULES, RULE_VERSIONS, EVALUATIONS, same adapter swap path). Schema: RuleSpec(id, vertical, jurisdiction, source_url, owner_id), RuleVersion(id, rule_spec_id, effective_from, effective_to, structured_body_json, diff_from_prev, published_by), RulePredicate(id, rule_version_id, field_path, op, value), CaseFieldValue(case_id, field_path, value, updated_at) so cases are machine-evaluable rather than prose, CaseRuleEvaluation(case_id, rule_version_id, result, reason, evaluated_at). Publishing a rule version must fan out re-evaluation across all open cases — that is a background job/queue requirement, explicitly out of codegen scope: generate the publish UI plus a synchronous 'evaluate selected cases' path and file the queue as required work. Diff computation between predicate sets is pure TS in lib/rules.ts (no new npm deps). Every structured_body_json must be schema-validated at the /api/rules/publish boundary or bad rules silently corrupt impact results. Auth required for publish (write) access; fake session helper now, real identity flagged. e2e/feature-rule-impact.spec.ts with data-testid on publish form, diff view, affected-case table, and dismiss-with-reason control.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-37",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-37",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Evidence-Locked Drafts: sentence-level provenance before a non-credentialed worker can approve",
+        "hypothesis": "If every sentence of a copilot draft must link to an input document span or a cited rule and unsupported sentences are visibly blocked from approval, non-credentialed reviewers will catch at least 50% more planted false assertions than with a plain prose draft, without more than a 25% increase in time-to-approve.",
+        "evidence": [
+          "Wired 2026-08-31 (138 pts) on claims adjusters: the adoption blocker is distrust of AI output, not model capability — verifiability is the missing product, not more fluent text.",
+          "CNBC 2026-10-01 on ~$1B in questionable charges linked to AI-driven processes shows what happens when generated content ships at scale without provenance.",
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) states current models sound more robotic and are worse at writing than prior versions — faithfulness and phrasing cannot be assumed, so drafts need a verification surface.",
+          "YC RFS '$15-an-Hour Expert' only works economically if a non-credentialed worker can cheaply verify expert-grade output; that verification step is the actual bottleneck, not generation.",
+          "CasePilot invariant 1 already treats drafts as proposals and lib/copilot.ts is already the isolated boundary — provenance is the smallest change that turns 'proposal' into 'reviewable proposal'."
+        ],
+        "customer": "Buyer is the quality/ops lead at a firm staffing non-credentialed workers (RCM shop, immigration services, benefits TPA) who needs a defensible review trail they can show clients and auditors; the user is the $15-25/hr caseworker clicking accept/reject per sentence.",
+        "next_experiment": "A/B 20 drafts (10 plain, 10 provenance-gated) with 6 non-credentialed reviewers, seeding 3 planted false assertions into each draft. Measure detection rate and time-to-approve. Buildable against mock data in about 4 days with no database.",
+        "architectural_requirements": "Moderate but contract-breaking. lib/copilot.ts must change return type from string to a typed structured draft: { sentences: Array<{ text, evidenceIds }>, evidence: Evidence[] }, which ripples into CopilotPanel and requires constrained JSON output from Ollama with server-side validation and retry. Move the LLM call behind POST /api/copilot/draft so the key stays server-side and output can be rejected — never call it from the client component. Persistence behind lib/data.ts with the same adapter swap: Evidence(id, case_id, kind: 'document'|'rule'|'field', source_ref, span_start, span_end, text), Draft(id, case_id, revision, model, prompt_version, status, created_at), DraftSentence(id, draft_id, ordinal, text, supported, gate_reason), SentenceEvidence(sentence_id, evidence_id), ReviewAction(draft_id, sentence_id, action: accept|reject|edit, actor_id, reason, at). No queue; the only external integration is Ollama. Auth required: an audit trail is not defensible without real reviewer identity, so build against a fake session helper in lib/session.ts and flag real auth as required work. Migration path: the deterministic stub returns evidence-free sentences, so every sentence trips the gate 100% unsupported — seed 5 synthetic Evidence rows per case so the E2E path exercises both supported and blocked sentences. e2e/feature-evidence-gate.spec.ts with data-testid on each sentence row, its evidence chip, the attach-evidence control, and the disabled approve button.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-38",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-38",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Denial Appeal Workbench for non-credentialed billing specialists",
+        "hypothesis": "If a billing specialist without a coding certification is shown a denial decoded by CARC/RARC code with payer-policy-grounded appeal language pre-drafted, they will file at least 3x more appeals per day and achieve an overturn rate a certified coder blind-rates as no worse than the current template-library baseline.",
+        "evidence": [
+          "CNBC 2026-10-01 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — payer/provider claim disputes are now high-volume and adversarial; volume, not expertise, is the binding constraint.",
+          "Wired 2026-08-31 (138 pts) 'You Know Who Hates AI? Insurance Claims Adjusters' — the humans absorbing AI-driven volume are the ones who need leverage; tooling that augments frontline staff rather than replacing them is the credible wedge.",
+          "Launch HN: WorkDone (YC X25) 'AI Audit of Medical Charts' (79 pts, 2025-05-22) — buyers already pay for AI-assisted chart/claim review, so budget exists in the RCM stack.",
+          "YC RFS '$15-an-Hour Expert' explicitly names insurance claims and medical billing as credential-bottlenecked work that AI can unlock for ordinary workers.",
+          "HN 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — payer rules change constantly, so appeal logic must be spec/version-driven rather than hardcoded strings."
+        ],
+        "customer": "Pain felt by the 2-20 person RCM/billing shop and in-house billing teams at specialty practices; the payer is the practice owner or RCM firm owner (per-appeal or per-seat). The worker is an uncertified billing specialist earning $15-25/hr.",
+        "next_experiment": "Recruit 2 billing shops, take 30 de-identified or synthetic denials, and have 2 uncertified staff draft appeals with the tool versus 2 with the existing payer template library. Blind-rate both sets with one certified coder and measure minutes per appeal plus acceptable-rate. Pure static-corpus eval, no DB, under two weeks.",
+        "architectural_requirements": "Substantial. Requires a real database (Postgres) — new schema behind lib/data.ts as additional exports with the same adapter interface: Denial(id, case_id, payer_id, carc_code, rarc_code, billed_cents, denied_cents, received_at), DenialLine(denial_id, cpt, units, reason), PayerPolicy(id, payer_id, version, effective_from, source_url, body_text), AppealDraft(id, denial_id, revision, status, model, prompt_version), AppealClaim(id, draft_id, sentence_span, claim_text), ReviewAction(draft_id, actor_id, action, at). New route handlers: POST /api/denials (ingest), POST /api/appeals/draft (server-side Ollama call — never from CopilotPanel), GET /api/payer-policies?code=. EOB/ERA ingestion needs PDF/835 parsing — external integration, out of codegen scope; generate only a paste-text path. Policy retrieval needs embeddings plus a vector index and a background ingestion queue — out of scaffold; stub with keyword scoring over seeded policy rows and file the queue work as a required change. PHI forces 'auth required' (no providers in scaffold: fake session helper in lib/session.ts), encrypted storage, BAA-covered infra, and an append-only audit log on every draft view/export. Ship e2e/feature-denial-appeal.spec.ts with data-testid on the code badge, draft pane, evidence-attach control, and approve button.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-19",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-19",
+        "deduped": true
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/denials.ts",
+        "src/components/AppealWorkbench.tsx",
+        "src/app/denials/[id]/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-denial-appeal.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 3,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Rule-Diff Impact Mapper: which open cases broke when the policy changed",
+        "hypothesis": "When a payer or agency publishes a rule change, a caseworker using an automated rule-diff-to-open-case impact map will triage affected cases in under 15 minutes instead of over 2 hours, and will miss fewer affected cases than a manual read of the bulletin.",
+        "evidence": [
+          "HN 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — encoding rule changes as executable specs is already being discussed as its own product surface, meaning the re-encoding pain is recognized.",
+          "CNBC 2026-10-01 BCBS story — policy and review-criteria shifts reprice or deny claims retroactively, so impact on already-open cases is immediate and financial.",
+          "WorkDone (YC X25) chart-audit traction shows buyers accept machine review of a case corpus at scale; the same corpus exists here already.",
+          "YC RFS '$15-an-Hour Expert' — benefits, immigration, and claims work is rule-bound; the expensive credential is largely knowing which rule version applies to which file.",
+          "CasePilot already models Case and Template in src/lib/types.ts — an impact map over open cases is an extension of existing entities, not a new domain."
+        ],
+        "customer": "Ops/compliance lead at an RCM firm, benefits TPA, or immigration services nonprofit; pays per seat because the output is defensibility ('show me every case the rule change touched and why we acted or didn't'). The user is the caseworker doing the re-triage.",
+        "next_experiment": "Take one real published payer bulletin or agency form update, hand-encode it as 5-8 structured predicates, run it against 20 seeded cases in the existing mock corpus, and ask one ops lead whether the resulting impact list is more complete than their own manual pass on the same bulletin. Two weeks, no infrastructure.",
+        "architectural_requirements": "Substantial. Needs a versioned rule store plus corpus re-evaluation, all persisted behind lib/data.ts (new exports RULES, RULE_VERSIONS, EVALUATIONS, same adapter swap path). Schema: RuleSpec(id, vertical, jurisdiction, source_url, owner_id), RuleVersion(id, rule_spec_id, effective_from, effective_to, structured_body_json, diff_from_prev, published_by), RulePredicate(id, rule_version_id, field_path, op, value), CaseFieldValue(case_id, field_path, value, updated_at) so cases are machine-evaluable rather than prose, CaseRuleEvaluation(case_id, rule_version_id, result, reason, evaluated_at). Publishing a rule version must fan out re-evaluation across all open cases — that is a background job/queue requirement, explicitly out of codegen scope: generate the publish UI plus a synchronous 'evaluate selected cases' path and file the queue as required work. Diff computation between predicate sets is pure TS in lib/rules.ts (no new npm deps). Every structured_body_json must be schema-validated at the /api/rules/publish boundary or bad rules silently corrupt impact results. Auth required for publish (write) access; fake session helper now, real identity flagged. e2e/feature-rule-impact.spec.ts with data-testid on publish form, diff view, affected-case table, and dismiss-with-reason control.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-37",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-37",
+        "deduped": false
+      },
+      "status": "codegen failed: unparseable LLM JSON (first 200 chars): {\"feature_slug\":\"rule-diff-impact-mapper\",\"architecture_impact\":\"Adds versioned rule-impact state behind a new lib helper: src/lib/rules.ts will own RULE_SPECS,"
+    },
+    {
+      "idea": {
+        "title": "Evidence-Locked Drafts: sentence-level provenance before a non-credentialed worker can approve",
+        "hypothesis": "If every sentence of a copilot draft must link to an input document span or a cited rule and unsupported sentences are visibly blocked from approval, non-credentialed reviewers will catch at least 50% more planted false assertions than with a plain prose draft, without more than a 25% increase in time-to-approve.",
+        "evidence": [
+          "Wired 2026-08-31 (138 pts) on claims adjusters: the adoption blocker is distrust of AI output, not model capability — verifiability is the missing product, not more fluent text.",
+          "CNBC 2026-10-01 on ~$1B in questionable charges linked to AI-driven processes shows what happens when generated content ships at scale without provenance.",
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) states current models sound more robotic and are worse at writing than prior versions — faithfulness and phrasing cannot be assumed, so drafts need a verification surface.",
+          "YC RFS '$15-an-Hour Expert' only works economically if a non-credentialed worker can cheaply verify expert-grade output; that verification step is the actual bottleneck, not generation.",
+          "CasePilot invariant 1 already treats drafts as proposals and lib/copilot.ts is already the isolated boundary — provenance is the smallest change that turns 'proposal' into 'reviewable proposal'."
+        ],
+        "customer": "Buyer is the quality/ops lead at a firm staffing non-credentialed workers (RCM shop, immigration services, benefits TPA) who needs a defensible review trail they can show clients and auditors; the user is the $15-25/hr caseworker clicking accept/reject per sentence.",
+        "next_experiment": "A/B 20 drafts (10 plain, 10 provenance-gated) with 6 non-credentialed reviewers, seeding 3 planted false assertions into each draft. Measure detection rate and time-to-approve. Buildable against mock data in about 4 days with no database.",
+        "architectural_requirements": "Moderate but contract-breaking. lib/copilot.ts must change return type from string to a typed structured draft: { sentences: Array<{ text, evidenceIds }>, evidence: Evidence[] }, which ripples into CopilotPanel and requires constrained JSON output from Ollama with server-side validation and retry. Move the LLM call behind POST /api/copilot/draft so the key stays server-side and output can be rejected — never call it from the client component. Persistence behind lib/data.ts with the same adapter swap: Evidence(id, case_id, kind: 'document'|'rule'|'field', source_ref, span_start, span_end, text), Draft(id, case_id, revision, model, prompt_version, status, created_at), DraftSentence(id, draft_id, ordinal, text, supported, gate_reason), SentenceEvidence(sentence_id, evidence_id), ReviewAction(draft_id, sentence_id, action: accept|reject|edit, actor_id, reason, at). No queue; the only external integration is Ollama. Auth required: an audit trail is not defensible without real reviewer identity, so build against a fake session helper in lib/session.ts and flag real auth as required work. Migration path: the deterministic stub returns evidence-free sentences, so every sentence trips the gate 100% unsupported — seed 5 synthetic Evidence rows per case so the E2E path exercises both supported and blocked sentences. e2e/feature-evidence-gate.spec.ts with data-testid on each sentence row, its evidence chip, the attach-evidence control, and the disabled approve button.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-38",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-38",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/evidence.ts"
+      ],
+      "tests": [
+        "e2e/feature-evidence-gated-drafts.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 1,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [
+            "feature-evidence-gated-drafts.spec.ts › evidence gate panel renders sentence-level provenance for every draft sentence",
+            "feature-evidence-gated-drafts.spec.ts › unsupported sentences block approval and the gate summary says so",
+            "feature-evidence-gated-drafts.spec.ts › attaching evidence to each blocked sentence satisfies the gate and enables approve",
+            "feature-evidence-gated-drafts.spec.ts › per-sentence review actions are recorded without approving the draft",
+            "feature-evidence-gated-drafts.spec.ts › gate state is recomputed per case and matches the seeded evidence for that case",
+            "feature-evidence-gated-drafts.spec.ts › draft API returns a typed provenance contract and never leaks raw prose",
+            "feature-evidence-gated-drafts.spec.ts › approve endpoint refuses a draft that still has unsupported sentences"
+          ],
+          "fixRounds": 1
+        }
+      }
+    }
+  ]
+}
