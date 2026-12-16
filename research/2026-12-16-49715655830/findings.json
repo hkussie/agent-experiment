@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. This appears to"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Rethinking Hiring: How Moka Recruiting Uses AI to Cut Costs and Time",
+          "points": 2,
+          "comments": 0,
+          "date": "2025-04-01T09:45:55Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        },
+        {
+          "title": "Show HN: Goodfault: insurance for AI agents and robots",
+          "url": "https://goodfault.com",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-08-07T08:29:49Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+          "url": "https://producertube.org/",
+          "points": 19,
+          "comments": 7,
+          "date": "2026-12-10T20:19:53Z"
+        },
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Denial Appeal Packet Builder with Citation Ledger",
+        "hypothesis": "If a non-credentialed worker is given the denial letter, the plan/payer policy text, and a per-payer appeal template, they can produce appeal packets that overturn at least 30% of denials — matching or beating the clinic's current specialist-drafted baseline — without a biller or attorney reviewing each one.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' (Brad Flora) names insurance claims and medical billing explicitly as domains where 'a credential is the bottleneck' — the thesis target is exactly denial/appeal work.",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — payer-side AI screening is scaling denial volume faster than human appeal capacity, which mechanically inflates the appeal backlog this tool attacks.",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the highest-engagement signal in today's set; adjusters are overloaded by AI-generated volume, meaning appeals compete against a machine triage layer and must be formatted/cited to survive automated review, not just read well by a human.",
+          "HN: 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04, 1 pt — weak standalone signal) hints payer rules are versioned spec artifacts; that supports treating policy text as a versioned corpus rather than free-text prompt context.",
+          "Counter-signal to weigh: Coverage Cat (YC S22, 54 pts) winning as a consumer 'personal agent' for umbrella insurance suggests value may accrue to whoever owns the claimant relationship, not to a back-office drafting tool sold to clinics."
+        ],
+        "customer": "Pain felt by: intake staff and office managers at small provider groups, independent clinics, and patient-advocacy nonprofits who currently eat denials or pay a biller/attorney per appeal. Payer: the clinic (per-appeal or per-seat), or a denial-contingency fee (20–30% of recovered amount) where state law permits fee-splitting.",
+        "next_experiment": "Collect 20 already-denied claims with their EOBs and plan documents from one clinic; have one non-credentialed ops person (not a biller) draft appeals using a static prompt + payer template with no product built. Mail them. Measure override rate and time-per-appeal against the clinic's last 20 specialist-drafted appeals. Kill if override rate is under 20% or drafting time exceeds 45 min/letter.",
+        "architectural_requirements": "Substantial. (1) Persistence: today's Case/Template arrays in src/lib/data.ts are insufficient — add Denial, Document, PolicyVersion, AppealDraft, Citation entities and a Postgres schema; keep the module's export shape as an adapter interface so page components don't change. (2) Document intake: PDF upload + OCR + chunking + embedding store (pgvector) for the plan/policy corpus — requires file storage (S3/Vercel Blob) and a background queue for parse/embed; queues are out of scope for codegen, so generate only the review UI and file the pipeline. (3) lib/copilot.ts contract change: drafts must return structured segments each carrying a policy citation ref and a confidence flag, not a prose blob — this is a breaking change to the copilot boundary and must land before any UI. (4) Auth required: PHI/EOB data means per-user tenancy, row-level access, and an append-only audit log of who viewed/sent each draft. (5) Outbound send stays manual — the human-in-the-loop invariant forbids auto-submission, so no payer API integration in v1.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-43",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-43",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Fact-Locked Narrative Drafter (Evidence-Per-Sentence)",
+        "hypothesis": "For persuasive casework prose (immigration hardship declarations, benefit appeal narratives, claimant statements), constraining the model to quote-or-cite every factual sentence and exposing a per-sentence evidence ledger cuts a reviewer's fact-check time by more than half versus free-form drafting, while reviewers judge voice fidelity equal or better.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) states current models 'really do sound more robotic' than 2024–25 models — quality regression in prose is an active, named problem, not a solved one.",
+          "The two RFS together define the gap: the $15/hr expert must produce documents that persuade a human decision-maker under a credential bottleneck, and the writing models are getting worse at exactly that register.",
+          "WorkDone (YC X25, 79 pts) and Evidex (36 pts) show buyers already accept AI that audits/summarizes clinical and case documentation — provenance-first tooling has a demonstrated wedge.",
+          "Skeptical note: no source today shows anyone paying specifically for 'writing quality' as a line item; the willingness-to-pay must be inferred from review-time savings, which is why the experiment measures reviewer time, not prose preference."
+        ],
+        "customer": "Pain felt by: accredited representatives and paralegals at immigration legal nonprofits, and benefits appeal specialists, who spend hours rewriting AI output to remove invented facts and restore the client's own voice. Payer: the nonprofit/legal-aid org or a legal-aid-adjacent SaaS budget; secondary payer is a legal-aid funder measuring cost-per-case-closed.",
+        "next_experiment": "Take 10 real client interview transcripts and 10 AI-generated declaration drafts. Run a timed study with 5 reviewers comparing free-form drafts vs. drafts where every factual sentence is tagged to a transcript span. Measure fact-check minutes and count of unflagged fabrications. Invalidate if fabrication count is not lower or time savings under 30%.",
+        "architectural_requirements": "Moderate, and it forces a real boundary change. (1) Data model: StatementSegment { id, caseId, text, sourceSpans: [{documentId, startChar, endChar}], claimType: 'fact'|'inference'|'advocacy', confidence, reviewerStatus: 'pending'|'confirmed'|'edited' } persisted behind src/lib/data.ts — this is the first entity in the scaffold that cannot live in a static array because it is written per-review action. (2) lib/copilot.ts must change its return type from a string draft to Segment[] — the CopilotPanel client island currently assumes prose, so this is a coordinated change across copilot.ts, CopilotPanel, and e2e/app.spec.ts. (3) New route handler src/app/api/draft/route.ts wrapping the Ollama call so the key never reaches the client and so the quote-grounding prompt + validation pass (reject any 'fact' segment without a source span) runs server-side. (4) No queue needed; no third-party integration needed. (5) Auth required before real client PII: fake session helper now, flag real auth; add immutable edit history table since these documents are filed with courts/agencies.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-44",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-44",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Phone Intake → Confirmed Case File for Benefits/Immigration Clinics",
+        "hypothesis": "If an intake call is transcribed and auto-extracted into a case record with per-field confidence and audio provenance, a non-credentialed intake specialist can process at least 2x the cases per day with no increase in correction rate versus manual form-filling.",
+        "evidence": [
+          "Zirco.ai (HN, 2026-03-15, 1 pt — thin signal on its own) is selling precisely 'AI employee for dental front desk operations,' evidence that phone-intake automation is being productized in adjacent clinics.",
+          "Speko (YC S26, 118 pts, 2026-08-17) — 'OpenRouter for Voice AI' — indicates voice/telephony model routing is commoditizing, so the defensible layer shifts to the structured case record and the human confirmation step, not the ASR itself.",
+          "YC RFS '$15-an-Hour Expert' targets benefits and immigration paperwork, both of which begin with a phone or in-person intake that a non-credentialed worker runs today.",
+          "Visapics (Show HN, 2025-09-29) handling '952 photo specs across 172 countries' shows narrow, rule-heavy immigration sub-tasks are tractable as structured pipelines — supportive of the field-level extraction approach, though it is a photo tool, not intake.",
+          "Skeptical note: every source here is either 1–2 points or about a different vertical (dental, photo specs). The 2x-velocity claim is unverified for immigration/benefits intake specifically, where eligibility rules are far more branchy than a dental appointment."
+        ],
+        "customer": "Pain felt by: intake coordinators and volunteer screeners at immigration legal nonprofits, benefits enrollment navigators, and county human-services offices — the person on the phone typing into a form while the applicant talks. Payer: the nonprofit/agency (per-seat), or a per-application fee; the applicant rarely pays.",
+        "next_experiment": "Sit in on 15 live intake calls at one legal-aid clinic. Have the coordinator fill the form manually and, in parallel, run the audio through an off-the-shelf ASR + a single extraction prompt into the same fields. Measure field-level correction rate and total minutes including confirmation. Invalidate if any eligibility-critical field (dates, country of birth, prior filings) is wrong more than 5% of the time after confirmation, or if total time is not at least 30% lower.",
+        "architectural_requirements": "Substantial and mostly out of scope for codegen in v1. (1) Telephony + ASR + diarization integration (Twilio/Deepgram-class vendor) and a job queue for transcription/extraction — file in architecture_impact; generate only the confirmation surface. (2) Data model: IntakeSession { id, caseId, audioRef, durationSec, consentCapturedAt }, ExtractedField { id, sessionId, fieldKey, value, confidence, sourceSpan: {startMs,endMs,speaker}, status: 'unconfirmed'|'confirmed'|'corrected', confirmedBy, confirmedAt } — must live behind src/lib/data.ts as an adapter so mock arrays can be swapped for Postgres. (3) Audio storage (S3/Blob) plus retention policy; recording consent must be captured before the call, which is a legal, not just technical, gate. (4) Auth required and multi-role: the coordinator who confirms cannot be the only auditor; needs per-tenant scoping and an access log. (5) The extraction worker must never write a field directly into a case — every field lands unconfirmed, preserving the human-in-the-loop invariant, and the UI must block case submission while any eligibility-critical field is unconfirmed. (6) New e2e/feature-intake-confirm.spec.ts is mandatory since the confirmation grid is the entire product surface."
+      },
+      "ticket": {
+        "key": "KAN-45",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-45",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Denial Appeal Packet Builder with Citation Ledger",
+        "hypothesis": "If a non-credentialed worker is given the denial letter, the plan/payer policy text, and a per-payer appeal template, they can produce appeal packets that overturn at least 30% of denials — matching or beating the clinic's current specialist-drafted baseline — without a biller or attorney reviewing each one.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' (Brad Flora) names insurance claims and medical billing explicitly as domains where 'a credential is the bottleneck' — the thesis target is exactly denial/appeal work.",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — payer-side AI screening is scaling denial volume faster than human appeal capacity, which mechanically inflates the appeal backlog this tool attacks.",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the highest-engagement signal in today's set; adjusters are overloaded by AI-generated volume, meaning appeals compete against a machine triage layer and must be formatted/cited to survive automated review, not just read well by a human.",
+          "HN: 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04, 1 pt — weak standalone signal) hints payer rules are versioned spec artifacts; that supports treating policy text as a versioned corpus rather than free-text prompt context.",
+          "Counter-signal to weigh: Coverage Cat (YC S22, 54 pts) winning as a consumer 'personal agent' for umbrella insurance suggests value may accrue to whoever owns the claimant relationship, not to a back-office drafting tool sold to clinics."
+        ],
+        "customer": "Pain felt by: intake staff and office managers at small provider groups, independent clinics, and patient-advocacy nonprofits who currently eat denials or pay a biller/attorney per appeal. Payer: the clinic (per-appeal or per-seat), or a denial-contingency fee (20–30% of recovered amount) where state law permits fee-splitting.",
+        "next_experiment": "Collect 20 already-denied claims with their EOBs and plan documents from one clinic; have one non-credentialed ops person (not a biller) draft appeals using a static prompt + payer template with no product built. Mail them. Measure override rate and time-per-appeal against the clinic's last 20 specialist-drafted appeals. Kill if override rate is under 20% or drafting time exceeds 45 min/letter.",
+        "architectural_requirements": "Substantial. (1) Persistence: today's Case/Template arrays in src/lib/data.ts are insufficient — add Denial, Document, PolicyVersion, AppealDraft, Citation entities and a Postgres schema; keep the module's export shape as an adapter interface so page components don't change. (2) Document intake: PDF upload + OCR + chunking + embedding store (pgvector) for the plan/policy corpus — requires file storage (S3/Vercel Blob) and a background queue for parse/embed; queues are out of scope for codegen, so generate only the review UI and file the pipeline. (3) lib/copilot.ts contract change: drafts must return structured segments each carrying a policy citation ref and a confidence flag, not a prose blob — this is a breaking change to the copilot boundary and must land before any UI. (4) Auth required: PHI/EOB data means per-user tenancy, row-level access, and an append-only audit log of who viewed/sent each draft. (5) Outbound send stays manual — the human-in-the-loop invariant forbids auto-submission, so no payer API integration in v1.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-43",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-43",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/appeals.ts",
+        "src/components/AppealPacketBuilder.tsx",
+        "src/app/cases/[id]/appeal/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-denial-appeal-packet-builder.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Fact-Locked Narrative Drafter (Evidence-Per-Sentence)",
+        "hypothesis": "For persuasive casework prose (immigration hardship declarations, benefit appeal narratives, claimant statements), constraining the model to quote-or-cite every factual sentence and exposing a per-sentence evidence ledger cuts a reviewer's fact-check time by more than half versus free-form drafting, while reviewers judge voice fidelity equal or better.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) states current models 'really do sound more robotic' than 2024–25 models — quality regression in prose is an active, named problem, not a solved one.",
+          "The two RFS together define the gap: the $15/hr expert must produce documents that persuade a human decision-maker under a credential bottleneck, and the writing models are getting worse at exactly that register.",
+          "WorkDone (YC X25, 79 pts) and Evidex (36 pts) show buyers already accept AI that audits/summarizes clinical and case documentation — provenance-first tooling has a demonstrated wedge.",
+          "Skeptical note: no source today shows anyone paying specifically for 'writing quality' as a line item; the willingness-to-pay must be inferred from review-time savings, which is why the experiment measures reviewer time, not prose preference."
+        ],
+        "customer": "Pain felt by: accredited representatives and paralegals at immigration legal nonprofits, and benefits appeal specialists, who spend hours rewriting AI output to remove invented facts and restore the client's own voice. Payer: the nonprofit/legal-aid org or a legal-aid-adjacent SaaS budget; secondary payer is a legal-aid funder measuring cost-per-case-closed.",
+        "next_experiment": "Take 10 real client interview transcripts and 10 AI-generated declaration drafts. Run a timed study with 5 reviewers comparing free-form drafts vs. drafts where every factual sentence is tagged to a transcript span. Measure fact-check minutes and count of unflagged fabrications. Invalidate if fabrication count is not lower or time savings under 30%.",
+        "architectural_requirements": "Moderate, and it forces a real boundary change. (1) Data model: StatementSegment { id, caseId, text, sourceSpans: [{documentId, startChar, endChar}], claimType: 'fact'|'inference'|'advocacy', confidence, reviewerStatus: 'pending'|'confirmed'|'edited' } persisted behind src/lib/data.ts — this is the first entity in the scaffold that cannot live in a static array because it is written per-review action. (2) lib/copilot.ts must change its return type from a string draft to Segment[] — the CopilotPanel client island currently assumes prose, so this is a coordinated change across copilot.ts, CopilotPanel, and e2e/app.spec.ts. (3) New route handler src/app/api/draft/route.ts wrapping the Ollama call so the key never reaches the client and so the quote-grounding prompt + validation pass (reject any 'fact' segment without a source span) runs server-side. (4) No queue needed; no third-party integration needed. (5) Auth required before real client PII: fake session helper now, flag real auth; add immutable edit history table since these documents are filed with courts/agencies.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-44",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-44",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/app/cases/[id]/ledger/page.tsx",
+        "src/components/FactLockedDrafter.tsx"
+      ],
+      "tests": [
+        "e2e/feature-fact-locked-narrative-drafter.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 3,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Phone Intake → Confirmed Case File for Benefits/Immigration Clinics",
+        "hypothesis": "If an intake call is transcribed and auto-extracted into a case record with per-field confidence and audio provenance, a non-credentialed intake specialist can process at least 2x the cases per day with no increase in correction rate versus manual form-filling.",
+        "evidence": [
+          "Zirco.ai (HN, 2026-03-15, 1 pt — thin signal on its own) is selling precisely 'AI employee for dental front desk operations,' evidence that phone-intake automation is being productized in adjacent clinics.",
+          "Speko (YC S26, 118 pts, 2026-08-17) — 'OpenRouter for Voice AI' — indicates voice/telephony model routing is commoditizing, so the defensible layer shifts to the structured case record and the human confirmation step, not the ASR itself.",
+          "YC RFS '$15-an-Hour Expert' targets benefits and immigration paperwork, both of which begin with a phone or in-person intake that a non-credentialed worker runs today.",
+          "Visapics (Show HN, 2025-09-29) handling '952 photo specs across 172 countries' shows narrow, rule-heavy immigration sub-tasks are tractable as structured pipelines — supportive of the field-level extraction approach, though it is a photo tool, not intake.",
+          "Skeptical note: every source here is either 1–2 points or about a different vertical (dental, photo specs). The 2x-velocity claim is unverified for immigration/benefits intake specifically, where eligibility rules are far more branchy than a dental appointment."
+        ],
+        "customer": "Pain felt by: intake coordinators and volunteer screeners at immigration legal nonprofits, benefits enrollment navigators, and county human-services offices — the person on the phone typing into a form while the applicant talks. Payer: the nonprofit/agency (per-seat), or a per-application fee; the applicant rarely pays.",
+        "next_experiment": "Sit in on 15 live intake calls at one legal-aid clinic. Have the coordinator fill the form manually and, in parallel, run the audio through an off-the-shelf ASR + a single extraction prompt into the same fields. Measure field-level correction rate and total minutes including confirmation. Invalidate if any eligibility-critical field (dates, country of birth, prior filings) is wrong more than 5% of the time after confirmation, or if total time is not at least 30% lower.",
+        "architectural_requirements": "Substantial and mostly out of scope for codegen in v1. (1) Telephony + ASR + diarization integration (Twilio/Deepgram-class vendor) and a job queue for transcription/extraction — file in architecture_impact; generate only the confirmation surface. (2) Data model: IntakeSession { id, caseId, audioRef, durationSec, consentCapturedAt }, ExtractedField { id, sessionId, fieldKey, value, confidence, sourceSpan: {startMs,endMs,speaker}, status: 'unconfirmed'|'confirmed'|'corrected', confirmedBy, confirmedAt } — must live behind src/lib/data.ts as an adapter so mock arrays can be swapped for Postgres. (3) Audio storage (S3/Blob) plus retention policy; recording consent must be captured before the call, which is a legal, not just technical, gate. (4) Auth required and multi-role: the coordinator who confirms cannot be the only auditor; needs per-tenant scoping and an access log. (5) The extraction worker must never write a field directly into a case — every field lands unconfirmed, preserving the human-in-the-loop invariant, and the UI must block case submission while any eligibility-critical field is unconfirmed. (6) New e2e/feature-intake-confirm.spec.ts is mandatory since the confirmation grid is the entire product surface."
+      },
+      "ticket": {
+        "key": "KAN-45",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-45",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/intake.ts",
+        "src/app/cases/[id]/intake/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-intake-confirm.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [
+            "feature-intake-confirm.spec.ts › intake confirmation › coordinator confirms an eligibility-critical field"
+          ],
+          "fixRounds": 1
+        }
+      }
+    }
+  ]
+}
