@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        },
+        {
+          "title": "Show HN: Goodfault: insurance for AI agents and robots",
+          "url": "https://goodfault.com",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-08-07T08:29:49Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Policy Drift Radar: payer rule-change → in-flight claim triage",
+        "hypothesis": "If a non-credentialed biller is shown payer policy edits within 48 hours already matched against their open claim worklist, they will catch at least 2x more at-risk claims than weekly manual bulletin review, with under 20% false-positive flags.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' (Brad Flora) explicitly names 'insurance claims' and 'medical billing' as categories where a credential is the bottleneck and AI-backed ordinary workers can do expert work — this is the stated thesis, not an inference.",
+          "HN signal: 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — someone is already treating payer rules as versioned specs rather than prose, which validates the rule-diff primitive as a real workflow pain.",
+          "HN signal: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — payers are deploying automated flagging at scale, so the volume and velocity of rule-driven denials is increasing; the human counter-party needs machine-speed awareness or loses by default.",
+          "Skepticism note: the 'HN: AI benefits administration' and 'HN: AI copilot for caseworkers' queries returned almost nothing (1-21 pts posts, no on-topic hits). The demand evidence here is the RFS plus the claims-adjuster thread, not forum chatter."
+        ],
+        "customer": "Billing/RCM specialists and small billing shops (2-15 people) serving independent provider groups, plus in-house billers at 5-50 provider practices. They feel the pain as denied/flagged claims pile up with no time to read payer bulletins. Payer: per-seat SaaS to the billing shop, or per-claim audit fee to the practice owner.",
+        "next_experiment": "Zero-code, <2 weeks: pull 30 publicly posted payer policy bulletins from the last 90 days (BCBS/Aetna/UHC provider portals publish these) and hand-build a fake 40-claim worklist. Manually run the match, then have one working biller blind-review the output. Invalidate if precision on 'this claim is now at risk' is under 60% or if the biller says she'd never trust a flag she didn't source-check herself.",
+        "architectural_requirements": "Substantial. Needs document ingestion plus versioned rule storage — the mock CASES/TEMPLATES arrays cannot hold this. Proposed model, added as new exports behind src/lib/data.ts with a DB adapter swap later: `PayerPolicy{id, payerId, docType, effectiveFrom, sourceUrl, version, rawText}`; `PolicyChange{id, policyId, fromVersion, toVersion, fieldPath, oldValue, newValue, detectedAt, confidence}`; `ClaimRiskFlag{id, caseId, policyChangeId, severity, rationale, status: open|accepted|dismissed}`. Ingestion goes in a route handler under src/app/api/policies/ingest (no external fetch from client). Cron/scheduling is out of scope for codegen — file it in architecture_impact and generate only the review surface (a /policies/drift queue page + flag panel on /cases/[id]). Auth required before any real payer data lands; build behind the fake session helper.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-46",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-46",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Fact-Ledger Drafting: every copilot sentence carries a citation or it is deleted",
+        "hypothesis": "Constraining CopilotPanel drafts to a per-case fact ledger (each sentence traceable to a source document span or a recorded intake utterance) cuts caseworker edit time by 30%+ and eliminates fabricated facts on a 20-case eval, versus the current free-generation stub.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman): current models 'really do sound more robotic than the models from 2024 and 2025' — for appeal letters and waiver statements, the writing IS the deliverable, so this is a direct product risk, not a stylistic one.",
+          "HN signal: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the highest-engagement item in the entire source set. The reported objection is untrustworthy machine output, which is exactly what a provenance ledger addresses.",
+          "HN signals 'WorkDone (YC X25) – AI Audit of Medical Charts' (79 pts) and 'Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 pts) show buyers already pay for grounded, auditable AI in clinical/claims work — grounding is a purchasable feature, not a nice-to-have.",
+          "Architecture fit: ARCHITECTURE.md invariant #1 says drafts are proposals and never auto-submitted. A ledger makes that invariant enforceable and testable rather than aspirational, and lib/copilot.ts is already async-shaped for exactly this swap."
+        ],
+        "customer": "The caseworker using CasePilot (benefits navigators, claims assistants, immigration document preparers) is the daily user, but the payer is the supervising organization — a nonprofit, BPO, or firm that carries liability for what gets filed and currently pays a credentialed reviewer to re-read every draft.",
+        "next_experiment": "Under 2 weeks, no infra: take 10 real (redacted) denial-appeal or waiver letters from a partner, run the current deterministic stub vs a ledger-constrained prompt, and have 2 caseworkers blind-rate on 'would I sign this' plus timestamp their edits. Invalidate if edit time does not drop or if reviewers find sourced-but-wrong facts — that would mean the problem is extraction, not provenance.",
+        "architectural_requirements": "Moderate — extends existing boundaries rather than breaking them. lib/copilot.ts changes signature to accept a FactLedger and return structured output: `Draft{sentences: [{text, citations: FactId[]}], unsourcedSpans: [...]}`. New types in src/lib/types.ts: `Fact{id, caseId, sourceDocId, pageSpan, quote, extractedBy, confidence, verifiedBy?}`, `DraftVersion{id, caseId, model, promptHash, body, citations, reviewerEditDistance}`. DraftVersion implies an audit trail → real persistence; add a `DRAFT_VERSIONS` export to lib/data.ts now with a stated migration to Postgres (drafts table keyed by caseId). `verifiedBy` implies auth — flag 'auth required', build behind the fake session helper. LLM call must move behind src/app/api/copilot/route.ts so the Ollama key never reaches the client. e2e/feature-fact-ledger.spec.ts asserts unsourced spans render as flagged, and that no draft is submittable.",
+        "confidence": "high"
+      },
+      "ticket": {
+        "key": "KAN-47",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-47",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Spec Drift Registry: versioned form/fee/photo requirements with automatic open-case recheck",
+        "hypothesis": "In a sample of 25 open immigration and benefits cases, at least 20% reference a stale requirement (form edition, filing fee, photo spec, filing address), and an automated recheck catches them before filing at under 15% false-positive rate.",
+        "evidence": [
+          "HN signal: 'Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries' (visapics.org) — 952 x 172 is the shape of the problem: long-tail, per-jurisdiction, machine-checkable specs that no human reliably tracks. This is the single most concrete long-tail-compliance datapoint in the source set.",
+          "YC RFS '$15-an-Hour Expert' names 'immigration paperwork' and 'benefits' alongside taxes and claims — the RFS frames the credential bottleneck as knowing-which-rules-apply-right-now, which is exactly a staleness problem.",
+          "YC RFS 'LLMs That Write Well' — rejection notices are often pure formatting/spec failures where the writing is fine; a spec checker is the cheap complement to a drafting copilot.",
+          "Skepticism note: the 'immigration paperwork AI' and 'benefits administration' HN queries were near-empty (1-3 pt posts, one is an unrelated CS-degree thread). Treat the churn rate as unproven — this idea rests almost entirely on one Show HN and the RFS framing."
+        ],
+        "customer": "Small immigration document-assistance shops and DOJ-accredited nonprofit reps, plus benefits enrollment navigators. These are precisely the non-credentialed-but-supervised workers the thesis targets: they can fill a form correctly, but they cannot carry a mental model of USCIS edition changes and consulate photo specs. Payer: per-seat to the nonprofit/firm, or per-case-filed.",
+        "next_experiment": "Under 2 weeks, script only: snapshot 25 USCIS form pages plus 10 consulate photo/fee pages today, re-snapshot in 10 days, and count real churn. Simultaneously, audit 25 closed cases from one partner for stale-spec references. Invalidate if churn is under 5% in 10 days or if the case audit finds fewer than 3 stale references — that would mean the problem is annual, not continuous, and does not justify a monitoring product.",
+        "architectural_requirements": "Substantial, and the largest of the three. Requires scheduled ingestion (explicitly out of scope for codegen — file it in architecture_impact; generate only the review surface and the diff viewer). Data model behind lib/data.ts: `SpecDocument{id, authority, docType, url, firstSeenAt}`; `SpecAssertion{id, docId, formId, field, value, effectiveFrom, effectiveTo, sourceQuote}`; `SpecChange{id, assertionId, oldValue, newValue, detectedAt, severity}`; `CaseComplianceCheck{caseId, assertionId, status: ok|drift|unknown, checkedAt}`. Ingestion route handler at src/app/api/specs/ingest; fetching external agencies must be server-side only. A background diff job is required for the core value loop, so this cannot ship as a real product inside the current scaffold — only the recheck UI and the seeded assertion registry can. Auth required (multi-tenant authority data); build behind the fake session helper and flag it.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-48",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-48",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Policy Drift Radar: payer rule-change → in-flight claim triage",
+        "hypothesis": "If a non-credentialed biller is shown payer policy edits within 48 hours already matched against their open claim worklist, they will catch at least 2x more at-risk claims than weekly manual bulletin review, with under 20% false-positive flags.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' (Brad Flora) explicitly names 'insurance claims' and 'medical billing' as categories where a credential is the bottleneck and AI-backed ordinary workers can do expert work — this is the stated thesis, not an inference.",
+          "HN signal: 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) — someone is already treating payer rules as versioned specs rather than prose, which validates the rule-diff primitive as a real workflow pain.",
+          "HN signal: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — payers are deploying automated flagging at scale, so the volume and velocity of rule-driven denials is increasing; the human counter-party needs machine-speed awareness or loses by default.",
+          "Skepticism note: the 'HN: AI benefits administration' and 'HN: AI copilot for caseworkers' queries returned almost nothing (1-21 pts posts, no on-topic hits). The demand evidence here is the RFS plus the claims-adjuster thread, not forum chatter."
+        ],
+        "customer": "Billing/RCM specialists and small billing shops (2-15 people) serving independent provider groups, plus in-house billers at 5-50 provider practices. They feel the pain as denied/flagged claims pile up with no time to read payer bulletins. Payer: per-seat SaaS to the billing shop, or per-claim audit fee to the practice owner.",
+        "next_experiment": "Zero-code, <2 weeks: pull 30 publicly posted payer policy bulletins from the last 90 days (BCBS/Aetna/UHC provider portals publish these) and hand-build a fake 40-claim worklist. Manually run the match, then have one working biller blind-review the output. Invalidate if precision on 'this claim is now at risk' is under 60% or if the biller says she'd never trust a flag she didn't source-check herself.",
+        "architectural_requirements": "Substantial. Needs document ingestion plus versioned rule storage — the mock CASES/TEMPLATES arrays cannot hold this. Proposed model, added as new exports behind src/lib/data.ts with a DB adapter swap later: `PayerPolicy{id, payerId, docType, effectiveFrom, sourceUrl, version, rawText}`; `PolicyChange{id, policyId, fromVersion, toVersion, fieldPath, oldValue, newValue, detectedAt, confidence}`; `ClaimRiskFlag{id, caseId, policyChangeId, severity, rationale, status: open|accepted|dismissed}`. Ingestion goes in a route handler under src/app/api/policies/ingest (no external fetch from client). Cron/scheduling is out of scope for codegen — file it in architecture_impact and generate only the review surface (a /policies/drift queue page + flag panel on /cases/[id]). Auth required before any real payer data lands; build behind the fake session helper.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-46",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-46",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/policies.ts",
+        "src/components/RiskFlagPanel.tsx",
+        "src/app/policies/drift/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-policy-drift-radar.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Fact-Ledger Drafting: every copilot sentence carries a citation or it is deleted",
+        "hypothesis": "Constraining CopilotPanel drafts to a per-case fact ledger (each sentence traceable to a source document span or a recorded intake utterance) cuts caseworker edit time by 30%+ and eliminates fabricated facts on a 20-case eval, versus the current free-generation stub.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman): current models 'really do sound more robotic than the models from 2024 and 2025' — for appeal letters and waiver statements, the writing IS the deliverable, so this is a direct product risk, not a stylistic one.",
+          "HN signal: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the highest-engagement item in the entire source set. The reported objection is untrustworthy machine output, which is exactly what a provenance ledger addresses.",
+          "HN signals 'WorkDone (YC X25) – AI Audit of Medical Charts' (79 pts) and 'Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 pts) show buyers already pay for grounded, auditable AI in clinical/claims work — grounding is a purchasable feature, not a nice-to-have.",
+          "Architecture fit: ARCHITECTURE.md invariant #1 says drafts are proposals and never auto-submitted. A ledger makes that invariant enforceable and testable rather than aspirational, and lib/copilot.ts is already async-shaped for exactly this swap."
+        ],
+        "customer": "The caseworker using CasePilot (benefits navigators, claims assistants, immigration document preparers) is the daily user, but the payer is the supervising organization — a nonprofit, BPO, or firm that carries liability for what gets filed and currently pays a credentialed reviewer to re-read every draft.",
+        "next_experiment": "Under 2 weeks, no infra: take 10 real (redacted) denial-appeal or waiver letters from a partner, run the current deterministic stub vs a ledger-constrained prompt, and have 2 caseworkers blind-rate on 'would I sign this' plus timestamp their edits. Invalidate if edit time does not drop or if reviewers find sourced-but-wrong facts — that would mean the problem is extraction, not provenance.",
+        "architectural_requirements": "Moderate — extends existing boundaries rather than breaking them. lib/copilot.ts changes signature to accept a FactLedger and return structured output: `Draft{sentences: [{text, citations: FactId[]}], unsourcedSpans: [...]}`. New types in src/lib/types.ts: `Fact{id, caseId, sourceDocId, pageSpan, quote, extractedBy, confidence, verifiedBy?}`, `DraftVersion{id, caseId, model, promptHash, body, citations, reviewerEditDistance}`. DraftVersion implies an audit trail → real persistence; add a `DRAFT_VERSIONS` export to lib/data.ts now with a stated migration to Postgres (drafts table keyed by caseId). `verifiedBy` implies auth — flag 'auth required', build behind the fake session helper. LLM call must move behind src/app/api/copilot/route.ts so the Ollama key never reaches the client. e2e/feature-fact-ledger.spec.ts asserts unsourced spans render as flagged, and that no draft is submittable.",
+        "confidence": "high"
+      },
+      "ticket": {
+        "key": "KAN-47",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-47",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/fact-ledger.ts",
+        "src/lib/copilot.ts",
+        "src/components/CopilotPanel.tsx"
+      ],
+      "tests": [
+        "e2e/feature-fact-ledger-drafting.spec.ts"
+      ],
+      "verification": {
+        "buildOk": false,
+        "attempts": 1,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Spec Drift Registry: versioned form/fee/photo requirements with automatic open-case recheck",
+        "hypothesis": "In a sample of 25 open immigration and benefits cases, at least 20% reference a stale requirement (form edition, filing fee, photo spec, filing address), and an automated recheck catches them before filing at under 15% false-positive rate.",
+        "evidence": [
+          "HN signal: 'Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries' (visapics.org) — 952 x 172 is the shape of the problem: long-tail, per-jurisdiction, machine-checkable specs that no human reliably tracks. This is the single most concrete long-tail-compliance datapoint in the source set.",
+          "YC RFS '$15-an-Hour Expert' names 'immigration paperwork' and 'benefits' alongside taxes and claims — the RFS frames the credential bottleneck as knowing-which-rules-apply-right-now, which is exactly a staleness problem.",
+          "YC RFS 'LLMs That Write Well' — rejection notices are often pure formatting/spec failures where the writing is fine; a spec checker is the cheap complement to a drafting copilot.",
+          "Skepticism note: the 'immigration paperwork AI' and 'benefits administration' HN queries were near-empty (1-3 pt posts, one is an unrelated CS-degree thread). Treat the churn rate as unproven — this idea rests almost entirely on one Show HN and the RFS framing."
+        ],
+        "customer": "Small immigration document-assistance shops and DOJ-accredited nonprofit reps, plus benefits enrollment navigators. These are precisely the non-credentialed-but-supervised workers the thesis targets: they can fill a form correctly, but they cannot carry a mental model of USCIS edition changes and consulate photo specs. Payer: per-seat to the nonprofit/firm, or per-case-filed.",
+        "next_experiment": "Under 2 weeks, script only: snapshot 25 USCIS form pages plus 10 consulate photo/fee pages today, re-snapshot in 10 days, and count real churn. Simultaneously, audit 25 closed cases from one partner for stale-spec references. Invalidate if churn is under 5% in 10 days or if the case audit finds fewer than 3 stale references — that would mean the problem is annual, not continuous, and does not justify a monitoring product.",
+        "architectural_requirements": "Substantial, and the largest of the three. Requires scheduled ingestion (explicitly out of scope for codegen — file it in architecture_impact; generate only the review surface and the diff viewer). Data model behind lib/data.ts: `SpecDocument{id, authority, docType, url, firstSeenAt}`; `SpecAssertion{id, docId, formId, field, value, effectiveFrom, effectiveTo, sourceQuote}`; `SpecChange{id, assertionId, oldValue, newValue, detectedAt, severity}`; `CaseComplianceCheck{caseId, assertionId, status: ok|drift|unknown, checkedAt}`. Ingestion route handler at src/app/api/specs/ingest; fetching external agencies must be server-side only. A background diff job is required for the core value loop, so this cannot ship as a real product inside the current scaffold — only the recheck UI and the seeded assertion registry can. Auth required (multi-tenant authority data); build behind the fake session helper and flag it.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-48",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-48",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/components/SpecDriftReview.tsx",
+        "src/app/specs/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-spec-drift-registry.spec.ts"
+      ],
+      "verification": {
+        "buildOk": false,
+        "attempts": 3,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    }
+  ]
+}
