@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        },
+        {
+          "title": "Show HN: Goodfault: insurance for AI agents and robots",
+          "url": "https://goodfault.com",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-08-07T08:29:49Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Policy-Change Impact Queue",
+        "hypothesis": "If a casework tool diffs every new payer or program policy against the exact clauses cited in open-case drafts and queues only affected cases, advocates will clear more than 30% of queued cases within 7 days without being prompted.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' explicitly targets benefits, insurance claims, medical billing, and immigration paperwork — domains where rules change constantly and non-credentialed workers must interpret them.",
+          "HN video 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) frames rule changes as a spec-management problem, not just a writing problem.",
+          "Wired 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) documents distrust of opaque AI in claims; clause-level diffs are a trust mechanism because they show what changed and where.",
+          "CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) shows the cost of stale or incorrect rule application in claims."
+        ],
+        "customer": "Independent patient advocates, small medical-billing firms, and nonprofit benefits navigators feel the pain; the firm or nonprofit pays per seat. Carriers are not the buyer.",
+        "next_experiment": "Seed 5 synthetic policy changes into the existing /cases/[id] UI with clause-level diffs and drafts; recruit 3 patient advocates to triage 12 cases in a 30-minute unmoderated session. Invalidate if fewer than 2 can correctly identify affected cases without a walkthrough, or if they would not open a queued case weekly.",
+        "architectural_requirements": "Persistence: extend src/lib/types.ts with PolicySource, PolicyVersion, PolicyClause, DraftCitation, and ImpactReview; add seed arrays and accessors only in src/lib/data.ts. Migration: Postgres tables policy_sources, policy_versions, policy_clauses, draft_citations, impact_reviews behind the same exports; components must not hold policy state. API: new server-only route src/app/api/policy-diff/route.ts for LLM diff summaries; Ollama key stays server-side. Ingestion of payer bulletins and PDFs requires object storage plus a parser worker — out of scope for codegen; flag as queue and integration work. Auth: reviewer assignment and audit trail need real auth; use a fake session helper in lib/ now and flag 'auth required'. Tests: e2e/policy-impact.spec.ts with data-testids for queue, diff, accept, and edit.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-49",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-49",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Citation-Locked Appeal Packet",
+        "hypothesis": "If every factual or clinical sentence in a denial appeal draft must link to an uploaded source excerpt — plan clause, chart note, or guideline — reviewers will cut edit time by more than 25% versus freeform copilot drafts and accept more than 60% of drafts with only minor edits.",
+        "evidence": [
+          "Launch HN: WorkDone (YC X25) AI Audit of Medical Charts (79 pts) shows AI-assisted chart audit is already accepted as a review surface, not a replacement for reviewers.",
+          "Show HN: Evidex (36 pts) builds RAG over PubMed/OpenAlex and SOAP notes, evidence that retrieval-grounded clinical writing is a live workflow.",
+          "CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) signals denial and appeal volume plus audit scrutiny, where unsupported claims are costly.",
+          "Wired 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) shows black-box AI is rejected by claims reviewers; sentence-level citations are a concrete countermeasure.",
+          "YC RFS 'LLMs That Write Well' notes current models sound more robotic than 2024-25 models, so human edit and review remains the durable product surface."
+        ],
+        "customer": "Patient advocates and small billing/appeals shops feel the pain; they pay per appeal or per seat. Patients pay indirectly. Hospital revenue-cycle teams are a later buyer but require HIPAA-grade procurement.",
+        "next_experiment": "Take 10 de-identified denial letters and chart excerpts; manually build citation-locked packets for 5 and freeform drafts for 5. Have 3 advocates review both in randomized order and time their edits. Invalidate if citation-locked packets are not faster or if reviewers ignore the citations.",
+        "architectural_requirements": "Persistence: add DenialCase metadata, EvidenceItem (sourceType, sourceId, excerpt, textHash), DraftSentenceCitation (draftId, sentenceIndex, evidenceId), and ReviewDecision; seed in src/lib/data.ts and migrate to equivalent Postgres tables. API: src/app/api/appeal-draft/route.ts is server-only, calls Ollama, and returns a citation-bound draft; client components never call Ollama. File upload, OCR, and PHI storage are substantial: object storage, malware scan, encryption, audit log, and retention policy — out of scope for v1; first version accepts pasted text. Auth: PHI requires real auth, role-based access, and audit logging; use a fake session helper now and flag 'auth required' plus 'HIPAA review required'. No queues for v1; OCR queuing is later. Tests: e2e/appeal-packet.spec.ts with data-testids for evidence link, citation badge, accept, and edit.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-50",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-50",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Packet Preflight for Immigration and Benefits Forms",
+        "hypothesis": "A cross-form consistency checker that flags contradictory names, dates, addresses, and employment entries across a packet — with field-level references — will catch real errors in more than 50% of flagged cases and save paralegals more than 20 minutes per packet.",
+        "evidence": [
+          "Show HN: visapics (3 pts) runs a 4-model pipeline for 952 photo specs across 172 countries, evidence that hyper-specific, country-by-country paperwork rules are a real automation target.",
+          "YC RFS '$15-an-Hour Expert' names immigration paperwork as a core domain where credentials are the bottleneck.",
+          "YC RFS 'LLMs That Write Well' notes generated prose is regressing; deterministic cross-field checks are safer than freeform drafting for high-stakes forms.",
+          "HN signal for AI benefits administration is thin in this scan — only an unrelated German job-application item — so treat benefits as a secondary market until tested."
+        ],
+        "customer": "Immigration paralegals and accredited representatives at nonprofit legal clinics feel the pain; nonprofits and small immigration firms pay per seat. Pro se applicants are a high-pain but low-willingness-to-pay segment.",
+        "next_experiment": "Build a static preflight screen with 3 redacted packet schemas and 20 seeded field conflicts; ask 3 paralegals to classify each flag as true or false. Invalidate if fewer than 50% of flags are true or if they say the tool misses conflicts they routinely catch.",
+        "architectural_requirements": "Persistence: add FormTemplate (formId, edition, fields), Packet (caseId, forms), FieldValue (packetId, formId, fieldId, value, sourcePage), and Conflict (packetId, fieldIds, severity, status); seed in src/lib/data.ts and migrate to Postgres tables. API: deterministic consistency rules can live in src/app/api/preflight/route.ts; LLM use is limited to plain-language correction memos, server-side only. PDF and form extraction needs object storage plus OCR integration — out of scope; start with manual entry or CSV paste and seeded schemas. Auth: fake session helper for reviewer identity now; real auth later. No queues. Tests: e2e/packet-preflight.spec.ts with data-testids for conflict list, field reference, resolve, and dismiss.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-51",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-51",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Policy-Change Impact Queue",
+        "hypothesis": "If a casework tool diffs every new payer or program policy against the exact clauses cited in open-case drafts and queues only affected cases, advocates will clear more than 30% of queued cases within 7 days without being prompted.",
+        "evidence": [
+          "YC RFS '$15-an-Hour Expert' explicitly targets benefits, insurance claims, medical billing, and immigration paperwork — domains where rules change constantly and non-credentialed workers must interpret them.",
+          "HN video 'Spec-driven AI development for insurance claims rule changes' (2026-11-04) frames rule changes as a spec-management problem, not just a writing problem.",
+          "Wired 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) documents distrust of opaque AI in claims; clause-level diffs are a trust mechanism because they show what changed and where.",
+          "CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) shows the cost of stale or incorrect rule application in claims."
+        ],
+        "customer": "Independent patient advocates, small medical-billing firms, and nonprofit benefits navigators feel the pain; the firm or nonprofit pays per seat. Carriers are not the buyer.",
+        "next_experiment": "Seed 5 synthetic policy changes into the existing /cases/[id] UI with clause-level diffs and drafts; recruit 3 patient advocates to triage 12 cases in a 30-minute unmoderated session. Invalidate if fewer than 2 can correctly identify affected cases without a walkthrough, or if they would not open a queued case weekly.",
+        "architectural_requirements": "Persistence: extend src/lib/types.ts with PolicySource, PolicyVersion, PolicyClause, DraftCitation, and ImpactReview; add seed arrays and accessors only in src/lib/data.ts. Migration: Postgres tables policy_sources, policy_versions, policy_clauses, draft_citations, impact_reviews behind the same exports; components must not hold policy state. API: new server-only route src/app/api/policy-diff/route.ts for LLM diff summaries; Ollama key stays server-side. Ingestion of payer bulletins and PDFs requires object storage plus a parser worker — out of scope for codegen; flag as queue and integration work. Auth: reviewer assignment and audit trail need real auth; use a fake session helper in lib/ now and flag 'auth required'. Tests: e2e/policy-impact.spec.ts with data-testids for queue, diff, accept, and edit.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-49",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-49",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Citation-Locked Appeal Packet",
+        "hypothesis": "If every factual or clinical sentence in a denial appeal draft must link to an uploaded source excerpt — plan clause, chart note, or guideline — reviewers will cut edit time by more than 25% versus freeform copilot drafts and accept more than 60% of drafts with only minor edits.",
+        "evidence": [
+          "Launch HN: WorkDone (YC X25) AI Audit of Medical Charts (79 pts) shows AI-assisted chart audit is already accepted as a review surface, not a replacement for reviewers.",
+          "Show HN: Evidex (36 pts) builds RAG over PubMed/OpenAlex and SOAP notes, evidence that retrieval-grounded clinical writing is a live workflow.",
+          "CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) signals denial and appeal volume plus audit scrutiny, where unsupported claims are costly.",
+          "Wired 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) shows black-box AI is rejected by claims reviewers; sentence-level citations are a concrete countermeasure.",
+          "YC RFS 'LLMs That Write Well' notes current models sound more robotic than 2024-25 models, so human edit and review remains the durable product surface."
+        ],
+        "customer": "Patient advocates and small billing/appeals shops feel the pain; they pay per appeal or per seat. Patients pay indirectly. Hospital revenue-cycle teams are a later buyer but require HIPAA-grade procurement.",
+        "next_experiment": "Take 10 de-identified denial letters and chart excerpts; manually build citation-locked packets for 5 and freeform drafts for 5. Have 3 advocates review both in randomized order and time their edits. Invalidate if citation-locked packets are not faster or if reviewers ignore the citations.",
+        "architectural_requirements": "Persistence: add DenialCase metadata, EvidenceItem (sourceType, sourceId, excerpt, textHash), DraftSentenceCitation (draftId, sentenceIndex, evidenceId), and ReviewDecision; seed in src/lib/data.ts and migrate to equivalent Postgres tables. API: src/app/api/appeal-draft/route.ts is server-only, calls Ollama, and returns a citation-bound draft; client components never call Ollama. File upload, OCR, and PHI storage are substantial: object storage, malware scan, encryption, audit log, and retention policy — out of scope for v1; first version accepts pasted text. Auth: PHI requires real auth, role-based access, and audit logging; use a fake session helper now and flag 'auth required' plus 'HIPAA review required'. No queues for v1; OCR queuing is later. Tests: e2e/appeal-packet.spec.ts with data-testids for evidence link, citation badge, accept, and edit.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-50",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-50",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Packet Preflight for Immigration and Benefits Forms",
+        "hypothesis": "A cross-form consistency checker that flags contradictory names, dates, addresses, and employment entries across a packet — with field-level references — will catch real errors in more than 50% of flagged cases and save paralegals more than 20 minutes per packet.",
+        "evidence": [
+          "Show HN: visapics (3 pts) runs a 4-model pipeline for 952 photo specs across 172 countries, evidence that hyper-specific, country-by-country paperwork rules are a real automation target.",
+          "YC RFS '$15-an-Hour Expert' names immigration paperwork as a core domain where credentials are the bottleneck.",
+          "YC RFS 'LLMs That Write Well' notes generated prose is regressing; deterministic cross-field checks are safer than freeform drafting for high-stakes forms.",
+          "HN signal for AI benefits administration is thin in this scan — only an unrelated German job-application item — so treat benefits as a secondary market until tested."
+        ],
+        "customer": "Immigration paralegals and accredited representatives at nonprofit legal clinics feel the pain; nonprofits and small immigration firms pay per seat. Pro se applicants are a high-pain but low-willingness-to-pay segment.",
+        "next_experiment": "Build a static preflight screen with 3 redacted packet schemas and 20 seeded field conflicts; ask 3 paralegals to classify each flag as true or false. Invalidate if fewer than 50% of flags are true or if they say the tool misses conflicts they routinely catch.",
+        "architectural_requirements": "Persistence: add FormTemplate (formId, edition, fields), Packet (caseId, forms), FieldValue (packetId, formId, fieldId, value, sourcePage), and Conflict (packetId, fieldIds, severity, status); seed in src/lib/data.ts and migrate to Postgres tables. API: deterministic consistency rules can live in src/app/api/preflight/route.ts; LLM use is limited to plain-language correction memos, server-side only. PDF and form extraction needs object storage plus OCR integration — out of scope; start with manual entry or CSV paste and seeded schemas. Auth: fake session helper for reviewer identity now; real auth later. No queues. Tests: e2e/packet-preflight.spec.ts with data-testids for conflict list, field reference, resolve, and dismiss.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-51",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-51",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/app/preflight/page.tsx",
+        "src/components/PreflightPanel.tsx"
+      ],
+      "tests": [],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 0,
+          "ok": null,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    }
+  ]
+}
