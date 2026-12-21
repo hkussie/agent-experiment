@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Rule-Pack Packets: versioned payer policy bundles that generate citation-bound appeal drafts",
+        "hypothesis": "If appeal drafts are generated from a version-pinned payer policy pack (each required element tied to an exact citation of the payer's medical/clinical policy), a non-credentialed biller will ship the packet with under 10 minutes of edits and overturn more denials than a free-text AI letter.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' (Brad Flora) names medical billing and insurance claims explicitly as credential-bottleneck work for AI-backed non-credentialed workers.",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — denial/charge scrutiny volume is rising, so per-denial rebuttal work scales faster than credentialed staff.",
+          "HN: 'Spec-driven AI development for insurance claims rule changes' [video] (2026-11-04) — practitioners already frame payer rule churn as a spec/versioning problem, not a prompt problem.",
+          "Counter-signal to weigh: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts) suggests payer-side readers discount machine-written rebuttals hard — hence the citations must be checkable, not rhetorical.",
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) notes current models read more robotic than 2024/25 models — draft fluency is not the moat; traceable structure is."
+        ],
+        "customer": "The biller/RCM specialist at a 2–20 provider practice or a small billing shop (they pay per seat, ~$50–200/mo); the economic buyer is the practice manager or billing-shop owner who eats the write-off when an appeal lapses.",
+        "next_experiment": "Concierge test with one billing shop: take 12 already-denied claims, hand-build rule packs for their top 2 payers, generate packets, and measure (a) minutes of biller edit time and (b) whether the biller would send it unassisted. Invalidate if median edit time >10 min or if billers say they'd rather write it themselves.",
+        "architectural_requirements": "Substantial persistence + a new domain type, but stages cleanly. Now: extend src/lib/types.ts with RulePack { id, payerId, planType, version, effectiveFrom, effectiveTo, sourceUrl, checks: RuleCheck[] } and RuleCheck { id, prompt, requiredEvidenceKind, citationQuote, citationAnchor }; add an exported RULE_PACKS array to src/lib/data.ts alongside CASES/TEMPLATES (same-interface migration rule); extend Case with rulePackVersionId and documentIds. lib/copilot.ts must consume only (case, rulePack) and return a draft whose every assertion carries a checkId, so the UI can render unresolved citations as blocking. Add src/app/api/appeal/route.ts (route handler) for LLM drafting + a server-side citation-resolution validator that rejects drafts citing a checkId not present in the pinned pack version. Migration path: the arrays become Postgres tables rule_pack / rule_check / appeal_review, with appeal_review row-locking the rule_pack_version_id so historical packets stay reproducible after a payer updates policy — that immutability requirement is the real architectural cost and should be designed now, not retrofitted. Auth: none for the scaffold, but per-practice payer lists imply multi-tenancy later — flag 'auth required' if we add saved payer configs. No new npm deps; ship e2e/appeal-rulepack.spec.ts covering the blocked-citation path."
+      },
+      "ticket": {
+        "key": "KAN-55",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-55",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Second Read: a supervisor copilot that grades drafts so one expert can oversee eight non-credentialed caseworkers",
+        "hypothesis": "The binding constraint on the $15-an-hour expert model is supervision, not drafting — firms will pay for a rubric-driven second-read that lets one credentialed supervisor review 8 non-credentialed workers' drafts instead of 3.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert': the model requires 'smart people without credentials, back them with AI' — the unstated corollary is that someone credentialed still signs off, and that ratio sets unit economics.",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the resentment is specifically about opaque machine judgment replacing professional discretion, which argues for a review tool that shows its rubric and defers, not an auto-decider.",
+          "HN: 'US cyber insurance claims hit record after surge in AI-powered attacks' (FT, 2026-12-19) — claim volume and complexity growth outpaces hiring of experienced adjusters.",
+          "Counter-signal: HN searches for 'AI copilot for caseworkers' and 'AI benefits administration' returned only 1–21 pt irrelevant threads, so there is no organic demand signal here yet — this is a thesis-derived bet, not an observed pull."
+        ],
+        "customer": "The ops lead / supervising adjuster or senior case manager at an independent adjusting firm, TPA, or benefits-navigation shop that is already hiring non-credentialed staff; the buyer pays because their review queue is the throughput ceiling and their name is on the file.",
+        "next_experiment": "Shadow one supervisor for two days and log every edit they make to a junior's draft, bucketed into a rubric. Then hand them 15 pre-graded drafts (10 with deliberately planted errors from the rubric, 5 clean) and measure catch rate and time saved. Invalidate if catch rate <80% or if supervisors say the rubric misses the judgment calls they actually make.",
+        "architectural_requirements": "Needs auth and an append-only audit log — the first feature in this repo that does. Now: lib/types.ts gains Rubric { id, version, criteria: RubricCriterion[] }, ReviewRun { id, caseId, draftId, rubricVersion, workerId, supervisorId, findings: Finding[], outcome }, Finding { criterionId, severity, guidelineRef, excerpt, suggestedFix, disposition: 'accepted'|'rejected'|'unreviewed' }; extend Case with assignedWorkerId and reviewRunIds; export RUBRICS from src/lib/data.ts and add a fake session helper in src/lib/session.ts (per ARCHITECTURE decision rules — no real provider). CopilotPanel stays a client island that posts a draftId to a new src/app/api/review/route.ts; the route returns findings and persists dispositions. Migration path: Postgres tables rubric, review_run, finding with findings append-only (no UPDATE — disposition supersedes via new row) because the accepted/rejected dispositions are the only proprietary training signal in the product; losing them would be irreversible. Re-grading all historical cases when a rubric version changes needs a background queue — flag 'queues required', out of codegen scope, ship only single-draft review now. Real auth (roles: worker vs supervisor) is required before any pilot with real case files; flag it explicitly rather than faking tenancy."
+      },
+      "ticket": {
+        "key": "KAN-56",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-56",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Edition Guard: pin every immigration/benefits filing to a form edition and flag drift before submission",
+        "hypothesis": "A meaningful share of rejected immigration and benefits filings are caused by superseded form editions, wrong fees, or changed field requirements — and a pin-and-diff checker will catch them before filing more cheaply than a credentialed preparer review.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' lists immigration paperwork and benefits as target domains where credentials are the bottleneck.",
+          "HN: 'Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries' (3 pts, 2025-09-29) — the only immigration-paperwork signal in this scan is about per-jurisdiction format compliance, and it is very low-engagement; treat format-spec drift as plausible but unproven demand.",
+          "Counter-signal: HN queries for immigration paperwork and benefits administration surfaced no substantial threads (1–3 pt Show HNs and off-topic Ask HNs), so there is weak organic evidence of willingness to pay.",
+          "Indirect support: 'spec-driven AI development for insurance claims rule changes' (2026-11-04) shows the same pattern — the durable artifact is a versioned rule spec, not a prompt."
+        ],
+        "customer": "Paralegals and accredited representatives at small immigration firms, plus nonprofit benefits navigators and DOC/EOIR-accredited staff; payer is the firm owner or the nonprofit's program director, who absorbs re-filing fees and lost slots from rejections.",
+        "next_experiment": "Collect 20 recently rejected or RFE'd filings from one small firm or nonprofit and manually diff them against the current edition/fee schedule. Invalidate if fewer than 4 of 20 failures trace to edition, fee, or field-spec drift — in that case the pain is narrative quality, not compliance, and this idea dies cheaply.",
+        "architectural_requirements": "Read-mostly at first, which keeps it inside the scaffold. Now: lib/types.ts gains FormEdition { formId, editionDate, effectiveFrom, supersededOn, feeAmount, sourceUrl, fields: FieldSpec[] } and FieldSpec { key, label, required, format, notes }; extend Case with filing { formId, pinnedEditionId, values, lastValidatedAt } and add DRIFT_ALERTS derived at read time in src/lib/data.ts (do not store derived alerts — recompute from edition dates so a seed edit doesn't desync). Validation lives in src/lib/validation.ts as a pure function (testable, no LLM call needed) and is invoked from a new src/app/api/filing/validate/route.ts; CopilotPanel renders findings and the human resolves each one. Migration: Postgres form_edition and case_filing tables with a UNIQUE(form_id, edition_date); cases must store pinnedEditionId, never resolve 'current edition' at render time, or already-filed packets become un-reproducible. The hard part is keeping the edition registry fresh — that requires a scheduled crawl/diff of agency form pages, i.e. a cron job plus a human-approval queue for edition changes; flag as out-of-scope infrastructure and ship the seeded-registry UI only. No auth needed for the single-firm surface, but multi-firm use needs it before real client PII is entered."
+      },
+      "ticket": {
+        "key": "KAN-57",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-57",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Rule-Pack Packets: versioned payer policy bundles that generate citation-bound appeal drafts",
+        "hypothesis": "If appeal drafts are generated from a version-pinned payer policy pack (each required element tied to an exact citation of the payer's medical/clinical policy), a non-credentialed biller will ship the packet with under 10 minutes of edits and overturn more denials than a free-text AI letter.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' (Brad Flora) names medical billing and insurance claims explicitly as credential-bottleneck work for AI-backed non-credentialed workers.",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) — denial/charge scrutiny volume is rising, so per-denial rebuttal work scales faster than credentialed staff.",
+          "HN: 'Spec-driven AI development for insurance claims rule changes' [video] (2026-11-04) — practitioners already frame payer rule churn as a spec/versioning problem, not a prompt problem.",
+          "Counter-signal to weigh: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts) suggests payer-side readers discount machine-written rebuttals hard — hence the citations must be checkable, not rhetorical.",
+          "YC RFS 'LLMs That Write Well' (Jared Friedman) notes current models read more robotic than 2024/25 models — draft fluency is not the moat; traceable structure is."
+        ],
+        "customer": "The biller/RCM specialist at a 2–20 provider practice or a small billing shop (they pay per seat, ~$50–200/mo); the economic buyer is the practice manager or billing-shop owner who eats the write-off when an appeal lapses.",
+        "next_experiment": "Concierge test with one billing shop: take 12 already-denied claims, hand-build rule packs for their top 2 payers, generate packets, and measure (a) minutes of biller edit time and (b) whether the biller would send it unassisted. Invalidate if median edit time >10 min or if billers say they'd rather write it themselves.",
+        "architectural_requirements": "Substantial persistence + a new domain type, but stages cleanly. Now: extend src/lib/types.ts with RulePack { id, payerId, planType, version, effectiveFrom, effectiveTo, sourceUrl, checks: RuleCheck[] } and RuleCheck { id, prompt, requiredEvidenceKind, citationQuote, citationAnchor }; add an exported RULE_PACKS array to src/lib/data.ts alongside CASES/TEMPLATES (same-interface migration rule); extend Case with rulePackVersionId and documentIds. lib/copilot.ts must consume only (case, rulePack) and return a draft whose every assertion carries a checkId, so the UI can render unresolved citations as blocking. Add src/app/api/appeal/route.ts (route handler) for LLM drafting + a server-side citation-resolution validator that rejects drafts citing a checkId not present in the pinned pack version. Migration path: the arrays become Postgres tables rule_pack / rule_check / appeal_review, with appeal_review row-locking the rule_pack_version_id so historical packets stay reproducible after a payer updates policy — that immutability requirement is the real architectural cost and should be designed now, not retrofitted. Auth: none for the scaffold, but per-practice payer lists imply multi-tenancy later — flag 'auth required' if we add saved payer configs. No new npm deps; ship e2e/appeal-rulepack.spec.ts covering the blocked-citation path."
+      },
+      "ticket": {
+        "key": "KAN-55",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-55",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Second Read: a supervisor copilot that grades drafts so one expert can oversee eight non-credentialed caseworkers",
+        "hypothesis": "The binding constraint on the $15-an-hour expert model is supervision, not drafting — firms will pay for a rubric-driven second-read that lets one credentialed supervisor review 8 non-credentialed workers' drafts instead of 3.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert': the model requires 'smart people without credentials, back them with AI' — the unstated corollary is that someone credentialed still signs off, and that ratio sets unit economics.",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (Wired, 138 pts, 2026-08-31) — the resentment is specifically about opaque machine judgment replacing professional discretion, which argues for a review tool that shows its rubric and defers, not an auto-decider.",
+          "HN: 'US cyber insurance claims hit record after surge in AI-powered attacks' (FT, 2026-12-19) — claim volume and complexity growth outpaces hiring of experienced adjusters.",
+          "Counter-signal: HN searches for 'AI copilot for caseworkers' and 'AI benefits administration' returned only 1–21 pt irrelevant threads, so there is no organic demand signal here yet — this is a thesis-derived bet, not an observed pull."
+        ],
+        "customer": "The ops lead / supervising adjuster or senior case manager at an independent adjusting firm, TPA, or benefits-navigation shop that is already hiring non-credentialed staff; the buyer pays because their review queue is the throughput ceiling and their name is on the file.",
+        "next_experiment": "Shadow one supervisor for two days and log every edit they make to a junior's draft, bucketed into a rubric. Then hand them 15 pre-graded drafts (10 with deliberately planted errors from the rubric, 5 clean) and measure catch rate and time saved. Invalidate if catch rate <80% or if supervisors say the rubric misses the judgment calls they actually make.",
+        "architectural_requirements": "Needs auth and an append-only audit log — the first feature in this repo that does. Now: lib/types.ts gains Rubric { id, version, criteria: RubricCriterion[] }, ReviewRun { id, caseId, draftId, rubricVersion, workerId, supervisorId, findings: Finding[], outcome }, Finding { criterionId, severity, guidelineRef, excerpt, suggestedFix, disposition: 'accepted'|'rejected'|'unreviewed' }; extend Case with assignedWorkerId and reviewRunIds; export RUBRICS from src/lib/data.ts and add a fake session helper in src/lib/session.ts (per ARCHITECTURE decision rules — no real provider). CopilotPanel stays a client island that posts a draftId to a new src/app/api/review/route.ts; the route returns findings and persists dispositions. Migration path: Postgres tables rubric, review_run, finding with findings append-only (no UPDATE — disposition supersedes via new row) because the accepted/rejected dispositions are the only proprietary training signal in the product; losing them would be irreversible. Re-grading all historical cases when a rubric version changes needs a background queue — flag 'queues required', out of codegen scope, ship only single-draft review now. Real auth (roles: worker vs supervisor) is required before any pilot with real case files; flag it explicitly rather than faking tenancy."
+      },
+      "ticket": {
+        "key": "KAN-56",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-56",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Edition Guard: pin every immigration/benefits filing to a form edition and flag drift before submission",
+        "hypothesis": "A meaningful share of rejected immigration and benefits filings are caused by superseded form editions, wrong fees, or changed field requirements — and a pin-and-diff checker will catch them before filing more cheaply than a credentialed preparer review.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' lists immigration paperwork and benefits as target domains where credentials are the bottleneck.",
+          "HN: 'Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries' (3 pts, 2025-09-29) — the only immigration-paperwork signal in this scan is about per-jurisdiction format compliance, and it is very low-engagement; treat format-spec drift as plausible but unproven demand.",
+          "Counter-signal: HN queries for immigration paperwork and benefits administration surfaced no substantial threads (1–3 pt Show HNs and off-topic Ask HNs), so there is weak organic evidence of willingness to pay.",
+          "Indirect support: 'spec-driven AI development for insurance claims rule changes' (2026-11-04) shows the same pattern — the durable artifact is a versioned rule spec, not a prompt."
+        ],
+        "customer": "Paralegals and accredited representatives at small immigration firms, plus nonprofit benefits navigators and DOC/EOIR-accredited staff; payer is the firm owner or the nonprofit's program director, who absorbs re-filing fees and lost slots from rejections.",
+        "next_experiment": "Collect 20 recently rejected or RFE'd filings from one small firm or nonprofit and manually diff them against the current edition/fee schedule. Invalidate if fewer than 4 of 20 failures trace to edition, fee, or field-spec drift — in that case the pain is narrative quality, not compliance, and this idea dies cheaply.",
+        "architectural_requirements": "Read-mostly at first, which keeps it inside the scaffold. Now: lib/types.ts gains FormEdition { formId, editionDate, effectiveFrom, supersededOn, feeAmount, sourceUrl, fields: FieldSpec[] } and FieldSpec { key, label, required, format, notes }; extend Case with filing { formId, pinnedEditionId, values, lastValidatedAt } and add DRIFT_ALERTS derived at read time in src/lib/data.ts (do not store derived alerts — recompute from edition dates so a seed edit doesn't desync). Validation lives in src/lib/validation.ts as a pure function (testable, no LLM call needed) and is invoked from a new src/app/api/filing/validate/route.ts; CopilotPanel renders findings and the human resolves each one. Migration: Postgres form_edition and case_filing tables with a UNIQUE(form_id, edition_date); cases must store pinnedEditionId, never resolve 'current edition' at render time, or already-filed packets become un-reproducible. The hard part is keeping the edition registry fresh — that requires a scheduled crawl/diff of agency form pages, i.e. a cron job plus a human-approval queue for edition changes; flag as out-of-scope infrastructure and ship the seeded-registry UI only. No auth needed for the single-firm surface, but multi-firm use needs it before real client PII is entered."
+      },
+      "ticket": {
+        "key": "KAN-57",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-57",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/formEditions.ts",
+        "src/lib/validation.ts",
+        "src/app/api/filing/validate/route.ts"
+      ],
+      "tests": [
+        "e2e/feature-edition-guard.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    }
+  ]
+}
