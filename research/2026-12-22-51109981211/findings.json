@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "AppealForge: Denial-to-Appeal Workbench",
+        "hypothesis": "A citation-backed denial-to-appeal workbench lets a non-credentialed biller produce first-pass appeals that certified coders rate send-ready at least 60% of the time, versus under 30% for unaided drafts.",
+        "evidence": [
+          "YC Requests for Startups, The $15-an-Hour Expert: explicitly names medical billing and insurance claims as credential-bottleneck domains where AI-backed non-specialists can do expert work.",
+          "HN: BCBS blames AI as nearly $1B in questionable hospital charges appear (CNBC, 2026-10-01): claim and billing integrity is a live, high-dollar pain.",
+          "HN: Show HN: We built an AI-powered pathology billing system for EHR platforms (CureMD): billing automation is already being productized, validating buyer willingness.",
+          "YC Requests for Startups, LLMs That Write Well: current models write worse than 2024-2025 models, so citation fidelity and drafting quality are real bottlenecks, not solved defaults.",
+          "HN: Skyvern (422 pts) shows LLM browser automation is technically feasible for payer portals, but auto-submission conflicts with CasePilot's human-in-the-loop invariant."
+        ],
+        "customer": "Non-credentialed billers at independent medical billing companies and small physician groups feel the pain; the billing company owner or practice manager pays per seat or per appeal.",
+        "next_experiment": "Recruit 2 billing managers and take 20 de-identified denials. Have billers draft 10 unaided and 10 with a prompt-plus-policy-lookup prototype, then blind-review all 20 with 3 certified coders. Measure send-ready rate, citation accuracy, and time per appeal. If the aided drafts are not rated send-ready at least 2x more often, invalidate.",
+        "architectural_requirements": "Prototype can run on lib/data.ts seed arrays behind the existing CASES/TEMPLATES exports; production needs Postgres tables Denial(id, caseId, payerId, carcCode, rarcCode, deniedAmount, status), PayerPolicy(payerId, policyVersion, clauseText, effectiveDate), AppealDraft(denialId, body, citationsJson, status), Citation(draftId, policyClauseId, span), and ReviewEvent. Add route handlers POST /api/denials/[id]/draft and GET /api/denials/[id]; never call the LLM from a client component. Add an adapter in lib/data.ts so components do not read seed arrays directly. Auth required for PHI; background queue required for PDF/EOB extraction and policy ingestion, but codegen should ship only the product surface. Prototype accepts pasted denial text to avoid new npm dependencies; adding a PDF parser requires an explicit architectural note.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-59",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-59",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Adjuster's Citation Ledger",
+        "hypothesis": "If an adjuster receives a pre-decision ledger that cites policy clauses for every paid or denied line item and flags missing documents, independent adjusters will use it on more than 50% of complex claim files and cut rework by at least 20%.",
+        "evidence": [
+          "HN: You Know Who Hates AI? Insurance Claims Adjusters (Wired, 138 pts): adjusters are resistant to AI, so the product must be positioned as an evidence ledger for the adjuster, not an autopilot.",
+          "HN: BCBS blames AI as nearly $1B in questionable hospital charges appear (CNBC): carriers and TPAs need auditable line-item support, not just faster decisions.",
+          "HN: US cyber insurance claims hit record after surge in AI-powered attacks (FT): claims volume and complexity are rising.",
+          "HN: Spec-driven AI development for insurance claims rule changes [video]: claims rules and policy language change frequently, creating versioning and citation-maintenance pain.",
+          "HN: Launch HN: Coverage Cat (YC S22), umbrella insurance via your personal agent (54 pts): agentic insurance UX is fundable, but consumer-facing agents do not solve adjuster file rework."
+        ],
+        "customer": "Independent adjusters and TPAs feel the pain; TPA operations leads and carrier claims managers pay per claim file or per seat. Adjusters themselves are users, not necessarily budget holders.",
+        "next_experiment": "Interview 10 independent adjusters and shadow 5 closed complex claim files. Manually build a policy-citation ledger for those 5 files and ask adjusters whether it would have changed a decision or saved time. If fewer than 5 of 10 say they would use it on their next file, invalidate.",
+        "architectural_requirements": "Prototype against lib/data.ts arrays; production needs tables ClaimFile(id, carrierId, status, assignedAdjusterId), ClaimDocument(claimId, type, extractedTextRef), LineItem(claimId, code, amount, status), PolicyClause(policyId, version, clauseText, effectiveDate), Finding(claimId, lineItemId, type, severity, citationSpan), and AdjusterDecision(claimId, findingId, action, rationale). Add route handler GET /api/claims/[id]/ledger and POST /api/claims/[id]/findings/[findingId]/review. Auth required because claim files are confidential; queue required for document extraction and policy-version diffing. Integration with claim systems is out of scope for codegen; export CSV/JSON first. Migration path: keep CASES/TEMPLATES exports as adapter functions and add new tables behind lib/data.ts. No auto-denial or auto-payment; every finding requires an AdjusterDecision row.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-60",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-60",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "PacketPreflight: Immigration Filing Validator",
+        "hypothesis": "A deterministic cross-form validator for family-based immigration packets catches at least 70% of rejection-triggering defects that non-attorney preparers miss, without generating legal advice.",
+        "evidence": [
+          "YC Requests for Startups, The $15-an-Hour Expert: explicitly names immigration paperwork as a domain where credentials are the bottleneck.",
+          "HN: Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries (visapics.org, 3 pts): photo-spec compliance is a concrete, country-specific rules problem; the low point count makes this weak but specific evidence.",
+          "HN: The State of NH Is Now 'Powered by Gemini' API (5 pts): government agencies are adopting AI, but this does not directly validate immigration prep pain.",
+          "CasePilot's human-in-the-loop invariant fits a validator better than a form-filler: the product can flag issues and cite rules while the accredited representative makes the filing decision."
+        ],
+        "customer": "DOJ-accredited representatives at nonprofit immigration legal services and small document-prep firms feel the pain; the legal services director or firm owner pays per matter or per seat. Non-attorney accredited representatives are the users.",
+        "next_experiment": "Collect 20 redacted or publicly available rejected/NOID family-based packets. Encode 10 deterministic checks: A-number consistency, signature and date presence, I-864 income-threshold arithmetic, fee calculation, photo specs, and form-version mismatch. Run the checks and compare against a manual checklist. If catch rate is below 70% or false-positive rate exceeds 20%, invalidate.",
+        "architectural_requirements": "Prototype can use lib/data.ts arrays; production needs tables Matter(id, type, status, assignedRepId), Applicant(matterId, alienNumber, biographicJson), FormTemplate(formId, editionDate, fieldsJson), FormInstance(matterId, formTemplateId, valuesJson, status), DocumentAsset(matterId, kind, storageRef, metadataJson), ValidationRule(ruleId, formId, version, logicJson, citation), and ValidationIssue(matterId, ruleId, severity, fieldPath, message). Add route handler POST /api/matters/[id]/validate. Core validation should be rules-as-code, not LLM-generated, so results are testable and auditable. Auth required; file storage required for packet assets; queue required for virus scanning and OCR later. No new npm dependencies for the prototype; JSON rules run in-process. Migration path: add a Matter adapter in lib/data.ts and keep components reading via exported functions, not arrays.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-61",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-61",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "AppealForge: Denial-to-Appeal Workbench",
+        "hypothesis": "A citation-backed denial-to-appeal workbench lets a non-credentialed biller produce first-pass appeals that certified coders rate send-ready at least 60% of the time, versus under 30% for unaided drafts.",
+        "evidence": [
+          "YC Requests for Startups, The $15-an-Hour Expert: explicitly names medical billing and insurance claims as credential-bottleneck domains where AI-backed non-specialists can do expert work.",
+          "HN: BCBS blames AI as nearly $1B in questionable hospital charges appear (CNBC, 2026-10-01): claim and billing integrity is a live, high-dollar pain.",
+          "HN: Show HN: We built an AI-powered pathology billing system for EHR platforms (CureMD): billing automation is already being productized, validating buyer willingness.",
+          "YC Requests for Startups, LLMs That Write Well: current models write worse than 2024-2025 models, so citation fidelity and drafting quality are real bottlenecks, not solved defaults.",
+          "HN: Skyvern (422 pts) shows LLM browser automation is technically feasible for payer portals, but auto-submission conflicts with CasePilot's human-in-the-loop invariant."
+        ],
+        "customer": "Non-credentialed billers at independent medical billing companies and small physician groups feel the pain; the billing company owner or practice manager pays per seat or per appeal.",
+        "next_experiment": "Recruit 2 billing managers and take 20 de-identified denials. Have billers draft 10 unaided and 10 with a prompt-plus-policy-lookup prototype, then blind-review all 20 with 3 certified coders. Measure send-ready rate, citation accuracy, and time per appeal. If the aided drafts are not rated send-ready at least 2x more often, invalidate.",
+        "architectural_requirements": "Prototype can run on lib/data.ts seed arrays behind the existing CASES/TEMPLATES exports; production needs Postgres tables Denial(id, caseId, payerId, carcCode, rarcCode, deniedAmount, status), PayerPolicy(payerId, policyVersion, clauseText, effectiveDate), AppealDraft(denialId, body, citationsJson, status), Citation(draftId, policyClauseId, span), and ReviewEvent. Add route handlers POST /api/denials/[id]/draft and GET /api/denials/[id]; never call the LLM from a client component. Add an adapter in lib/data.ts so components do not read seed arrays directly. Auth required for PHI; background queue required for PDF/EOB extraction and policy ingestion, but codegen should ship only the product surface. Prototype accepts pasted denial text to avoid new npm dependencies; adding a PDF parser requires an explicit architectural note.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-59",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-59",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/components/AppealWorkbench.tsx",
+        "src/app/denials/[id]/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-appeal-workbench.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Adjuster's Citation Ledger",
+        "hypothesis": "If an adjuster receives a pre-decision ledger that cites policy clauses for every paid or denied line item and flags missing documents, independent adjusters will use it on more than 50% of complex claim files and cut rework by at least 20%.",
+        "evidence": [
+          "HN: You Know Who Hates AI? Insurance Claims Adjusters (Wired, 138 pts): adjusters are resistant to AI, so the product must be positioned as an evidence ledger for the adjuster, not an autopilot.",
+          "HN: BCBS blames AI as nearly $1B in questionable hospital charges appear (CNBC): carriers and TPAs need auditable line-item support, not just faster decisions.",
+          "HN: US cyber insurance claims hit record after surge in AI-powered attacks (FT): claims volume and complexity are rising.",
+          "HN: Spec-driven AI development for insurance claims rule changes [video]: claims rules and policy language change frequently, creating versioning and citation-maintenance pain.",
+          "HN: Launch HN: Coverage Cat (YC S22), umbrella insurance via your personal agent (54 pts): agentic insurance UX is fundable, but consumer-facing agents do not solve adjuster file rework."
+        ],
+        "customer": "Independent adjusters and TPAs feel the pain; TPA operations leads and carrier claims managers pay per claim file or per seat. Adjusters themselves are users, not necessarily budget holders.",
+        "next_experiment": "Interview 10 independent adjusters and shadow 5 closed complex claim files. Manually build a policy-citation ledger for those 5 files and ask adjusters whether it would have changed a decision or saved time. If fewer than 5 of 10 say they would use it on their next file, invalidate.",
+        "architectural_requirements": "Prototype against lib/data.ts arrays; production needs tables ClaimFile(id, carrierId, status, assignedAdjusterId), ClaimDocument(claimId, type, extractedTextRef), LineItem(claimId, code, amount, status), PolicyClause(policyId, version, clauseText, effectiveDate), Finding(claimId, lineItemId, type, severity, citationSpan), and AdjusterDecision(claimId, findingId, action, rationale). Add route handler GET /api/claims/[id]/ledger and POST /api/claims/[id]/findings/[findingId]/review. Auth required because claim files are confidential; queue required for document extraction and policy-version diffing. Integration with claim systems is out of scope for codegen; export CSV/JSON first. Migration path: keep CASES/TEMPLATES exports as adapter functions and add new tables behind lib/data.ts. No auto-denial or auto-payment; every finding requires an AdjusterDecision row.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-60",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-60",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "PacketPreflight: Immigration Filing Validator",
+        "hypothesis": "A deterministic cross-form validator for family-based immigration packets catches at least 70% of rejection-triggering defects that non-attorney preparers miss, without generating legal advice.",
+        "evidence": [
+          "YC Requests for Startups, The $15-an-Hour Expert: explicitly names immigration paperwork as a domain where credentials are the bottleneck.",
+          "HN: Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries (visapics.org, 3 pts): photo-spec compliance is a concrete, country-specific rules problem; the low point count makes this weak but specific evidence.",
+          "HN: The State of NH Is Now 'Powered by Gemini' API (5 pts): government agencies are adopting AI, but this does not directly validate immigration prep pain.",
+          "CasePilot's human-in-the-loop invariant fits a validator better than a form-filler: the product can flag issues and cite rules while the accredited representative makes the filing decision."
+        ],
+        "customer": "DOJ-accredited representatives at nonprofit immigration legal services and small document-prep firms feel the pain; the legal services director or firm owner pays per matter or per seat. Non-attorney accredited representatives are the users.",
+        "next_experiment": "Collect 20 redacted or publicly available rejected/NOID family-based packets. Encode 10 deterministic checks: A-number consistency, signature and date presence, I-864 income-threshold arithmetic, fee calculation, photo specs, and form-version mismatch. Run the checks and compare against a manual checklist. If catch rate is below 70% or false-positive rate exceeds 20%, invalidate.",
+        "architectural_requirements": "Prototype can use lib/data.ts arrays; production needs tables Matter(id, type, status, assignedRepId), Applicant(matterId, alienNumber, biographicJson), FormTemplate(formId, editionDate, fieldsJson), FormInstance(matterId, formTemplateId, valuesJson, status), DocumentAsset(matterId, kind, storageRef, metadataJson), ValidationRule(ruleId, formId, version, logicJson, citation), and ValidationIssue(matterId, ruleId, severity, fieldPath, message). Add route handler POST /api/matters/[id]/validate. Core validation should be rules-as-code, not LLM-generated, so results are testable and auditable. Auth required; file storage required for packet assets; queue required for virus scanning and OCR later. No new npm dependencies for the prototype; JSON rules run in-process. Migration path: add a Matter adapter in lib/data.ts and keep components reading via exported functions, not arrays.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-61",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-61",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    }
+  ]
+}
