@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
+          "url": "https://twitter.com/jdlichtman/status/2127576567090188736",
+          "points": 4,
+          "comments": 0,
+          "date": "2026-12-01T05:13:04Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Rule-Version & Deadline Ledger for Benefit/Claim Appeals",
+        "hypothesis": "If CasePilot derives each case's statutory filing deadline from versioned jurisdictional rule sets and surfaces cases inside a 7-day window, then at least half of pilot users will open the app weekly instead of ad hoc; falsified if users keep working case-by-case and ignore the clock view.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-gated domains — deadline arithmetic is exactly the knowledge a non-credentialed worker lacks and cannot safely guess.",
+          "HN 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04) — the recurring pain named is rule churn, i.e. the rules themselves are the maintenance burden, not the letter-writing.",
+          "HN/FT 'US cyber insurance claims hit record after surge in AI-powered attacks' (2026-12-19) — rising claim volume multiplies the number of live clocks a small shop must track manually.",
+          "Skeptical counter-signal: the 'HN: AI copilot for caseworkers' query returned zero results today, so demand evidence is thesis-level (YC RFS) rather than observed user complaints."
+        ],
+        "customer": "Uncredentialed appeals specialists and case managers at small advocacy shops, plus hospital revenue-cycle appeal teams. The shop owner or revenue-cycle manager pays per seat; the worker feels the pain of missed windows.",
+        "next_experiment": "Blind 'clock audit': take 20 already-closed cases from 2 shops, have staff compute appeal deadlines by hand, then compare to the correct rule-derived dates. If manual error rate is under ~10% and nobody misses windows, the deadline engine is not the wedge.",
+        "architectural_requirements": "New entities exported from src/lib/data.ts: RULE_SETS (jurisdiction, ruleId, citation, effectiveFrom/effectiveTo, offsetDays/offsetMonths, businessDayCalendarId) and Case.events[] (filed, denialReceived, RFEIssued...). Deadlines are derived, never stored as truth — pure function module src/lib/deadlines.ts consumed by server components, mirroring the copilot.ts boundary so it can later be swapped for an API route. Templates gain ruleSetVersionId so a draft knows which rule vintage produced it. Migration path: static arrays become rule_sets and case_events tables with INSERT-only versioning (never UPDATE a rule row); holiday calendars are seed data, not code. Out of scope for codegen: email/SMS reminders need a cron/queue — generate only the in-app clock UI plus e2e/feature-deadline-ledger.spec.ts. No auto-filing, ever.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-62",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-62",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Citation-Ledger Drafts ('no unsupported sentence ships')",
+        "hypothesis": "If every draft sentence must carry a source citation and uncited sentences are visibly gated out of 'ready' status, reviewers' per-draft edit time drops at least 30% versus uncited drafts; falsified if review time is flat or reviewers strip citations to move faster.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman): models got better at code/math and worse at writing, and 'really do sound more robotic than the models from 2024 and 2025' — draft prose quality is a named, current complaint, and drafts are the entire deliverable here.",
+          "HN Show 'Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 pts, 2025-12-29) — evidence that retrieval-grounded output is being productized in an adjacent clinical-adjacent niche, and that note-level grounding is tractable.",
+          "Architecture already enforces human-in-the-loop (invariant #1: drafts are proposals, nothing auto-submitted) — citations make that invariant checkable rather than aspirational.",
+          "Skeptical counter-signal: no source today shows reviewers actually demanding citations; they may prefer fluent text and accept hallucination risk, which is the falsification path."
+        ],
+        "customer": "Appeals writers and claim reviewers in medical billing and benefits shops; the agency lead or compliance-minded revenue-cycle director pays because unsupported assertions in a submitted appeal are a liability and a denial risk.",
+        "next_experiment": "Wizard-of-oz on 10 real denied claims: produce two drafts per claim (cited vs uncited), have 3 reviewers edit both blind with a timer. If edit time and edit-distance are within noise, kill the citation gate before building retrieval.",
+        "architectural_requirements": "Breaking contract change: lib/copilot.ts returns a structured Draft { blocks: [{ text, citations: [{ sourceId, quoteSpan }] }] } instead of a string; CopilotPanel renders per-block citation chips and a computed 'unsupported' count. New exported store in src/lib/data.ts: SOURCES (id, docType, issuer, effectiveDate, text) plus CITATIONS as references, not copies — persistence stays behind the data.ts boundary. Real grounding needs chunking + embeddings (pgvector) and an ingest route handler at src/app/api/sources/ingest/**, both flagged as future work; MVP ships with a hand-seeded 20-document corpus so the UI and e2e/feature-citation-ledger.spec.ts are verifiable green now. Recording reviewer edit-distance requires identity — stub via a fake session helper in src/lib/session.ts and flag 'auth required'.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-63",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-63",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Template Win-Rate Telemetry (outcome ledger as the moat)",
+        "hypothesis": "Per-template, per-denial-code outcome logging will reveal at least a 20 percentage-point approval-rate spread between the best and worst templates within 200 logged cases; if the spread is under 5pp, template language is not the value and CasePilot's edge is speed, not win rate.",
+        "evidence": [
+          "HN/CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) — AI-generated billing volume is producing dispute volume, and payers are actively scrutinizing submissions; which appeal language survives that scrutiny is currently unknowable to a small shop.",
+          "HN/FT cyber claims record (2026-12-19) — claim and denial throughput is rising, so outcome data accumulates fast enough to be useful within months.",
+          "HN Launch 'Coverage Cat (YC S22) – Umbrella insurance via your personal agent' (54 pts) — agent-mediated insurance workflows are commercially acceptable to consumers, supporting the intermediary positioning.",
+          "Skeptical counter-signal: all of these signals are about insurers and vendors, none are from appeals writers themselves; self-reported outcomes will be biased toward wins, which inflates any measured spread."
+        ],
+        "customer": "Appeals-shop owners and revenue-cycle managers who buy on demonstrable win rate rather than per-draft convenience; they pay per seat or per logged case.",
+        "next_experiment": "Ask 2 shops for 50 historical cases each and compute approval rate by template and denial code in a spreadsheet. If they cannot produce outcome data at all, the data-moat thesis dies before any schema work.",
+        "architectural_requirements": "Auth required (multi-tenant org scoping and reviewer identity) — build UI behind a fake session helper in src/lib/session.ts and flag it. New persisted entities, all exported through src/lib/data.ts and migrated to Postgres behind that same module: TemplateVersion (immutable; edits mint a new version, never mutate — the current static TEMPLATES array must become append-only), Outcome { id, caseId, templateVersionId, denialCode, submittedAt, decision, decisionAt, notes }. Write path is a POST /api/outcomes route handler (or server action) with hand-rolled validation — no new npm dependencies. Aggregations computed server-side in the page component; at 200-row scale plain SQL group-bys suffice, no warehouse. Append-only audit trail is non-negotiable because win-rate numbers become commercial claims. Nothing here submits anything externally; outcomes are human-entered after the fact.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-64",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-64",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Rule-Version & Deadline Ledger for Benefit/Claim Appeals",
+        "hypothesis": "If CasePilot derives each case's statutory filing deadline from versioned jurisdictional rule sets and surfaces cases inside a 7-day window, then at least half of pilot users will open the app weekly instead of ad hoc; falsified if users keep working case-by-case and ignore the clock view.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-gated domains — deadline arithmetic is exactly the knowledge a non-credentialed worker lacks and cannot safely guess.",
+          "HN 'Spec-driven AI development for insurance claims rule changes [video]' (2026-11-04) — the recurring pain named is rule churn, i.e. the rules themselves are the maintenance burden, not the letter-writing.",
+          "HN/FT 'US cyber insurance claims hit record after surge in AI-powered attacks' (2026-12-19) — rising claim volume multiplies the number of live clocks a small shop must track manually.",
+          "Skeptical counter-signal: the 'HN: AI copilot for caseworkers' query returned zero results today, so demand evidence is thesis-level (YC RFS) rather than observed user complaints."
+        ],
+        "customer": "Uncredentialed appeals specialists and case managers at small advocacy shops, plus hospital revenue-cycle appeal teams. The shop owner or revenue-cycle manager pays per seat; the worker feels the pain of missed windows.",
+        "next_experiment": "Blind 'clock audit': take 20 already-closed cases from 2 shops, have staff compute appeal deadlines by hand, then compare to the correct rule-derived dates. If manual error rate is under ~10% and nobody misses windows, the deadline engine is not the wedge.",
+        "architectural_requirements": "New entities exported from src/lib/data.ts: RULE_SETS (jurisdiction, ruleId, citation, effectiveFrom/effectiveTo, offsetDays/offsetMonths, businessDayCalendarId) and Case.events[] (filed, denialReceived, RFEIssued...). Deadlines are derived, never stored as truth — pure function module src/lib/deadlines.ts consumed by server components, mirroring the copilot.ts boundary so it can later be swapped for an API route. Templates gain ruleSetVersionId so a draft knows which rule vintage produced it. Migration path: static arrays become rule_sets and case_events tables with INSERT-only versioning (never UPDATE a rule row); holiday calendars are seed data, not code. Out of scope for codegen: email/SMS reminders need a cron/queue — generate only the in-app clock UI plus e2e/feature-deadline-ledger.spec.ts. No auto-filing, ever.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-62",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-62",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Citation-Ledger Drafts ('no unsupported sentence ships')",
+        "hypothesis": "If every draft sentence must carry a source citation and uncited sentences are visibly gated out of 'ready' status, reviewers' per-draft edit time drops at least 30% versus uncited drafts; falsified if review time is flat or reviewers strip citations to move faster.",
+        "evidence": [
+          "YC RFS 'LLMs That Write Well' (Jared Friedman): models got better at code/math and worse at writing, and 'really do sound more robotic than the models from 2024 and 2025' — draft prose quality is a named, current complaint, and drafts are the entire deliverable here.",
+          "HN Show 'Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 pts, 2025-12-29) — evidence that retrieval-grounded output is being productized in an adjacent clinical-adjacent niche, and that note-level grounding is tractable.",
+          "Architecture already enforces human-in-the-loop (invariant #1: drafts are proposals, nothing auto-submitted) — citations make that invariant checkable rather than aspirational.",
+          "Skeptical counter-signal: no source today shows reviewers actually demanding citations; they may prefer fluent text and accept hallucination risk, which is the falsification path."
+        ],
+        "customer": "Appeals writers and claim reviewers in medical billing and benefits shops; the agency lead or compliance-minded revenue-cycle director pays because unsupported assertions in a submitted appeal are a liability and a denial risk.",
+        "next_experiment": "Wizard-of-oz on 10 real denied claims: produce two drafts per claim (cited vs uncited), have 3 reviewers edit both blind with a timer. If edit time and edit-distance are within noise, kill the citation gate before building retrieval.",
+        "architectural_requirements": "Breaking contract change: lib/copilot.ts returns a structured Draft { blocks: [{ text, citations: [{ sourceId, quoteSpan }] }] } instead of a string; CopilotPanel renders per-block citation chips and a computed 'unsupported' count. New exported store in src/lib/data.ts: SOURCES (id, docType, issuer, effectiveDate, text) plus CITATIONS as references, not copies — persistence stays behind the data.ts boundary. Real grounding needs chunking + embeddings (pgvector) and an ingest route handler at src/app/api/sources/ingest/**, both flagged as future work; MVP ships with a hand-seeded 20-document corpus so the UI and e2e/feature-citation-ledger.spec.ts are verifiable green now. Recording reviewer edit-distance requires identity — stub via a fake session helper in src/lib/session.ts and flag 'auth required'.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-63",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-63",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/data.ts",
+        "src/lib/copilot.ts",
+        "src/components/CopilotPanel.tsx"
+      ],
+      "tests": [
+        "e2e/feature-citation-ledger.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Template Win-Rate Telemetry (outcome ledger as the moat)",
+        "hypothesis": "Per-template, per-denial-code outcome logging will reveal at least a 20 percentage-point approval-rate spread between the best and worst templates within 200 logged cases; if the spread is under 5pp, template language is not the value and CasePilot's edge is speed, not win rate.",
+        "evidence": [
+          "HN/CNBC 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) — AI-generated billing volume is producing dispute volume, and payers are actively scrutinizing submissions; which appeal language survives that scrutiny is currently unknowable to a small shop.",
+          "HN/FT cyber claims record (2026-12-19) — claim and denial throughput is rising, so outcome data accumulates fast enough to be useful within months.",
+          "HN Launch 'Coverage Cat (YC S22) – Umbrella insurance via your personal agent' (54 pts) — agent-mediated insurance workflows are commercially acceptable to consumers, supporting the intermediary positioning.",
+          "Skeptical counter-signal: all of these signals are about insurers and vendors, none are from appeals writers themselves; self-reported outcomes will be biased toward wins, which inflates any measured spread."
+        ],
+        "customer": "Appeals-shop owners and revenue-cycle managers who buy on demonstrable win rate rather than per-draft convenience; they pay per seat or per logged case.",
+        "next_experiment": "Ask 2 shops for 50 historical cases each and compute approval rate by template and denial code in a spreadsheet. If they cannot produce outcome data at all, the data-moat thesis dies before any schema work.",
+        "architectural_requirements": "Auth required (multi-tenant org scoping and reviewer identity) — build UI behind a fake session helper in src/lib/session.ts and flag it. New persisted entities, all exported through src/lib/data.ts and migrated to Postgres behind that same module: TemplateVersion (immutable; edits mint a new version, never mutate — the current static TEMPLATES array must become append-only), Outcome { id, caseId, templateVersionId, denialCode, submittedAt, decision, decisionAt, notes }. Write path is a POST /api/outcomes route handler (or server action) with hand-rolled validation — no new npm dependencies. Aggregations computed server-side in the page component; at 200-row scale plain SQL group-bys suffice, no warehouse. Append-only audit trail is non-negotiable because win-rate numbers become commercial claims. Nothing here submits anything externally; outcomes are human-entered after the fact.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-64",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-64",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/session.ts"
+      ],
+      "tests": [
+        "e2e/feature-template-win-rate-telemetry.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 1,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    }
+  ]
+}
