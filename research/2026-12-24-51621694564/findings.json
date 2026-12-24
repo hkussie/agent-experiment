@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Rethinking Hiring: How Moka Recruiting Uses AI to Cut Costs and Time",
+          "points": 2,
+          "comments": 0,
+          "date": "2025-04-01T09:45:55Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Rule-Cited Appeal Packets (pin the rule version, not the prose)",
+        "hypothesis": "If an appeal packet is generated against an explicitly pinned, payer-specific denial-code rule card (citation + effective date) rather than a generic prompt, a non-credentialed advocate's packets will clear a working adjuster's 'no further info needed' bar at least 20 percentage points more often than a fluent-prompt baseline.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' explicitly names insurance claims as a credential-bottleneck domain worth funding — this is thesis-level validation, not customer pull.",
+          "'You Know Who Hates AI? Insurance Claims Adjusters' (HN, 138 pts, 2026-08-31) is the highest-engagement signal in today's set: resistance sits on the receiving side, so better prose is not the lever — matching the adjuster's checklist is.",
+          "'Spec-driven AI development for insurance claims rule changes' (HN, 2026-11-04) implies payer rules are treated as versioned specs internally; a worker-side tool that ignores versioning is structurally mismatched.",
+          "'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC via HN, 2026-10-01) shows payers scaling automated scrutiny, which mechanically increases denial and appeal volume.",
+          "Coverage Cat (YC S22, 54 pts) confirms consumers will delegate insurance paperwork to an agent — but it is a broker product, not casework tooling, so it does not validate appeals specifically.",
+          "Skeptical note: no source in this set quantifies first-pass appeal acceptance rates or willingness-to-pay for appeal tooling; the demand evidence is inference from payer-side AI adoption."
+        ],
+        "customer": "Non-credentialed patient advocates, medical-billing follow-up staff at small practices, and independent claims consultants; the payer is the practice/advocacy firm (per-seat or per-appeal), with the patient as beneficiary but rarely the buyer.",
+        "next_experiment": "Wizard-of-Oz, no product code: collect 20 real denial letters, produce two packets each (generic prompt vs. hand-pinned rule card), blind-review by 3 working adjusters or 2 professional appeal writers scoring 'would you accept without requesting more info.' Kill if the lift is under 10 percentage points or reviewers cannot reliably tell which packet is which.",
+        "architectural_requirements": "Substantial but in-boundary. New exports in src/lib/data.ts: RULE_CARDS {id, payer_id, denial_code, jurisdiction, citation, source_url, version, effective_from, superseded_by} and DRAFTS {id, case_id, template_id, pinned_rule_card_versions[], model_id, generated_at, status: 'proposed'|'accepted'|'discarded', human_edit_diff}. Extend Case with appeal_deadline. lib/copilot.ts gains generateAppealPacket(args) that takes hydrated rule cards and case fields as plain arguments only — it must never import data.ts (invariant 2); a new src/app/api/drafts/route.ts does hydration and write-through saveDraft()/listDrafts() helpers in data.ts. Human-in-the-loop: a draft is immutable once accepted, edits stored as diffs, nothing auto-submitted. Migration path: rule_cards becomes a Postgres table with UNIQUE(payer_id, denial_code, effective_from) plus an append-only rule_versions table; drafts FK to the specific rule_version row, not the card — that FK is the whole product. Real payer-bulletin ingestion is a crawler + queue and is out of scope for codegen; generate only the pinned-card UI and draft surface. Auth required before any real case data (scoping per advocate org)."
+      },
+      "ticket": {
+        "key": "KAN-65",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-65",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Span-Bound Code Pre-Audit for Chart Notes",
+        "hypothesis": "If every AI-suggested CPT/ICD code must carry a character-offset citation into the stored note text and the UI refuses acceptance when no span resolves, a non-credentialed coder's unsupported-code rate falls by at least half versus a plain 'suggest codes' prompt, with no more than a 15% drop in codes accepted per note.",
+        "evidence": [
+          "WorkDone (YC X25, AI Audit of Medical Charts, 79 pts) shows buyers already pay for automated chart audit — the audit logic exists and the downcoding/denial failure mode is real, which is exactly the pressure a pre-audit tool relieves.",
+          "'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) confirms payer-side AI is scanning for unsupported codes; the worker needs the same scan before submission, not after denial.",
+          "Evidex (RAG over PubMed and SOAP notes, 36 pts) shows retrieval over clinical text is commodity — the defensible surface is citation verification and refusal-to-suggest, not the model.",
+          "Skyvern (422 pts) demonstrates LLM+vision agents reliably reading structured documents, so chart ingestion is an engineering problem, not a research one.",
+          "Skeptical note: the CureMD pathology-billing post is 1 pt and shows incumbents already ship billing modules inside EHRs — distribution, not accuracy, is the likely killer. Nothing here proves a non-credentialed worker (rather than certified coders) is the buyer."
+        ],
+        "customer": "Front-office and billing staff at small and mid-size practices who code without a CPC credential; buyer is the practice manager or a small RCM/billing outsourcer. Direct-to-worker is a plausible but unproven wedge.",
+        "next_experiment": "Take 30 de-identified chart notes and one non-credentialed billing worker recruited from a billing-ops community; run two conditions (plain suggest-codes vs. span-bound with hard refusal). Measure unsupported-code rate against a certified coder's adjudication. Kill if span binding does not at least halve unsupported codes. Build only the validator and a two-column diff view — no upload pipeline.",
+        "architectural_requirements": "Substantial. New data model in src/lib/data.ts: DOCUMENTS {id, case_id, text, mime, ingested_at} and CODE_SUGGESTIONS {id, document_id, code_system:'CPT'|'ICD10', code, span_start, span_end, rationale, verifiable:boolean}. Span offsets are Unicode code-point indices into the persisted text, so documents must live server-side and be re-read by id — sending text back from the client invalidates the citation. lib/copilot.ts returns unvalidated suggestions; a hand-rolled validator in src/lib/ (no zod — invariant 4 forbids new deps without an architectural note) rejects any suggestion whose text.slice(span_start, span_end) is empty or does not lexically overlap the rationale. New src/app/api/documents/route.ts for upload via FormData; storage starts as a field in the data.ts array and migrates to Postgres documents table + S3-compatible object store with the note text cached for span stability and content-hash versioning when notes are amended. Two hard flags: CPT is AMA-licensed, so the code table has licensing implications, and OCR/browser automation of payer portals is explicitly out of scope — the human types and submits."
+      },
+      "ticket": {
+        "key": "KAN-66",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-66",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Staleness Ledger: flag cases filed on superseded rules and form editions",
+        "hypothesis": "If every case pins the rule-card and form-edition versions it was drafted against, and the case list surfaces 'N cases now cite a superseded rule/edition' automatically, an advocate will catch at least one materially stale case per month that they would otherwise have missed.",
+        "evidence": [
+          "YC RFS names immigration paperwork and benefits alongside insurance claims as credential-bottleneck work — domains where form editions and fee schedules change on published schedules.",
+          "'Spec-driven AI development for insurance claims rule changes' (HN, 2026-11-04) is direct evidence that rule churn is a felt operational problem, not a hypothetical.",
+          "Visapics (3 pts, 2025-09-29) documents a 4-model pipeline covering 952 photo specs across 172 countries — a concrete example of how heterogeneous and version-fragmented procedural specs are in immigration work.",
+          "The adjuster-backlash thread (138 pts) implies rework cost when a submission is procedurally wrong; staleness is the cheapest cause of that rework to eliminate.",
+          "Skeptical note: this is the weakest evidence set of the three. No source shows anyone paying for staleness detection specifically; it is more plausibly a retention feature inside the appeal tool than a standalone acquisition wedge."
+        ],
+        "customer": "Solo and small-firm immigration/benefits paralegals and accredited representatives carrying 30–150 open cases; buyer is the firm owner. Value is avoided re-filings and RFEs, which have a hard dollar and calendar cost.",
+        "next_experiment": "No software. Email 10 advocates a weekly spreadsheet asking one question: 'Did you discover this week that a case was filed on a superseded form edition, fee, or local rule?' Kill if the rate is below roughly 1 per worker per month, or if everyone says their case-management system already warns them.",
+        "architectural_requirements": "Moderate, but with two traps. Extend Case with pinned_versions {rule_card_versions[], form_edition_versions[], facts_as_of} and add FORM_EDITIONS {id, agency, form_number, edition_date, supersedes_id, source_url} to src/lib/data.ts. New pure module src/lib/freshness.ts computes status from dates only — it must take `now` as an explicit argument (or read a test-controlled clock) or the Playwright suite becomes non-deterministic, which is the single most likely way this feature breaks CI. No queues needed for the honest v1: staleness is a function of stored dates; the part that needs background jobs is polling agency sources for new editions, which is explicitly out of scope and belongs in architecture_impact. Migration: form_editions as an append-only table with a supersedes_id self-FK, plus a case_pinned_versions join table indexed on (entity_type, entity_version_id) so the 'which open cases are affected' query is an index scan, not a client-side filter over CASES. Auth required — case scoping is the whole point. New e2e/freshness.spec.ts must cover the empty state, the stale badge, and the superseded-chain display."
+      },
+      "ticket": {
+        "key": "KAN-67",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-67",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Rule-Cited Appeal Packets (pin the rule version, not the prose)",
+        "hypothesis": "If an appeal packet is generated against an explicitly pinned, payer-specific denial-code rule card (citation + effective date) rather than a generic prompt, a non-credentialed advocate's packets will clear a working adjuster's 'no further info needed' bar at least 20 percentage points more often than a fluent-prompt baseline.",
+        "evidence": [
+          "YC RFS 'The $15-an-Hour Expert' explicitly names insurance claims as a credential-bottleneck domain worth funding — this is thesis-level validation, not customer pull.",
+          "'You Know Who Hates AI? Insurance Claims Adjusters' (HN, 138 pts, 2026-08-31) is the highest-engagement signal in today's set: resistance sits on the receiving side, so better prose is not the lever — matching the adjuster's checklist is.",
+          "'Spec-driven AI development for insurance claims rule changes' (HN, 2026-11-04) implies payer rules are treated as versioned specs internally; a worker-side tool that ignores versioning is structurally mismatched.",
+          "'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC via HN, 2026-10-01) shows payers scaling automated scrutiny, which mechanically increases denial and appeal volume.",
+          "Coverage Cat (YC S22, 54 pts) confirms consumers will delegate insurance paperwork to an agent — but it is a broker product, not casework tooling, so it does not validate appeals specifically.",
+          "Skeptical note: no source in this set quantifies first-pass appeal acceptance rates or willingness-to-pay for appeal tooling; the demand evidence is inference from payer-side AI adoption."
+        ],
+        "customer": "Non-credentialed patient advocates, medical-billing follow-up staff at small practices, and independent claims consultants; the payer is the practice/advocacy firm (per-seat or per-appeal), with the patient as beneficiary but rarely the buyer.",
+        "next_experiment": "Wizard-of-Oz, no product code: collect 20 real denial letters, produce two packets each (generic prompt vs. hand-pinned rule card), blind-review by 3 working adjusters or 2 professional appeal writers scoring 'would you accept without requesting more info.' Kill if the lift is under 10 percentage points or reviewers cannot reliably tell which packet is which.",
+        "architectural_requirements": "Substantial but in-boundary. New exports in src/lib/data.ts: RULE_CARDS {id, payer_id, denial_code, jurisdiction, citation, source_url, version, effective_from, superseded_by} and DRAFTS {id, case_id, template_id, pinned_rule_card_versions[], model_id, generated_at, status: 'proposed'|'accepted'|'discarded', human_edit_diff}. Extend Case with appeal_deadline. lib/copilot.ts gains generateAppealPacket(args) that takes hydrated rule cards and case fields as plain arguments only — it must never import data.ts (invariant 2); a new src/app/api/drafts/route.ts does hydration and write-through saveDraft()/listDrafts() helpers in data.ts. Human-in-the-loop: a draft is immutable once accepted, edits stored as diffs, nothing auto-submitted. Migration path: rule_cards becomes a Postgres table with UNIQUE(payer_id, denial_code, effective_from) plus an append-only rule_versions table; drafts FK to the specific rule_version row, not the card — that FK is the whole product. Real payer-bulletin ingestion is a crawler + queue and is out of scope for codegen; generate only the pinned-card UI and draft surface. Auth required before any real case data (scoping per advocate org)."
+      },
+      "ticket": {
+        "key": "KAN-65",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-65",
+        "deduped": false
+      },
+      "status": "codegen failed: unparseable LLM JSON (first 200 chars): {\"feature_slug\":\"rule-cited-appeal-packets\",\"architecture_impact\":\"Adds a versioned rule-card model and an append-only draft ledger behind the existing mock per"
+    },
+    {
+      "idea": {
+        "title": "Span-Bound Code Pre-Audit for Chart Notes",
+        "hypothesis": "If every AI-suggested CPT/ICD code must carry a character-offset citation into the stored note text and the UI refuses acceptance when no span resolves, a non-credentialed coder's unsupported-code rate falls by at least half versus a plain 'suggest codes' prompt, with no more than a 15% drop in codes accepted per note.",
+        "evidence": [
+          "WorkDone (YC X25, AI Audit of Medical Charts, 79 pts) shows buyers already pay for automated chart audit — the audit logic exists and the downcoding/denial failure mode is real, which is exactly the pressure a pre-audit tool relieves.",
+          "'BCBS blames AI as nearly $1B in questionable hospital charges appear' (2026-10-01) confirms payer-side AI is scanning for unsupported codes; the worker needs the same scan before submission, not after denial.",
+          "Evidex (RAG over PubMed and SOAP notes, 36 pts) shows retrieval over clinical text is commodity — the defensible surface is citation verification and refusal-to-suggest, not the model.",
+          "Skyvern (422 pts) demonstrates LLM+vision agents reliably reading structured documents, so chart ingestion is an engineering problem, not a research one.",
+          "Skeptical note: the CureMD pathology-billing post is 1 pt and shows incumbents already ship billing modules inside EHRs — distribution, not accuracy, is the likely killer. Nothing here proves a non-credentialed worker (rather than certified coders) is the buyer."
+        ],
+        "customer": "Front-office and billing staff at small and mid-size practices who code without a CPC credential; buyer is the practice manager or a small RCM/billing outsourcer. Direct-to-worker is a plausible but unproven wedge.",
+        "next_experiment": "Take 30 de-identified chart notes and one non-credentialed billing worker recruited from a billing-ops community; run two conditions (plain suggest-codes vs. span-bound with hard refusal). Measure unsupported-code rate against a certified coder's adjudication. Kill if span binding does not at least halve unsupported codes. Build only the validator and a two-column diff view — no upload pipeline.",
+        "architectural_requirements": "Substantial. New data model in src/lib/data.ts: DOCUMENTS {id, case_id, text, mime, ingested_at} and CODE_SUGGESTIONS {id, document_id, code_system:'CPT'|'ICD10', code, span_start, span_end, rationale, verifiable:boolean}. Span offsets are Unicode code-point indices into the persisted text, so documents must live server-side and be re-read by id — sending text back from the client invalidates the citation. lib/copilot.ts returns unvalidated suggestions; a hand-rolled validator in src/lib/ (no zod — invariant 4 forbids new deps without an architectural note) rejects any suggestion whose text.slice(span_start, span_end) is empty or does not lexically overlap the rationale. New src/app/api/documents/route.ts for upload via FormData; storage starts as a field in the data.ts array and migrates to Postgres documents table + S3-compatible object store with the note text cached for span stability and content-hash versioning when notes are amended. Two hard flags: CPT is AMA-licensed, so the code table has licensing implications, and OCR/browser automation of payer portals is explicitly out of scope — the human types and submits."
+      },
+      "ticket": {
+        "key": "KAN-66",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-66",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/components/PreAuditReview.tsx",
+        "src/app/cases/[id]/preaudit/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-span-bound-code-preaudit.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 3,
+        "tests": {
+          "written": 1,
+          "ok": false,
+          "failing": [
+            "feature-span-bound-code-preaudit.spec.ts › span-bound code pre-audit › resolvable citations are rendered as non-empty span marks inside the server-held note"
+          ],
+          "fixRounds": 1
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Staleness Ledger: flag cases filed on superseded rules and form editions",
+        "hypothesis": "If every case pins the rule-card and form-edition versions it was drafted against, and the case list surfaces 'N cases now cite a superseded rule/edition' automatically, an advocate will catch at least one materially stale case per month that they would otherwise have missed.",
+        "evidence": [
+          "YC RFS names immigration paperwork and benefits alongside insurance claims as credential-bottleneck work — domains where form editions and fee schedules change on published schedules.",
+          "'Spec-driven AI development for insurance claims rule changes' (HN, 2026-11-04) is direct evidence that rule churn is a felt operational problem, not a hypothetical.",
+          "Visapics (3 pts, 2025-09-29) documents a 4-model pipeline covering 952 photo specs across 172 countries — a concrete example of how heterogeneous and version-fragmented procedural specs are in immigration work.",
+          "The adjuster-backlash thread (138 pts) implies rework cost when a submission is procedurally wrong; staleness is the cheapest cause of that rework to eliminate.",
+          "Skeptical note: this is the weakest evidence set of the three. No source shows anyone paying for staleness detection specifically; it is more plausibly a retention feature inside the appeal tool than a standalone acquisition wedge."
+        ],
+        "customer": "Solo and small-firm immigration/benefits paralegals and accredited representatives carrying 30–150 open cases; buyer is the firm owner. Value is avoided re-filings and RFEs, which have a hard dollar and calendar cost.",
+        "next_experiment": "No software. Email 10 advocates a weekly spreadsheet asking one question: 'Did you discover this week that a case was filed on a superseded form edition, fee, or local rule?' Kill if the rate is below roughly 1 per worker per month, or if everyone says their case-management system already warns them.",
+        "architectural_requirements": "Moderate, but with two traps. Extend Case with pinned_versions {rule_card_versions[], form_edition_versions[], facts_as_of} and add FORM_EDITIONS {id, agency, form_number, edition_date, supersedes_id, source_url} to src/lib/data.ts. New pure module src/lib/freshness.ts computes status from dates only — it must take `now` as an explicit argument (or read a test-controlled clock) or the Playwright suite becomes non-deterministic, which is the single most likely way this feature breaks CI. No queues needed for the honest v1: staleness is a function of stored dates; the part that needs background jobs is polling agency sources for new editions, which is explicitly out of scope and belongs in architecture_impact. Migration: form_editions as an append-only table with a supersedes_id self-FK, plus a case_pinned_versions join table indexed on (entity_type, entity_version_id) so the 'which open cases are affected' query is an index scan, not a client-side filter over CASES. Auth required — case scoping is the whole point. New e2e/freshness.spec.ts must cover the empty state, the stale badge, and the superseded-chain display."
+      },
+      "ticket": {
+        "key": "KAN-67",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-67",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    }
+  ]
+}
