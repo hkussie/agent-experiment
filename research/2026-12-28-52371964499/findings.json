@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "Zirco.ai – AI employee for dental front desk operations",
+          "points": 1,
+          "comments": 3,
+          "date": "2026-03-15T07:30:26Z"
+        },
+        {
+          "title": "The State of NH Is Now 'Powered by Gemini' API",
+          "points": 5,
+          "comments": 0,
+          "date": "2025-11-05T07:27:26Z"
+        },
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Rethinking Hiring: How Moka Recruiting Uses AI to Cut Costs and Time",
+          "points": 2,
+          "comments": 0,
+          "date": "2025-04-01T09:45:55Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
+          "url": "https://twitter.com/jdlichtman/status/2127576567090188736",
+          "points": 4,
+          "comments": 0,
+          "date": "2026-12-01T05:13:04Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+          "url": "https://speko.ai/",
+          "points": 118,
+          "comments": 69,
+          "date": "2026-08-17T15:36:18Z"
+        },
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts",
+          "points": 79,
+          "comments": 60,
+          "date": "2025-05-22T15:23:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "RulePack — date-of-service pinned policy versions for claims and benefits cases",
+        "hypothesis": "If CasePilot shows a caseworker that a draft was generated against a payer/agency rule version superseded before the case's date of service, at least 30% of flagged drafts will be materially edited before submission.",
+        "evidence": [
+          "YC Winter 2027 RFS '$15-an-Hour Expert' (Brad Flora) explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-bottleneck domains — all four are rule-version-churn domains, not knowledge-scarcity domains.",
+          "HN 'Spec-driven AI development for insurance claims rule changes' [video] (2026-11-04): practitioners are framing claims rule change as a spec/versioning problem rather than a model problem — directly supports versioning as the product, not the LLM.",
+          "HN 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01): payer-side automated edit logic is now moving nine figures, which makes 'which rule version applied on this date of service' an auditable, disputable fact rather than a nicety.",
+          "visapics.org (Show HN, 2025-09-29) maintains 952 photo specs across 172 countries — proof that jurisdiction-specific rule matrices are large, versioned, and silently invalidating; payer policy matrices (LCDs, NCCI edits, modifier rules) have the same shape and higher dollar value.",
+          "Skeptical counter-signal: the rule-change video has 1 point and there is no visible vendor traction in these sources. The pain is documented; willingness-to-pay by the non-credentialed worker (vs. the payer or EHR vendor) is not."
+        ],
+        "customer": "The non-credentialed claims/billing specialist or benefits caseworker at a small provider group, billing service, or benefits broker feels the pain (denials from stale rules). The buyer is the practice manager or billing service owner, who already pays per-claim or per-hour for rework.",
+        "next_experiment": "No code. Hand-build two rule packs for one payer (one Medicare LCD + its NCCI edit set, one state Medicaid bulletin), pin 15 synthetic cases to versions, and run 5 working billers through a paper triage. Measure flag→edit rate and whether they ask for the source citation. Invalidated if <30% change their action or if nobody asks where the rule came from.",
+        "architectural_requirements": "Needs persistence beyond mock data and a versioned data model, not just an LLM call. New entities in src/lib/types.ts and new exports alongside CASES/TEMPLATES in src/lib/data.ts: RuleSet { id, payer, jurisdiction, effectiveFrom, effectiveTo, sourceUrl, versionHash }; RuleClause { id, ruleSetId, code, plainLanguage, machineCheck }; CaseRuleBinding { caseId, ruleSetId, matchedAt, matchedBy }. The diff/impact logic must be a pure module (src/lib/rules.ts) with no imports from lib/data.ts, so the copilot keeps its existing boundary — CopilotPanel receives rule context as props/args, never imports data. Draft generation in lib/copilot.ts gains an optional ruleSetId and must emit the citation; nothing auto-applies a rule to a case (invariant 1: version changes surface as review prompts). Migration path: these three arrays become tables with CaseRuleBinding as the join table and a unique index on (ruleSetId, code). Ingesting payer bulletins on a schedule requires a crawler + job queue — OUT OF SCOPE for codegen; file it and ship only the manual rule-pack authoring surface plus the diff view. Real ingestion also needs auth (who may publish a rule pack) — build behind a fake session helper in lib/session.ts and flag 'auth required'. Ship with data-testid on every version chip and diff toggle, plus e2e/rules-versioning.spec.ts."
+      },
+      "ticket": {
+        "key": "KAN-71",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-71",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Run Sheet — a human-executed, edition-aware field plan for government portals instead of a bot",
+        "hypothesis": "If we compile a per-case run sheet that names the exact form edition and the exact value for each portal field, preparers will complete immigration/benefits filings with fewer rejections per case than their current ad-hoc process, and will pay per case for it.",
+        "evidence": [
+          "HN 'Show HN: Skyvern – Browser automation using LLMs and computer vision' (422 points, 2024-03-14) is by far the strongest engagement signal in this set: agents driving web forms is the demand. That is also the reason to go the other way — USCIS and state Medicaid portals are hostile to automation and legally risky for a non-attorney worker.",
+          "visapics.org (2025-09-29) needed a 4-model pipeline just to cope with 952 photo specs across 172 countries — evidence that the failure mode in immigration paperwork is spec/edition mismatch, not missing intelligence.",
+          "YC RFS '$15-an-Hour Expert' names immigration paperwork as a core credential-bottleneck domain; the RFS framing is 'back an ordinary worker with AI,' which a run sheet does without taking the worker out of the loop.",
+          "Skeptical counter-signal: the immigration-paperwork HN slice is nearly empty (one 3-point Show HN, two unrelated Ask HNs). Coverage Cat (YC S22, 54 points, 2026-09-22) shows insurance-side agent demand, not immigration-side. This signal is thin and mostly inferred from the RFS, not observed.",
+          "Adjacent weak signal: 'Zirco.ai – AI employee for dental front desk operations' (1 point) — front-desk/paperwork staff are the target user, but 1 point is not validation of anything."
+        ],
+        "customer": "Non-attorney immigration document preparers, accredited representatives at DOJ-recognized nonprofits, and small benefits enrollment shops. They feel the pain as rejected/NOID/RFE packets and re-worked appointments; the org pays, often out of grant or per-case fees.",
+        "next_experiment": "Recruit 3 preparers, take 2 real (redacted) rejected or RFE'd packets, and hand-produce run sheets for two forms (one USCIS, one state benefits). Time the refiling versus their last attempt and ask them to point at the exact line where they would have caught the rejection cause. Invalidated if the run sheet does not surface at least one catch per case or if nobody will pay per case.",
+        "architectural_requirements": "Persistence required, and deliberately no browser automation. New model in src/lib/types.ts + src/lib/data.ts exports: FormSpec { id, agency, formNumber, editionDate, supersededBy, fields: FormField[] }; FormField { id, label, valueType, required, constraints, sourceCaseField? }; RunSheet { id, caseId, formSpecId, generatedAt, steps: RunStep[], status }; SubmissionAttempt { caseId, formSpecId, performedBy, performedAt, outcome, rejectionCause } — the last entity is what makes edition-aware value measurable. Validation and field mapping must be a pure module (src/lib/formspec.ts) so it is unit-testable and so lib/copilot.ts never touches lib/data.ts. Editing a FormSpec is a write, so it needs a route handler under src/app/api/formspec/** (or a server action), not client-side mutation. Migration path: RunSheet/SubmissionAttempt become tables keyed on caseId with a FK to FormSpec.editionDate, so historical run sheets stay pinned to the edition that was live. Document storage (uploaded PDFs/photos) is NOT in scope for a mock-data build — real artifacts need object storage plus virus scanning; flag it. Publishing a FormSpec requires auth → fake session helper in lib/session.ts + 'auth required' flag. Nothing ever submits to a portal (invariant 1: the run sheet is a proposal a human executes). e2e/runsheet.spec.ts covers edition-change warning, step checkoff, and the 'superseded edition' banner."
+      },
+      "ticket": {
+        "key": "KAN-72",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-72",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Defense Memo — documentation-grounded coding proposals for billing staff who cannot credential",
+        "hypothesis": "If the copilot returns both a code suggestion and a line-cited defense memo (with an explicit downcode when the note does not support the level), non-credentialed billers will accept-or-edit more than 60% of suggestions and catch at least one unsupported charge per 10 notes.",
+        "evidence": [
+          "HN 'Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts' (79 points, 2025-05-22) validates chart-audit demand but is positioned as an auditor; the worker-side surface — defending your own code before it goes out — is unserved in these sources.",
+          "HN 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) shows payers already auto-flag; the non-credentialed biller's real job is now producing a documentation defense, which is a drafting problem, not a coding-knowledge problem.",
+          "HN 'Show HN: AI-powered pathology billing system for EHR platforms' (CureMD, 1 point) confirms billing is being rebuilt inside EHRs — a 1-point signal, so treat incumbent absorption as a live threat rather than dismiss it.",
+          "HN 'Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 points, 2025-12-29) proves line-level citation over clinical notes is technically routine now; applying it to the charge instead of the diagnosis is the novel step.",
+          "YC RFS names medical billing explicitly as a '$15-an-Hour Expert' domain, which is the thesis this proposal directly instantiates.",
+          "Skeptical counter-signal: none of these sources shows a biller asking for a defense memo. The demand is inferred from payer-side audit pressure, not observed at the worker."
+        ],
+        "customer": "Certified-free billing staff and RCM associates at 1-10 provider groups and small billing services. They feel the pain as denials and clawbacks and are measured on clean-claim rate; the practice owner pays, and already pays clearinghouse + RCM fees.",
+        "next_experiment": "Synthetic notes only. Take 10 synthetic SOAP notes (mixed E/M levels), hand-run them through an LLM to produce code + cited defense memo + downcode flag, have 3 working coders rate each. Measure whether the memo changes their code and whether the downcode flags are correct. Invalidated if coders ignore the memo or if >30% of flags are wrong.",
+        "architectural_requirements": "This is the idea that actually forces the copilot stub to become real, so be explicit. (1) API boundary: add src/app/api/copilot/draft/route.ts (or a server action) that calls the Ollama cloud OpenAI-compatible endpoint with the key from env; lib/copilot.ts keeps its async signature and now becomes a thin client — CopilotPanel still never imports lib/data.ts, it receives case context as props. (2) Persistence: DraftArtifact { id, caseId, model, promptHash, outputJson, createdAt, acceptedAt, editedDiff, reviewerId } in the lib/data.ts exports, because editedDiff is the only way to measure the 60% hypothesis and later becomes eval data. Migration path: table keyed on caseId with promptHash indexed; do NOT store raw PHI in artifacts — store promptHash and a redacted excerpt. (3) Auth required: artifacts and any real note text are PHI, so the whole surface must sit behind a fake session helper in lib/session.ts now and real auth before any non-synthetic data; flag 'auth required' plus BAA/audit-log work in architecture_impact. (4) Queue: batch audit across a caseload needs background jobs — file it, ship only the single-case surface. (5) No new npm deps; call the LLM with fetch. e2e/copilot-defense-memo.spec.ts asserts the memo renders citations, the downcode badge appears, and nothing is auto-submitted."
+      },
+      "ticket": {
+        "key": "KAN-73",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-73",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "RulePack — date-of-service pinned policy versions for claims and benefits cases",
+        "hypothesis": "If CasePilot shows a caseworker that a draft was generated against a payer/agency rule version superseded before the case's date of service, at least 30% of flagged drafts will be materially edited before submission.",
+        "evidence": [
+          "YC Winter 2027 RFS '$15-an-Hour Expert' (Brad Flora) explicitly names benefits, insurance claims, medical billing, and immigration paperwork as credential-bottleneck domains — all four are rule-version-churn domains, not knowledge-scarcity domains.",
+          "HN 'Spec-driven AI development for insurance claims rule changes' [video] (2026-11-04): practitioners are framing claims rule change as a spec/versioning problem rather than a model problem — directly supports versioning as the product, not the LLM.",
+          "HN 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01): payer-side automated edit logic is now moving nine figures, which makes 'which rule version applied on this date of service' an auditable, disputable fact rather than a nicety.",
+          "visapics.org (Show HN, 2025-09-29) maintains 952 photo specs across 172 countries — proof that jurisdiction-specific rule matrices are large, versioned, and silently invalidating; payer policy matrices (LCDs, NCCI edits, modifier rules) have the same shape and higher dollar value.",
+          "Skeptical counter-signal: the rule-change video has 1 point and there is no visible vendor traction in these sources. The pain is documented; willingness-to-pay by the non-credentialed worker (vs. the payer or EHR vendor) is not."
+        ],
+        "customer": "The non-credentialed claims/billing specialist or benefits caseworker at a small provider group, billing service, or benefits broker feels the pain (denials from stale rules). The buyer is the practice manager or billing service owner, who already pays per-claim or per-hour for rework.",
+        "next_experiment": "No code. Hand-build two rule packs for one payer (one Medicare LCD + its NCCI edit set, one state Medicaid bulletin), pin 15 synthetic cases to versions, and run 5 working billers through a paper triage. Measure flag→edit rate and whether they ask for the source citation. Invalidated if <30% change their action or if nobody asks where the rule came from.",
+        "architectural_requirements": "Needs persistence beyond mock data and a versioned data model, not just an LLM call. New entities in src/lib/types.ts and new exports alongside CASES/TEMPLATES in src/lib/data.ts: RuleSet { id, payer, jurisdiction, effectiveFrom, effectiveTo, sourceUrl, versionHash }; RuleClause { id, ruleSetId, code, plainLanguage, machineCheck }; CaseRuleBinding { caseId, ruleSetId, matchedAt, matchedBy }. The diff/impact logic must be a pure module (src/lib/rules.ts) with no imports from lib/data.ts, so the copilot keeps its existing boundary — CopilotPanel receives rule context as props/args, never imports data. Draft generation in lib/copilot.ts gains an optional ruleSetId and must emit the citation; nothing auto-applies a rule to a case (invariant 1: version changes surface as review prompts). Migration path: these three arrays become tables with CaseRuleBinding as the join table and a unique index on (ruleSetId, code). Ingesting payer bulletins on a schedule requires a crawler + job queue — OUT OF SCOPE for codegen; file it and ship only the manual rule-pack authoring surface plus the diff view. Real ingestion also needs auth (who may publish a rule pack) — build behind a fake session helper in lib/session.ts and flag 'auth required'. Ship with data-testid on every version chip and diff toggle, plus e2e/rules-versioning.spec.ts."
+      },
+      "ticket": {
+        "key": "KAN-71",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-71",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Run Sheet — a human-executed, edition-aware field plan for government portals instead of a bot",
+        "hypothesis": "If we compile a per-case run sheet that names the exact form edition and the exact value for each portal field, preparers will complete immigration/benefits filings with fewer rejections per case than their current ad-hoc process, and will pay per case for it.",
+        "evidence": [
+          "HN 'Show HN: Skyvern – Browser automation using LLMs and computer vision' (422 points, 2024-03-14) is by far the strongest engagement signal in this set: agents driving web forms is the demand. That is also the reason to go the other way — USCIS and state Medicaid portals are hostile to automation and legally risky for a non-attorney worker.",
+          "visapics.org (2025-09-29) needed a 4-model pipeline just to cope with 952 photo specs across 172 countries — evidence that the failure mode in immigration paperwork is spec/edition mismatch, not missing intelligence.",
+          "YC RFS '$15-an-Hour Expert' names immigration paperwork as a core credential-bottleneck domain; the RFS framing is 'back an ordinary worker with AI,' which a run sheet does without taking the worker out of the loop.",
+          "Skeptical counter-signal: the immigration-paperwork HN slice is nearly empty (one 3-point Show HN, two unrelated Ask HNs). Coverage Cat (YC S22, 54 points, 2026-09-22) shows insurance-side agent demand, not immigration-side. This signal is thin and mostly inferred from the RFS, not observed.",
+          "Adjacent weak signal: 'Zirco.ai – AI employee for dental front desk operations' (1 point) — front-desk/paperwork staff are the target user, but 1 point is not validation of anything."
+        ],
+        "customer": "Non-attorney immigration document preparers, accredited representatives at DOJ-recognized nonprofits, and small benefits enrollment shops. They feel the pain as rejected/NOID/RFE packets and re-worked appointments; the org pays, often out of grant or per-case fees.",
+        "next_experiment": "Recruit 3 preparers, take 2 real (redacted) rejected or RFE'd packets, and hand-produce run sheets for two forms (one USCIS, one state benefits). Time the refiling versus their last attempt and ask them to point at the exact line where they would have caught the rejection cause. Invalidated if the run sheet does not surface at least one catch per case or if nobody will pay per case.",
+        "architectural_requirements": "Persistence required, and deliberately no browser automation. New model in src/lib/types.ts + src/lib/data.ts exports: FormSpec { id, agency, formNumber, editionDate, supersededBy, fields: FormField[] }; FormField { id, label, valueType, required, constraints, sourceCaseField? }; RunSheet { id, caseId, formSpecId, generatedAt, steps: RunStep[], status }; SubmissionAttempt { caseId, formSpecId, performedBy, performedAt, outcome, rejectionCause } — the last entity is what makes edition-aware value measurable. Validation and field mapping must be a pure module (src/lib/formspec.ts) so it is unit-testable and so lib/copilot.ts never touches lib/data.ts. Editing a FormSpec is a write, so it needs a route handler under src/app/api/formspec/** (or a server action), not client-side mutation. Migration path: RunSheet/SubmissionAttempt become tables keyed on caseId with a FK to FormSpec.editionDate, so historical run sheets stay pinned to the edition that was live. Document storage (uploaded PDFs/photos) is NOT in scope for a mock-data build — real artifacts need object storage plus virus scanning; flag it. Publishing a FormSpec requires auth → fake session helper in lib/session.ts + 'auth required' flag. Nothing ever submits to a portal (invariant 1: the run sheet is a proposal a human executes). e2e/runsheet.spec.ts covers edition-change warning, step checkoff, and the 'superseded edition' banner."
+      },
+      "ticket": {
+        "key": "KAN-72",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-72",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/formspec.ts",
+        "src/app/cases/[id]/runsheet/page.tsx",
+        "src/components/RunSheetPanel.tsx"
+      ],
+      "tests": [
+        "e2e/feature-runsheet.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Defense Memo — documentation-grounded coding proposals for billing staff who cannot credential",
+        "hypothesis": "If the copilot returns both a code suggestion and a line-cited defense memo (with an explicit downcode when the note does not support the level), non-credentialed billers will accept-or-edit more than 60% of suggestions and catch at least one unsupported charge per 10 notes.",
+        "evidence": [
+          "HN 'Launch HN: WorkDone (YC X25) – AI Audit of Medical Charts' (79 points, 2025-05-22) validates chart-audit demand but is positioned as an auditor; the worker-side surface — defending your own code before it goes out — is unserved in these sources.",
+          "HN 'BCBS blames AI as nearly $1B in questionable hospital charges appear' (CNBC, 2026-10-01) shows payers already auto-flag; the non-credentialed biller's real job is now producing a documentation defense, which is a drafting problem, not a coding-knowledge problem.",
+          "HN 'Show HN: AI-powered pathology billing system for EHR platforms' (CureMD, 1 point) confirms billing is being rebuilt inside EHRs — a 1-point signal, so treat incumbent absorption as a live threat rather than dismiss it.",
+          "HN 'Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)' (36 points, 2025-12-29) proves line-level citation over clinical notes is technically routine now; applying it to the charge instead of the diagnosis is the novel step.",
+          "YC RFS names medical billing explicitly as a '$15-an-Hour Expert' domain, which is the thesis this proposal directly instantiates.",
+          "Skeptical counter-signal: none of these sources shows a biller asking for a defense memo. The demand is inferred from payer-side audit pressure, not observed at the worker."
+        ],
+        "customer": "Certified-free billing staff and RCM associates at 1-10 provider groups and small billing services. They feel the pain as denials and clawbacks and are measured on clean-claim rate; the practice owner pays, and already pays clearinghouse + RCM fees.",
+        "next_experiment": "Synthetic notes only. Take 10 synthetic SOAP notes (mixed E/M levels), hand-run them through an LLM to produce code + cited defense memo + downcode flag, have 3 working coders rate each. Measure whether the memo changes their code and whether the downcode flags are correct. Invalidated if coders ignore the memo or if >30% of flags are wrong.",
+        "architectural_requirements": "This is the idea that actually forces the copilot stub to become real, so be explicit. (1) API boundary: add src/app/api/copilot/draft/route.ts (or a server action) that calls the Ollama cloud OpenAI-compatible endpoint with the key from env; lib/copilot.ts keeps its async signature and now becomes a thin client — CopilotPanel still never imports lib/data.ts, it receives case context as props. (2) Persistence: DraftArtifact { id, caseId, model, promptHash, outputJson, createdAt, acceptedAt, editedDiff, reviewerId } in the lib/data.ts exports, because editedDiff is the only way to measure the 60% hypothesis and later becomes eval data. Migration path: table keyed on caseId with promptHash indexed; do NOT store raw PHI in artifacts — store promptHash and a redacted excerpt. (3) Auth required: artifacts and any real note text are PHI, so the whole surface must sit behind a fake session helper in lib/session.ts now and real auth before any non-synthetic data; flag 'auth required' plus BAA/audit-log work in architecture_impact. (4) Queue: batch audit across a caseload needs background jobs — file it, ship only the single-case surface. (5) No new npm deps; call the LLM with fetch. e2e/copilot-defense-memo.spec.ts asserts the memo renders citations, the downcode badge appears, and nothing is auto-submitted."
+      },
+      "ticket": {
+        "key": "KAN-73",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-73",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/defenseMemo.ts",
+        "src/app/api/copilot/draft/route.ts"
+      ],
+      "tests": [
+        "e2e/feature-defense-memo-copilot.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    }
+  ]
+}
