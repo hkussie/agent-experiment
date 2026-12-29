@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "name": "YC Requests for Startups",
+      "url": "https://www.ycombinator.com/rfs",
+      "excerpt": "Requests for Startups | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Requests for Startups RFS is our tradition of sharing ideas we&#x27;d like to see founders tackle. These represent just a fraction of what we fund — if one excites you, take it as extra validation to dive in, but you don&#x27;t need to work on these ideas to apply to YC. Winter 2027 Fall 2026 Summer 2026 Spring 2026 Fall 2025 Summer 2025 Spring 2025 Winter 2025 Summer 2024 Winter 2027 AI&#x27;s biggest bottlenecks are moving beyond the models. We&#x27;re excited about a new wave of startups building the hardware, infrastructure, financial systems, and specialized software needed to bring intelligence into the real economy, from factories and data centers to government and space. Startups in a World of Abundant Space Access By Ankit Gupta SpaceX is projecting a near future in which there will be 10,000 Starship launches per year. Already, an expendable Starship is almost as cheap as a reusable Falcon 9 and much lower cost per kilogram. As Starship scales and becomes reusable, we are going to see several orders of magnitude reduction in launch costs per kg. This means it&#x27;s now time to think about startups for a world of abundant space access. What business models maybe don&#x27;t quite work today but could work when launch costs fall 100x or more, and the orbital economy takes off? We think those companies should be started now, and if you&#x27;re a builder with an idea for one, we&#x27;d love to see you apply. The $15-an-Hour Expert By Brad Flora Most people talk about AI replacing workers. We&#x27;re excited about the opposite: AI that turns an ordinary worker into an expert. We&#x27;re seeing companies hire smart people without credentials, back them with AI, and have them do work that used to need specialists. Imagine a really good customer service rep who&#x27;s also really good at using AI suddenly able to consult on complicated mergers and acquisitions, supply chain optimization, or global trade. There are millions of jobs like this in benefits, taxes, insurance claims, medical billing, and immigration paperwork. Anywhere a credential is the bottleneck, this model works. The last industrial revolution built a middle class out of factory jobs. This one could build it out of expert jobs. We want to fund the companies that do it. Robots Made in America By Diana Hu The best robot foundation models are starting to transfer skills from one robot to another, and I think the bottleneck is moving to the hardware. The U.S. installed 38,400 industrial robots in 2025, up 12 percent, but most robots here are still imported from Japan and Europe. Even the ones assembled here can depend on Chinese magnets. China made 94 percent of the world&#x27;s sintered rare-earth magnets in 2024, and when it restricted exports in April 2025, some automakers had to cut production. In July, the FCC stopped authorizing new models of connected mobile robots unless they&#x27;re made here or get an exemption. To count, more than 65 percent of a robot&#x27;s component cost has to be domestic, rising to 75 percent in 2029. Assembling imported parts won&#x27;t get you there. We want to fund founders building robots and their supply chain here: rare-earth magnets, motors, strain-wave gears, encoders, force sensors, grippers, chips, battery packs, and the machines that make them. If you&#x27;re building this, we&#x27;d love to talk. LLMs That Write Well By Jared Friedman As LLMs have gotten better at coding and math, they&#x27;ve actually gotten worse at writing. You&#x27;re not just imagining it: the current models really do sound more robotic than the models from 2024 and 2025. T"
+    },
+    {
+      "name": "HN: AI benefits administration",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20benefits%20administration&tags=story",
+      "hits": [
+        {
+          "title": "AI image editing transforms German job applications",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-09-23T07:08:34Z"
+        },
+        {
+          "title": "Ask HN: Had enough – a need for a new beginning",
+          "points": 21,
+          "comments": 38,
+          "date": "2024-09-30T09:21:23Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: insurance claims AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=insurance%20claims%20AI&tags=story",
+      "hits": [
+        {
+          "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "points": 5,
+          "comments": 0,
+          "date": "2026-12-19T20:12:11Z"
+        },
+        {
+          "title": "Spec-driven AI development for insurance claims rule changes [video]",
+          "url": "https://www.youtube.com/watch?v=FRw3Og9tylE",
+          "points": 1,
+          "comments": 0,
+          "date": "2026-11-04T12:25:03Z"
+        },
+        {
+          "title": "BCBS blames AI as nearly $1B in questionable hospital charges appear",
+          "url": "https://www.cnbc.com/2026/10/01/health-care-costs-insurance-claims-billing-ai.html",
+          "points": 2,
+          "comments": 0,
+          "date": "2026-10-01T15:36:55Z"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "points": 54,
+          "comments": 32,
+          "date": "2026-09-22T17:26:36Z"
+        },
+        {
+          "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+          "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
+          "points": 138,
+          "comments": 138,
+          "date": "2026-08-31T11:01:19Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: medical billing automation",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=medical%20billing%20automation&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: Evidex – AI Clinical Search (RAG over PubMed/OpenAlex and SOAP Notes)",
+          "url": "https://www.getevidex.com",
+          "points": 36,
+          "comments": 41,
+          "date": "2025-12-29T17:17:01Z"
+        },
+        {
+          "title": "Show HN: We built an AI-powered pathology billing system for EHR platforms",
+          "url": "https://www.curemd.com/pathology-billing-services",
+          "points": 1,
+          "comments": 0,
+          "date": "2025-08-07T17:16:40Z"
+        },
+        {
+          "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "points": 422,
+          "comments": 139,
+          "date": "2024-03-14T16:31:34Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: immigration paperwork AI",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=immigration%20paperwork%20AI&tags=story",
+      "hits": [
+        {
+          "title": "Show HN: 4-model AI pipeline that handles 952 photo specs across 172 countries",
+          "url": "https://visapics.org/",
+          "points": 3,
+          "comments": 0,
+          "date": "2025-09-29T01:53:42Z"
+        },
+        {
+          "title": "Ask HN: Can you recommend an affordable, online CS uni program?",
+          "points": 2,
+          "comments": 3,
+          "date": "2024-06-16T16:01:26Z"
+        },
+        {
+          "title": "Ask HN: Advice on (Harvard) Grad School?",
+          "points": 3,
+          "comments": 10,
+          "date": "2020-06-18T21:02:12Z"
+        }
+      ]
+    },
+    {
+      "name": "HN: AI copilot for caseworkers",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20copilot%20for%20caseworkers&tags=story",
+      "hits": []
+    }
+  ],
+  "ideas": [
+    {
+      "idea": {
+        "title": "Rule-Pin Guard: every copilot assertion bound to a versioned policy rule, with provenance tier",
+        "hypothesis": "If each copilot draft carries pinned rule-version IDs and a provenance tag per assertion (deterministic / retrieved / inferred), non-credentialed caseworkers will catch superseded-rule errors before submission at least 3x more often than with the current unpinned free-text draft.",
+        "evidence": [
+          "HN: 'Spec-driven AI development for insurance claims rule changes [video]' — practitioners frame rule churn as a spec/versioning problem, not a prompting problem",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — disputes now turn on whether a cited policy actually supports the billed charge, i.e. on citation-to-rule-version fidelity",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) — adjusters reject output they cannot audit; pinning plus per-line provenance is the missing audit affordance",
+          "YC RFS '$15-an-Hour Expert': the credential bottleneck in insurance claims is knowing which rule governs at what effective date — exactly what a versioned registry externalizes for a non-credentialed worker",
+          "No HN thread at all for 'AI copilot for caseworkers' — treat as whitespace, not validation; demand is unproven outside the RFS thesis"
+        ],
+        "customer": "The uncredentialed claims/billing specialist feels the pain (rework after a stale-rule rejection); the payer, RCM vendor, or benefits-admin BPO pays per seat, because clawbacks and appeal labor are their P&L line.",
+        "next_experiment": "Hand-encode a 40-rule registry slice (one state Medicaid manual + one commercial payer medical policy) and replay it against 15 existing mock cases. Give 3 working caseworkers two versions of the same drafts — pinned+provenance vs. current CopilotPanel output — and have them mark each sentence supported/stale/inferred. Invalidate if the pinned condition does not produce >=3x stale-rule catches or if reviewers cannot explain provenance tags unaided.",
+        "architectural_requirements": "New persisted entities behind src/lib/data.ts (same module boundary, arrays swapped for an adapter later): RuleSource{id,payer,jurisdiction,effectiveFrom,effectiveTo}, RuleVersion{id,sourceId,version,text,supersedesId}, Assertion{id,caseId,draftId,text,provenance:'deterministic'|'retrieved'|'inference',ruleVersionId?}. lib/copilot.ts changes contract from string -> {text, assertions: Assertion[]}; CopilotPanel renders per-assertion badges (data-testid per assertion). New route handlers GET /api/cases/[id]/assertions and POST /api/rules/reindex (manual upload only). Real bulletin ingestion (PDF/HTML fetch + parse + diff) needs a scheduled job/queue — out of codegen scope; ship the manual registry upload surface. Multi-tenant rule sets require auth: fake session helper in src/lib/session.ts now, 'auth required' flagged. Copilot still must not import lib/data.ts; it receives rule versions as an argument.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-75",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-75",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Spec Matrix Compiler: one declarative (jurisdiction x form x field) table drives checklist, extraction, and deterministic validation",
+        "hypothesis": "Replacing free-text templates with a typed field-spec matrix will raise first-attempt submission acceptance for non-credentialed workers from under 30% to at least 60% on a 10-case sample, because most rejections are format/evidence errors that a validator catches without an LLM.",
+        "evidence": [
+          "HN: '4-model AI pipeline that handles 952 photo specs across 172 countries' (visapics) — the requirements space is large, tabular, and per-jurisdiction; that is a data-modeling problem, and it took four models to cover it, so deterministic rules must carry the load where they can",
+          "YC RFS names immigration paperwork, benefits, and medical billing as credential-bottleneck domains where the bottleneck is procedural knowledge, not judgment",
+          "HN medical billing: CureMD pathology billing and Evidex — domain tools win by encoding the domain, not by writing better prose",
+          "CasePilot already has a Template type in src/lib/types.ts, but it is untyped free text, so nothing can be validated against it today"
+        ],
+        "customer": "Immigration paralegals/notarios and benefits enrollment specialists without credentials; the small-firm owner pays because a rejected packet costs a full filing cycle and a client relationship.",
+        "next_experiment": "Encode 3 real forms (I-864, CMS-1500, one state SNAP recertification) as FieldSpec rows, generate packets for 10 mock cases against the existing /templates and /cases/[id] surfaces, and pay a paralegal and a billing manager for binary accept/reject per packet. Invalidate if fewer than 3 of 5 pass per reviewer without manual field fixes, or if reviewers say the checklist itself is not the failure point.",
+        "architectural_requirements": "TEMPLATES in src/lib/data.ts is retyped (export name preserved so existing pages still compile): FormSpec{id,authority,version}, FieldSpec{id,formId,key,label,format:'date'|'currency'|'enum'|'text'|'file',enumValues?,validationRegex?,requiredEvidence:EvidenceSpec[]}, CaseDocument{caseId,formId,documentId,filledFields:Record<fieldKey,{value,sourceAssertionId?}>}, ValidationResult{caseId,formId,pass,failures:FieldFailure[]}. Deterministic validator lives in src/lib/validation.ts and is invoked from the server component and from POST /api/cases/[id]/validate — never in the client. Copilot only proposes field values and must attach a source assertion; a field without a source renders as 'needs evidence', enforcing the human-in-the-loop invariant. No queue, no external integration. Persistence writes go through lib/data.ts now; migration path is the same adapter swap (Postgres tables mirroring FormSpec/FieldSpec/CaseDocument).",
+        "confidence": "high"
+      },
+      "ticket": {
+        "key": "KAN-76",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-76",
+        "deduped": false
+      }
+    },
+    {
+      "idea": {
+        "title": "Approval-Gated Filing Runner: per-field human sign-off, then a queued browser-automation submission that returns a captured receipt",
+        "hypothesis": "Workers will only let software touch a payer or agency portal if it (a) requires field-by-field approval and (b) returns a machine-readable confirmation receipt; without receipts, adoption stays near zero no matter how accurate the draft is.",
+        "evidence": [
+          "HN: 'Skyvern – Browser automation using LLMs and computer vision' (422 pts) — the execution layer is now commodity, so the defensible artifact is the approval contract plus the receipt, not the automation itself",
+          "HN: 'US cyber insurance claims hit record after surge in AI-powered attacks' — a tool holding portal credentials becomes an attack surface and the security objection will dominate procurement",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' — resentment targets unaccountable automation; a pre-execution gate is the mitigation, and it also happens to be the existing CasePilot invariant",
+          "Architectural invariant #1 (drafts are proposals, nothing is auto-submitted) is the product wedge here, not a constraint to work around"
+        ],
+        "customer": "RCM/billing BPO ops leads and solo immigration practitioners who burn hours re-keying portals that expose no API; they pay per submission or per seat, and they are the ones who eat rework when a portal silently rejects.",
+        "next_experiment": "Do not build the runner. Wizard-of-Oz: take 10 completed cases, have a human follow the copilot-generated step list into one real payer portal, and measure minutes-to-submit plus the percentage of portal fields that diverge from our spec. Run a written ToS/robots check on that one portal first and abandon if prohibited. Invalidate if field divergence exceeds 25% or median submit time does not drop by half.",
+        "architectural_requirements": "Substantial and mostly out of codegen scope. Data model: Submission{id,caseId,portalId,status:'draft'|'approved'|'running'|'confirmed'|'failed',approvals:Approval{fieldKey,userId,at}[],receiptArtifactId,attempts}, plus an append-only AuditEvent table. Requires (a) real auth plus a secrets vault with envelope encryption for portal credentials — credentials must never enter lib/data.ts or the client bundle, so flag 'auth required' and ship only a fake session helper; (b) a durable job queue and a long-lived worker outside Next.js (Vercel cron cannot hold multi-minute browser sessions) — flag as queue-required, do not generate; (c) object storage (Vercel Blob/S3) for receipts and screenshots; (d) an egress-boundary review because the automation calls a third party. Generate only the surface now: /cases/[id]/submit review screen with per-field approval checkboxes (data-testid each), POST /api/submissions creating a 'draft' row, GET /api/submissions/[id] polling a status timeline, and an e2e/feature-filing-approval.spec.ts asserting nothing leaves 'draft' without every approval recorded. No client component may invoke the automation.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-77",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-77",
+        "deduped": false
+      }
+    }
+  ],
+  "manifests": [
+    {
+      "idea": {
+        "title": "Rule-Pin Guard: every copilot assertion bound to a versioned policy rule, with provenance tier",
+        "hypothesis": "If each copilot draft carries pinned rule-version IDs and a provenance tag per assertion (deterministic / retrieved / inferred), non-credentialed caseworkers will catch superseded-rule errors before submission at least 3x more often than with the current unpinned free-text draft.",
+        "evidence": [
+          "HN: 'Spec-driven AI development for insurance claims rule changes [video]' — practitioners frame rule churn as a spec/versioning problem, not a prompting problem",
+          "HN: 'BCBS blames AI as nearly $1B in questionable hospital charges appear' — disputes now turn on whether a cited policy actually supports the billed charge, i.e. on citation-to-rule-version fidelity",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' (138 pts) — adjusters reject output they cannot audit; pinning plus per-line provenance is the missing audit affordance",
+          "YC RFS '$15-an-Hour Expert': the credential bottleneck in insurance claims is knowing which rule governs at what effective date — exactly what a versioned registry externalizes for a non-credentialed worker",
+          "No HN thread at all for 'AI copilot for caseworkers' — treat as whitespace, not validation; demand is unproven outside the RFS thesis"
+        ],
+        "customer": "The uncredentialed claims/billing specialist feels the pain (rework after a stale-rule rejection); the payer, RCM vendor, or benefits-admin BPO pays per seat, because clawbacks and appeal labor are their P&L line.",
+        "next_experiment": "Hand-encode a 40-rule registry slice (one state Medicaid manual + one commercial payer medical policy) and replay it against 15 existing mock cases. Give 3 working caseworkers two versions of the same drafts — pinned+provenance vs. current CopilotPanel output — and have them mark each sentence supported/stale/inferred. Invalidate if the pinned condition does not produce >=3x stale-rule catches or if reviewers cannot explain provenance tags unaided.",
+        "architectural_requirements": "New persisted entities behind src/lib/data.ts (same module boundary, arrays swapped for an adapter later): RuleSource{id,payer,jurisdiction,effectiveFrom,effectiveTo}, RuleVersion{id,sourceId,version,text,supersedesId}, Assertion{id,caseId,draftId,text,provenance:'deterministic'|'retrieved'|'inference',ruleVersionId?}. lib/copilot.ts changes contract from string -> {text, assertions: Assertion[]}; CopilotPanel renders per-assertion badges (data-testid per assertion). New route handlers GET /api/cases/[id]/assertions and POST /api/rules/reindex (manual upload only). Real bulletin ingestion (PDF/HTML fetch + parse + diff) needs a scheduled job/queue — out of codegen scope; ship the manual registry upload surface. Multi-tenant rule sets require auth: fake session helper in src/lib/session.ts now, 'auth required' flagged. Copilot still must not import lib/data.ts; it receives rule versions as an argument.",
+        "confidence": "medium"
+      },
+      "ticket": {
+        "key": "KAN-75",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-75",
+        "deduped": false
+      },
+      "status": "codegen failed: LLM returned empty content twice"
+    },
+    {
+      "idea": {
+        "title": "Spec Matrix Compiler: one declarative (jurisdiction x form x field) table drives checklist, extraction, and deterministic validation",
+        "hypothesis": "Replacing free-text templates with a typed field-spec matrix will raise first-attempt submission acceptance for non-credentialed workers from under 30% to at least 60% on a 10-case sample, because most rejections are format/evidence errors that a validator catches without an LLM.",
+        "evidence": [
+          "HN: '4-model AI pipeline that handles 952 photo specs across 172 countries' (visapics) — the requirements space is large, tabular, and per-jurisdiction; that is a data-modeling problem, and it took four models to cover it, so deterministic rules must carry the load where they can",
+          "YC RFS names immigration paperwork, benefits, and medical billing as credential-bottleneck domains where the bottleneck is procedural knowledge, not judgment",
+          "HN medical billing: CureMD pathology billing and Evidex — domain tools win by encoding the domain, not by writing better prose",
+          "CasePilot already has a Template type in src/lib/types.ts, but it is untyped free text, so nothing can be validated against it today"
+        ],
+        "customer": "Immigration paralegals/notarios and benefits enrollment specialists without credentials; the small-firm owner pays because a rejected packet costs a full filing cycle and a client relationship.",
+        "next_experiment": "Encode 3 real forms (I-864, CMS-1500, one state SNAP recertification) as FieldSpec rows, generate packets for 10 mock cases against the existing /templates and /cases/[id] surfaces, and pay a paralegal and a billing manager for binary accept/reject per packet. Invalidate if fewer than 3 of 5 pass per reviewer without manual field fixes, or if reviewers say the checklist itself is not the failure point.",
+        "architectural_requirements": "TEMPLATES in src/lib/data.ts is retyped (export name preserved so existing pages still compile): FormSpec{id,authority,version}, FieldSpec{id,formId,key,label,format:'date'|'currency'|'enum'|'text'|'file',enumValues?,validationRegex?,requiredEvidence:EvidenceSpec[]}, CaseDocument{caseId,formId,documentId,filledFields:Record<fieldKey,{value,sourceAssertionId?}>}, ValidationResult{caseId,formId,pass,failures:FieldFailure[]}. Deterministic validator lives in src/lib/validation.ts and is invoked from the server component and from POST /api/cases/[id]/validate — never in the client. Copilot only proposes field values and must attach a source assertion; a field without a source renders as 'needs evidence', enforcing the human-in-the-loop invariant. No queue, no external integration. Persistence writes go through lib/data.ts now; migration path is the same adapter swap (Postgres tables mirroring FormSpec/FieldSpec/CaseDocument).",
+        "confidence": "high"
+      },
+      "ticket": {
+        "key": "KAN-76",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-76",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/formSpec.ts",
+        "src/lib/validation.ts",
+        "src/app/cases/[id]/packet/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-spec-matrix-compiler.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 2,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 0
+        }
+      }
+    },
+    {
+      "idea": {
+        "title": "Approval-Gated Filing Runner: per-field human sign-off, then a queued browser-automation submission that returns a captured receipt",
+        "hypothesis": "Workers will only let software touch a payer or agency portal if it (a) requires field-by-field approval and (b) returns a machine-readable confirmation receipt; without receipts, adoption stays near zero no matter how accurate the draft is.",
+        "evidence": [
+          "HN: 'Skyvern – Browser automation using LLMs and computer vision' (422 pts) — the execution layer is now commodity, so the defensible artifact is the approval contract plus the receipt, not the automation itself",
+          "HN: 'US cyber insurance claims hit record after surge in AI-powered attacks' — a tool holding portal credentials becomes an attack surface and the security objection will dominate procurement",
+          "HN: 'You Know Who Hates AI? Insurance Claims Adjusters' — resentment targets unaccountable automation; a pre-execution gate is the mitigation, and it also happens to be the existing CasePilot invariant",
+          "Architectural invariant #1 (drafts are proposals, nothing is auto-submitted) is the product wedge here, not a constraint to work around"
+        ],
+        "customer": "RCM/billing BPO ops leads and solo immigration practitioners who burn hours re-keying portals that expose no API; they pay per submission or per seat, and they are the ones who eat rework when a portal silently rejects.",
+        "next_experiment": "Do not build the runner. Wizard-of-Oz: take 10 completed cases, have a human follow the copilot-generated step list into one real payer portal, and measure minutes-to-submit plus the percentage of portal fields that diverge from our spec. Run a written ToS/robots check on that one portal first and abandon if prohibited. Invalidate if field divergence exceeds 25% or median submit time does not drop by half.",
+        "architectural_requirements": "Substantial and mostly out of codegen scope. Data model: Submission{id,caseId,portalId,status:'draft'|'approved'|'running'|'confirmed'|'failed',approvals:Approval{fieldKey,userId,at}[],receiptArtifactId,attempts}, plus an append-only AuditEvent table. Requires (a) real auth plus a secrets vault with envelope encryption for portal credentials — credentials must never enter lib/data.ts or the client bundle, so flag 'auth required' and ship only a fake session helper; (b) a durable job queue and a long-lived worker outside Next.js (Vercel cron cannot hold multi-minute browser sessions) — flag as queue-required, do not generate; (c) object storage (Vercel Blob/S3) for receipts and screenshots; (d) an egress-boundary review because the automation calls a third party. Generate only the surface now: /cases/[id]/submit review screen with per-field approval checkboxes (data-testid each), POST /api/submissions creating a 'draft' row, GET /api/submissions/[id] polling a status timeline, and an e2e/feature-filing-approval.spec.ts asserting nothing leaves 'draft' without every approval recorded. No client component may invoke the automation.",
+        "confidence": "low"
+      },
+      "ticket": {
+        "key": "KAN-77",
+        "url": "https://expert-on-demand.atlassian.net/browse/KAN-77",
+        "deduped": false
+      },
+      "status": "implemented",
+      "files": [
+        "src/lib/submissions.ts",
+        "src/app/api/submissions/route.ts",
+        "src/app/cases/[id]/submit/page.tsx"
+      ],
+      "tests": [
+        "e2e/feature-filing-approval-gate.spec.ts"
+      ],
+      "verification": {
+        "buildOk": true,
+        "attempts": 3,
+        "tests": {
+          "written": 1,
+          "ok": true,
+          "failing": [],
+          "fixRounds": 1
+        }
+      }
+    }
+  ]
+}
